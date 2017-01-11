@@ -69,5 +69,48 @@ While this link goes directly to the location of the firmware files, you’ll ne
 
             ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/teensy-tools-menu.png)
 
+        * Build the firmware by selecting the **Sketch | Verify/Compile** menu item (or the "check mark" menu icon).
+        * Go to **File | Sketchbook | particulate_only**.
+
+        ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/sketch.png)
+
+        * After the sketch loads, select **Sketch | Upload** (or the "right arrow" menu icon) to upload the firmware to your Teensy 3.2. 
+
+        https://dl.dropboxusercontent.com/u/46299238/KitHub/upload-sketch.png
+
+        The sketch should compile and create a hex file, then load it onto the Teensy board. You may have to push the button on the Teensy. You should note any errors that may occur during this process. Errors will appear at the bottom of the Arduino screen.
+
+
+        * Restart the Arduino IDE.
+
+# Edit the Safecast.txt File
+
+The SD card comes with two pre-loaded files, config.txt and safecast.txt. You do not need to make any changes to config.txt. In the next step, you will edit the safecast.txt file to configure your wifi connection. You will also need to enter your Safecast account information and API key.
+
+# Setting Up the Wifi Connection
+
+1. Insert the SD card into your computer.
+2. Open the safecast.txt file in a text editor that uses ASCII encoding (UTF-8 encoding will cause errors). We recommend using [Textmate](http://macromates.com/) for Mac and [EditPad Lite](http://www.editpadlite.com/) for Windows. Both of these editors are free. 
+3. Edit the safecast.txt to include your:
+    * Safecast username
+    * Wifi ID and password
+    * Safecast API key
+4. Save the file.
+
+
+After completing these steps, your safecast.txt file should look like this:
+
+![](https://dl.dropboxusercontent.com/u/46299238/KitHub/safecast.txt.png)
+
+## About the Safecast API
+
+Your device is designed to submit data to the Safecast database through the Safecast API. To enable data submission, you’ll need to obtain an API key. The key is a credential that gives you access to the API, much like a username and password give you access to an email account.
+
+If you’re a Safecast-Air beta tester, we’ll send you the API key privately. Once the kit is out of beta testing, users will [register on the Safecast site](https://api.safecast.org/en-US/users/sign_up) to get an API key. 
+
+You can learn about how the Safecast API works by visiting the [API documentation](https://api.safecast.org/).
+
+
+
 
 
