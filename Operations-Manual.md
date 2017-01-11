@@ -1,6 +1,12 @@
 Introduction
+
+
 Powering the Device On
+
+
 Confirming the Device is Connected to Wifi
+
+
 Ensuring the Firmware is Up-to-Date
 Overview of the Display Panel
 Troubleshooting
