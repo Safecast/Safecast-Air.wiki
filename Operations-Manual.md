@@ -9,10 +9,98 @@
 
 # Introduction
 
-The Safecast Air Quality Monitoring Kit is a geo-tagged mobile sensor with Internet data sharing and wireless capability. It measures particulate matter, humidity, and temperature.
+The [Safecast Air Quality Monitoring Kit](https://shop.kithub.cc/products/safecast-air-quality-monitoring-kit-beta-version) is a geo-tagged mobile sensor with Internet data sharing and wireless capability. It measures particulate matter, humidity, and temperature.
 
-Particulate matter (PM, or particulate pollution) refers to a mixture of solid particles and liquid droplets found in the air. Some are emitted directly from smokestacks, unpaved roads, and other sources. However, most form in the atmosphere when other pollutants emitted from power plants, industry, and cars undergo chemical reactions. Many of these particles are so small that they’re invisible to the naked eye. 
+
+**Particulate matter** (PM, or particulate pollution) refers to a mixture of solid particles and liquid droplets found in the air. Some are emitted directly from smokestacks, unpaved roads, and other sources. However, most form in the atmosphere when other pollutants emitted from power plants, industry, and cars undergo chemical reactions. Many of these particles are so small that they’re invisible to the naked eye. 
+
 
 We inhale these particles into our lungs, where they cause respiratory and heart problems, including strokes and heart attacks. PM also contributes to haze.
 
+
 The Safecast Air measures three different types of inhalable PM: 
+
+
+* PM10 - Particles with diameters 10 micrometers and smaller
+* PM2.5 - Particles with diameters 2.5 micrometers and smaller
+* PM1.0 - Particles with diameters 1 micrometer and smaller
+
+
+It also measures relative humidity and temperature. **Relative humidity** refers to the amount of water vapor in the air, in relation to the total amount of water the air could hold at that temperature. **Temperature** refers to the temperature of ambient (outdoor) air. 
+
+
+Both of these factors affect the formation of PM and haze. Tracking humidity and temperature provides context for the PM data.
+
+In addition, the Safecast Air records location, date, and time. The location data allows Safecast to map the measurements and understand the distribution of pollutants. Safecast uses the date and time information to track how PM concentrations change over time.
+
+The device submits the measurements to the Safecast dataset for inclusion in an online global mapping system that Safecast developed in cooperation with the Massachusetts Institute of Technology’s (MIT) Media Lab. The do-it-yourself kit allows for customization, cost savings, and learning.
+
+# Powering the Device On
+
+* Just plug it in?
+
+The device is equipped with a LED indicator that lights up when the unit is powered on.
+
+#Confirming the Device is Connected to Wifi
+
+When the Safecast Air is connected to wifi, the wifi indicator at the bottom of the display panel will read “ok.”
+
+
+You can also confirm that your Safecast Air is connected to wifi by logging into your router’s Web interface and look for it in the list of connected devices.
+
+
+You can pull up the interface by plugging your router’s IP address into any browser window. If you don’t know your router’s IP address, you can look it up by following the instructions below.
+
+## Find Your Router’s IP Address on OS X
+ 
+1. Click on the **wifi icon** in your computer’s menu bar.
+2. Select **Open Network Preferences**.
+3. Click on the **Advanced…** button.
+4. Select the **TCP/IP** tab. 
+5. Copy the string of numbers and dots after **Router** and paste it into your browser’s address bar. Press **Enter**.
+
+## Find Your Router’s IP Address on Windows
+1. Open the **Start** menu. 
+2. Select **Run**.
+3. Type in **cmd** and click **OK**. The command window will open.
+4. Type **ipconfig** and press **Enter**.
+5. Copy the string of numbers and dots for **Default Gateway**. This usually refers to the router. Paste it into your browser’s address bar and press **Enter**.
+
+You should see the login screen for your router’s administrative console.
+
+1. Log in with your credentials. If you haven’t set up your own custom login, you may need to refer back to the router’s documentation to find the default login. 
+2. Next, look for a list of attached devices. Different router manufacturers may put this in different places. 
+3. It will probably be a link or button named “attached devices,” “connected devices,” “DHCP clients,”or something similar.  You may also find it under a link named “Wireless” or “Status.” 
+4. Once you’ve found the list, check for the device_id.
+
+
+If you don’t see the device in this list, check the safecast.txt file on your SD card to make sure you’ve edited it correctly.
+
+#Ensuring the Firmware is Up-to-Date
+
+Before using your device, you will need to make sure it is using the latest version of the Safecast software. The following instructions are for updating the software on a MacBook Pro using OS X 10.10.1. You may need to make slight alterations if your computer uses a different operating system. 
+
+
+Before you proceed, make sure that you’ve already installed the firmware files and related software. 
+
+
+If you’re new to updating Arduino, we also suggest you complete this quick tutorial. Start with "Install Arduino," and then practice with the Blink exercise. You will then apply this same logic to upload the Safecast files.
+
+MORE TO ADD HERE?
+
+
+# Overview of the Display Panel 
+
+![](https://dl.dropboxusercontent.com/u/46299238/KitHub/safecast-air-display.JPG)
+
+The display has three columns. The leftmost column contains labels for the readings, the middle column shows the readings themselves, and the last column displays the unit of measurement.
+
+| Indicator | Description | Notes|
+| ----- | ----------- | ---- |
+| PM1   | particulate matter 1 micron or less in diameter | in micrograms per cubic meter of air |
+| PM2.5 | particulate matter 2.5 microns or less in diameter | in micrograms per cubic meter of air |
+| PM10  | particulate matter 10 microns or less in diameter | in micrograms per cubic meter of air |
+| TEMP  | temperature | in degrees Celsius |
+| HUMD  | relative humidity | as a percentage of water vapor in the air |
+| FIX   |             |     |
+| WIFI  | the status of the wifi connection | should read “ok” |
