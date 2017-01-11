@@ -1,13 +1,11 @@
 # Table of Contents
 
-[Introduction](#introduction)
-
-[Powering the Device On](#powering-the-device-on)
-
-[Confirming the Device is Connected to Wifi](#confirming-the-device-is-connected-to-wifi)
-[Ensuring the Firmware is Up-to-Date](#ensuring-the-firmware-is-up-to-date)
-[Overview of the Display Panel](#overview-of-the-display-panel)
-[Troubleshooting](#troubleshooting)
+[Introduction](#introduction)  
+[Powering the Device On](#powering-the-device-on)  
+[Confirming the Device is Connected to Wifi](#confirming-the-device-is-connected-to-wifi)  
+[Ensuring the Firmware is Up-to-Date](#ensuring-the-firmware-is-up-to-date)  
+[Overview of the Display Panel](#overview-of-the-display-panel)  
+[Troubleshooting](#troubleshooting)  
 
 # Introduction
 
