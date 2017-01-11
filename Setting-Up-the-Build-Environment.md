@@ -14,5 +14,7 @@ To set up the firmware:
 
 1. Install [Arduino IDE 1.6.11](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous).
 2. Install [Teensy 3.2](https://www.pjrc.com/teensy/teensyduino.html).
+
 _Caution: if you navigate to the Download+Install link and select the software, you will get the latest version, which is 1.34. This is not the version you need. Be sure to download either version 1.32 or 1.33._
+
     a. After the download is complete, open the main project folder, **pjrc_2016_12_14**. Open the **teensy** subfolder, then the **td_133** folder. This folder contains an installation file for each supported operating system.
