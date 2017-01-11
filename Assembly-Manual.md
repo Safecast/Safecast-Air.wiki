@@ -29,7 +29,7 @@ If you have the Some Assembly Required, pre-soldered kit, you can skip the Elect
 
 ## Parts List
 
-We recommend that you review the parts list before beginning.
+We recommend that you review the [Parts List](https://github.com/Safecast/Safecast-Air/wiki/Parts-List) before beginning.
 
 ## Electronics Assembly
 
