@@ -104,3 +104,38 @@ The display has three columns. The leftmost column contains labels for the readi
 | HUMD  | relative humidity | as a percentage of water vapor in the air |
 | FIX   |             |     |
 | WIFI  | the status of the wifi connection | should read “ok” |
+
+Verifying Data Submission
+If you are a Beta participant, you can confirm that your device is transmitting data to the Safecast database by visiting the URL you received from KitHub. The URL is unique to your device, and includes the device_id at the end of the string. 
+
+Here is a sample URL. Click on the URL to view the data associated with this particular device. 
+
+[http://dev.safecast.org/en-US/measurements.json?device_id=50001](http://dev.safecast.org/en-US/measurements.json?device_id=50001) 
+
+After the Beta period has ended, users will login into the [Safecast site](http://blog.safecast.org/) to retrieve their data. 
+
+# Troubleshooting
+
+This section addresses common issues that you may run into while setting up, assembling, and using the Safecast-Air.
+
+## Error: Config File
+
+
+display.println("error: config file");
+display.println(configuration.errorMsg())
+
+
+The configuration.errMsg() method will return a string which is set when extracting values from the parsed json in the configuration file ... e.g. "no username" or "no wifi_ssid". 
+
+
+If no message is displayed, then either zero bytes are returned, or the firmware was unable to parse the data in the JSON in the file.  
+  
+### Zero Bytes
+
+Bad solder joints could cause this sort of problem - either zeros bytes or garbage bytes. There are a number of possible cases - e.g., the OpenLog might not be getting reliable power or ground. Alternatively, there could be an issue with the RX to TX lines between the teensy and the OpenLog. This problem can be fixed easily this with a soldering iron.  
+
+### Invalid JSON
+
+Another possibility is that the safecast.txt file doesn’t contain valid JSON. This happens when it has been edited with a text editor that uses UTF-8 encoding instead of ASCII.  
+
+There is some test firmware for reading data from the OpenLog in the firmware/tests/read_file_test sub-directory. It is just a really short sketch read_file_test.ino which tries to read the SAFECAST.txt configuration file on the SD card. It prints (to the serial console) the number of bytes read and then tries to parse the file. It does this in loop. It could be useful for checking if the hardware is OK.
