@@ -1,7 +1,7 @@
 # Table of Contents
 
 [Installing the Firmware](#installing-the-firmware)  
-[Edit the Safecast.txt File](edit-the-safecast.txt-file)  
+[Edit the Safecast.txt File](#edit-the-safecast.txt-file)  
 [Setting Up the Wifi Connection](#setting-up-the-wifi-connection)  
 [About the Safecast API](#about-the-safecast-api)  
 
