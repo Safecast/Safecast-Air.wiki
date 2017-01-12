@@ -54,4 +54,4 @@ After assembling the electronic components, you will need to [mount the Safecast
 
 ## Next Steps
 
-Now you’re ready to use your Safecast-Air! For operating instructions, see the Operations Manual.
+Now you’re ready to use your Safecast-Air! For operating instructions, see the [Operations Manual](https://github.com/Safecast/Safecast-Air/wiki/Operations-Manual).
