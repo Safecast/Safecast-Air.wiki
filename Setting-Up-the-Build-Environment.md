@@ -39,7 +39,7 @@ While this link goes directly to the location of the firmware files, you’ll ne
 
 2. Click the green **Clone or download** button.
 
-https://dl.dropboxusercontent.com/u/46299238/KitHub/clone.png
+![](https://dl.dropboxusercontent.com/u/46299238/KitHub/clone.png)
        
 3. Select **Download ZIP**.
 
