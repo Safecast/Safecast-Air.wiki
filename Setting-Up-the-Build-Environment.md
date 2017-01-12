@@ -69,10 +69,6 @@ Configure Arduino so that it recognizes the teensy board, and make sure that you
     * Go to **Tools | CPU** Speed and select the CPU speed (72MHz). 
     * Go to **Tools | Port** and select the port associated with your Teensy 3.2 device, e.g. COM1 (Windows) or  /dev/ttyACM0 (Linux). 
 
-    After you’ve finished the configuration, your Arduino Tools dropdown should look this:
-
-        ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/teensy-tools-menu.png)
-
     * Build the firmware by selecting the **Sketch | Verify/Compile** menu item (or the "check mark" menu icon).
     * Go to **File | Sketchbook | particulate_only**.
 
