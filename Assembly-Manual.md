@@ -21,7 +21,7 @@ The Assembly Required version involves three phases: setting up the build enviro
 
 The Some Assembly Required version comes with a pre-soldered printed circuit board (PCB) that powers on. Assembly involves setting up the build environment and mounting the electronics in the Serpac case. The estimated build time for this version of the kit is one hour.
 
-You can purchase a kit at [KitHub.cc](https://shop.kithub.cc/collections/environmental-monitoring-kits/products/safecast-air-quality-monitoring-kit-beta-version.).
+You can purchase a kit at [KitHub.cc](https://shop.kithub.cc/collections/environmental-monitoring-kits/products/safecast-air-quality-monitoring-kit-beta-version).
 
 If you have the Some Assembly Required, pre-soldered kit, you can skip the Electronics Assembly section of the instructions.
 
