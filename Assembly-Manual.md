@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-[Introduction](#introduction)
+[Introduction](#introduction)  
 [Tools You Will Need](#tools-you-will-need)  
 [Parts List](#parts-list)  
 [Electronics Assembly](#electronics-assembly)  
