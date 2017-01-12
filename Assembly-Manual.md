@@ -1,6 +1,6 @@
 # Safecast-Air Kit Assembly Instructions, Version 1 (January, 2017)
 
-## Table of Contents
+# Table of Contents
 
 [Introduction](#introduction)  
 [Tools You'll Need](#tools-youll-need)  
