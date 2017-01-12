@@ -3,10 +3,10 @@
 ## Table of Contents
 
 [Tools You'll Need](#tools-you-will-need)  
-[Parts List](#parts-list)
-[Electronics Assembly](#electronics-assembly)
-[Hardware and Mounting Instructions](#hardware-and-mounting-instructions)
-[Next Steps](#next-steps)
+[Parts List](#parts-list)  
+[Electronics Assembly](#electronics-assembly)  
+[Hardware and Mounting Instructions](#hardware-and-mounting-instructions)  
+[Next Steps](#next-steps)  
 
 This manual provides instructions for assembling the [Safecast-Air Quality Monitoring Station kit](https://shop.kithub.cc/products/safecast-air-quality-monitoring-kit-beta-version).
 
