@@ -3,7 +3,6 @@
 [Installing the Firmware](#installing-the-firmware)  
 [Editing the Safecast Text File](#editing-the-safecast-text-file)  
 [Setting Up the Wifi Connection](#setting-up-the-wifi-connection)  
-[About the Safecast API](#about-the-safecast-api)  
 
 # Installing the Firmware
 
