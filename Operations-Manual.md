@@ -138,6 +138,6 @@ Bad solder joints could cause this sort of problem - either zeros bytes or garba
 
 ### Invalid JSON
 
-Another possibility is that the safecast.txt file doesn’t contain valid JSON. This happens when it has been edited with a text editor that uses UTF-8 encoding instead of ASCII.  
+Another possibility is that the safecast.txt file doesn’t contain valid [JSON](https://developer.mozilla.org/en-US/docs/Glossary/JSON) code. This happens when it has been edited with a text editor that uses UTF-8 encoding instead of ASCII.  
 
 There is some test firmware for reading data from the OpenLog in the firmware/tests/read_file_test sub-directory. It is just a really short sketch read_file_test.ino which tries to read the SAFECAST.txt configuration file on the SD card. It prints (to the serial console) the number of bytes read and then tries to parse the file. It does this in loop. It could be useful for checking if the hardware is OK.
