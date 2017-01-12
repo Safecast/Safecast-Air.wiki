@@ -22,7 +22,7 @@ The second is Teensy, a software add-on for Arduino that allows you to build and
 
     ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/teensy-folders.png)
 4. Double-click on the file that corresponds to your computer’s operating system to begin the installation. 5. Follow the prompts and complete the installation process.
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/teensy-install.png)
+    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/teensy-install.png)
 
 ## Safecast Firmware Files
 
@@ -37,11 +37,11 @@ While this link goes directly to the location of the firmware files, you’ll ne
 
 2. Click the green **Clone or download** button.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/clone.png)
+    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/clone.png)
        
 3. Select **Download ZIP**.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/zip.png)
+    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/zip.png)
 
 4. After the file downloads, move it a folder that makes sense, such as a “KitHub” folder.
 
@@ -53,13 +53,13 @@ Configure Arduino so that it recognizes the teensy board, and make sure that you
 
 1. Connect the Teensy to your computer using a USB cable.
 
-   ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/usb.png)
+    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/usb.png)
         
 2. Launch the Arduino IDE application.
 3. From the Arduino menu, select About Arduino.
 4. You should see the following window with the Arduino 1.6.11 and Teensyduino 1.33 indicated at the top. This verifies that you are ready to configure the setup.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/about-arduino.png)
+    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/about-arduino.png)
 
 5. Browse to the location of your Safecast-Air-Master firmware download and select the firmware subfolder.
 6. Go to **File | Open**, then navigate to the firmware/particulate_only subdirectory.  Select the particulate_only.ino file. 
@@ -71,16 +71,16 @@ Configure Arduino so that it recognizes the teensy board, and make sure that you
 
     After you’ve finished the configuration, your Arduino Tools dropdown should look this:
 
-    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/teensy-tools-menu.png)
+        ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/teensy-tools-menu.png)
 
     * Build the firmware by selecting the **Sketch | Verify/Compile** menu item (or the "check mark" menu icon).
     * Go to **File | Sketchbook | particulate_only**.
 
-    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/sketch.png)
+        ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/sketch.png)
 
     * After the sketch loads, select **Sketch | Upload** (or the "right arrow" menu icon) to upload the firmware to your Teensy 3.2. 
 
-    https://dl.dropboxusercontent.com/u/46299238/KitHub/upload-sketch.png
+        ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/upload-sketch.png)
 
     The sketch should compile and create a hex file, then load it onto the Teensy board. You may have to push the button on the Teensy. You should note any errors that may occur during this process. Errors will appear at the bottom of the Arduino screen.
 
@@ -103,7 +103,7 @@ The SD card comes with two pre-loaded files, config.txt and safecast.txt. You do
 
 After completing these steps, your safecast.txt file should look like this:
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/safecast.txt.png)
+    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/safecast.txt.png)
 
 ## About the Safecast API
 
