@@ -79,7 +79,7 @@ Configure Arduino so that it recognizes the teensy board, and make sure that you
 
         ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/upload-sketch.png)
 
-    The sketch should compile and create a hex file, then load it onto the Teensy board. You may have to push the button on the Teensy. You should note any errors that may occur during this process. Errors will appear at the bottom of the Arduino screen.
+        The sketch should compile and create a hex file, then load it onto the Teensy board. You may have to push the button on the Teensy. You should note any errors that may occur during this process. Errors will appear at the bottom of the Arduino screen.
 
     * Restart the Arduino IDE.
 
