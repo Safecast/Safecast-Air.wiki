@@ -89,7 +89,7 @@ Configure Arduino so that it recognizes the teensy board, and make sure that you
 
     * Restart the Arduino IDE.
 
-# Edit the Safecast Text File
+# Editing the Safecast Text File
 
 The SD card comes with two pre-loaded files, config.txt and safecast.txt. You do not need to make any changes to config.txt. In the next step, you will edit the safecast.txt file to configure your wifi connection. You will also need to enter your Safecast account information and API key.
 
