@@ -34,21 +34,21 @@ _Note: For the Beta period, use the files from the particulate_only folder._
 
 While this link goes directly to the location of the firmware files, you’ll need to follow a few additional steps to actually download them.
 
-    1. Click on the **[Safecast-Air](https://github.com/Safecast/Safecast-Air) breadcrumb link**.
+1. Click on the **[Safecast-Air](https://github.com/Safecast/Safecast-Air) breadcrumb link**.
 
-    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/github-breadcrumb-link.png)
+![](https://dl.dropboxusercontent.com/u/46299238/KitHub/github-breadcrumb-link.png)
 
-    2. Click the green **Clone or download** button.
+2. Click the green **Clone or download** button.
 
-    https://dl.dropboxusercontent.com/u/46299238/KitHub/clone.png
+https://dl.dropboxusercontent.com/u/46299238/KitHub/clone.png
        
-    3. Select **Download ZIP**.
+3. Select **Download ZIP**.
 
-    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/zip.png)
+![](https://dl.dropboxusercontent.com/u/46299238/KitHub/zip.png)
 
-    4. After the file downloads, move it a folder that makes sense, such as a “KitHub” folder.
+4. After the file downloads, move it a folder that makes sense, such as a “KitHub” folder.
 
-    5. Extract the ZIP file.
+5. Extract the ZIP file.
 
 ## Configuration
 
