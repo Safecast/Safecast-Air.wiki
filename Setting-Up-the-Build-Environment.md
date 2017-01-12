@@ -1,7 +1,7 @@
 # Table of Contents
 
 [Installing the Firmware](#installing-the-firmware)  
-[Edit the Safecast.txt File](#edit-the-safecast.txt-file)  
+[Edit the Safecast Text File](#edit-the-safecast-text-file)  
 [Setting Up the Wifi Connection](#setting-up-the-wifi-connection)  
 [About the Safecast API](#about-the-safecast-api)  
 
@@ -90,7 +90,7 @@ While this link goes directly to the location of the firmware files, you’ll ne
 
         * Restart the Arduino IDE.
 
-# Edit the Safecast.txt File
+# Edit the Safecast Text File
 
 The SD card comes with two pre-loaded files, config.txt and safecast.txt. You do not need to make any changes to config.txt. In the next step, you will edit the safecast.txt file to configure your wifi connection. You will also need to enter your Safecast account information and API key.
 
