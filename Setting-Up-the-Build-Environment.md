@@ -18,13 +18,10 @@ The second is Teensy, a software add-on for Arduino that allows you to build and
 
 1. Install [Arduino IDE 1.6.11](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous).
 2. Install [Teensy 3.2](https://www.pjrc.com/teensy/teensyduino.html). _Caution: if you navigate to the Download+Install link and select the software, you will get the latest version, which is 1.34. This is not the version you need. Be sure to download either version 1.32 or 1.33._
-    * After the download is complete, open the main project folder, **pjrc_2016_12_14**. Open the **teensy** subfolder, then the **td_133** folder. This folder contains an installation file for each supported operating system.
-
-    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/teensy-folders.png)
-
-    * Double-click on the file that corresponds to your computer’s operating system to begin the installation. Follow the prompts and complete the installation process.
-
-    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/teensy-install.png)
+3. After the download is complete, open the main project folder, **pjrc_2016_12_14**. Open the **teensy** subfolder, then the **td_133** folder. This folder contains an installation file for each supported operating system.
+![](https://dl.dropboxusercontent.com/u/46299238/KitHub/teensy-folders.png)
+4. Double-click on the file that corresponds to your computer’s operating system to begin the installation. 5. Follow the prompts and complete the installation process.
+![](https://dl.dropboxusercontent.com/u/46299238/KitHub/teensy-install.png)
 
 ## Safecast Firmware Files
 
@@ -35,7 +32,7 @@ While this link goes directly to the location of the firmware files, you’ll ne
 
 1. Click on the **[Safecast-Air](https://github.com/Safecast/Safecast-Air) breadcrumb link**.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/github-breadcrumb-link.png)
+    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/github-breadcrumb-link.png)
 
 2. Click the green **Clone or download** button.
 
