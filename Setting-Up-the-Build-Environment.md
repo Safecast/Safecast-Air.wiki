@@ -1,3 +1,10 @@
+# Table of Contents
+
+[Installing the Firmware](#installing-the-firmware)  
+[Edit the Safecast.txt File](edit-the-safecast.txt-file)  
+[Setting Up the Wifi Connection](#setting-up-the-wifi-connection)  
+[About the Safecast API](#about-the-safecast-api)  
+
 # Installing the Firmware
 
 Firmware is software that’s embedded in a device or piece of hardware. To manage your firmware, you will need to install two packages from the Internet, as well as the Safecast firmware files.
