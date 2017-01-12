@@ -1,5 +1,13 @@
 # Safecast-Air Kit Assembly Instructions, Version 1 (January, 2017)
 
+## Table of Contents
+
+[Tools You'll Need](#tools-you-will-need)  
+[Parts List](#parts-list)
+[Electronics Assembly](#electronics-assembly)
+[Hardware and Mounting Instructions](#hardware-and-mounting-instructions)
+[Next Steps](#next-steps)
+
 This manual provides instructions for assembling the [Safecast-Air Quality Monitoring Station kit](https://shop.kithub.cc/products/safecast-air-quality-monitoring-kit-beta-version).
 
 We're happy to be able to deliver this high-performance air quality monitor with GPS logging and memory, which is currently being field-tested by Safecast volunteers.
@@ -14,7 +22,7 @@ You can purchase a kit at [KitHub.cc](https://shop.kithub.cc/collections/environ
 
 If you have the Some Assembly Required, pre-soldered kit, you can skip the Electronics Assembly section of the instructions.
 
-## Tools You’ll Need
+## Tools You Will Need
 
 * Soldering iron or gun (for soldering, if applicable)
 * Solder 60/40 (for soldering, if applicable)
