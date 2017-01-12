@@ -100,7 +100,7 @@ The SD card comes with two pre-loaded files, config.txt and safecast.txt. You do
 
 After completing these steps, your safecast.txt file should look like this:
 
-    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/safecast.txt.png)
+    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/safecast.png)
 
 ## About the Safecast API
 
