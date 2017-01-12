@@ -21,7 +21,8 @@ The second is Teensy, a software add-on for Arduino that allows you to build and
 3. After the download is complete, open the main project folder, **pjrc_2016_12_14**. Open the **teensy** subfolder, then the **td_133** folder. This folder contains an installation file for each supported operating system.
 
     ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/teensy-folders.png)
-4. Double-click on the file that corresponds to your computer’s operating system to begin the installation. 5. Follow the prompts and complete the installation process.
+4. Double-click on the file that corresponds to your computer’s operating system to begin the installation. 
+5. Follow the prompts and complete the installation process.
     ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/teensy-install.png)
 
 ## Safecast Firmware Files
