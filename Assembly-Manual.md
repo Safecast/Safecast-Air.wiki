@@ -3,7 +3,7 @@
 ## Table of Contents
 
 [Introduction](#introduction)  
-[Tools You Will Need](#tools-you-will-need)  
+[Tools You Will Need](#tools-youll-need)  
 [Parts List](#parts-list)  
 [Electronics Assembly](#electronics-assembly)  
 [Hardware and Mounting Instructions](#hardware-and-mounting-instructions)  
@@ -25,7 +25,7 @@ You can purchase a kit at [KitHub.cc](https://shop.kithub.cc/collections/environ
 
 If you have the Some Assembly Required, pre-soldered kit, you can skip the Electronics Assembly section of the instructions.
 
-## Tools You Will Need
+## Tools You'll Need
 
 * Soldering iron or gun (for soldering, if applicable)
 * Solder 60/40 (for soldering, if applicable)
