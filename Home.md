@@ -23,7 +23,7 @@ One of these is **through-hole soldering**, a process for attaching surface moun
 It may also be helpful to refer to a [glossary of electronics terms](http://www.hobbyprojects.com/dictionary/a.html) as needed.
 
 
-You can order a Safecast-Air kit and view a parts list at [KitHub.cc]()https://shop.kithub.cc/products/safecast-air-quality-monitoring-kit-beta-version.
+You can order a Safecast-Air kit and view a parts list at [KitHub.cc](https://shop.kithub.cc/products/safecast-air-quality-monitoring-kit-beta-version).
 
 # Support
 
