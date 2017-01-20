@@ -8,9 +8,9 @@
 4. [Electronics Assembly](#electronics-assembly)  
 5. [Mounting Components and Drilling Instructions](#mounting-components-and-drilling-instructions)  
     1. [Step 1. Drill Holes for Air Exhaust](#step-1-drill-holes-for-air-exhaust)
-    2. [Step 2: Drill Holes for Air Intake](#step-2-drill-holes-for-air-intake)
-    3. [Step 3: Drill the Hole for the USB Cable](#step-3-drill-the-hole-for-the-USB-cable)
-    4. [Step 4 - Mount the Air Exhaust Plate](#)
+    2. [Step 2. Drill Holes for Air Intake](#step-2-drill-holes-for-air-intake)
+    3. [Step 3. Drill the Hole for the USB Cable](#step-3-drill-the-hole-for-the-USB-cable)
+    4. [Step 4. Mount the Air Exhaust Plate](#)
 
 
 
@@ -112,7 +112,7 @@ Note: When we refer to the left and right side of the Serpac case, the case clas
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/4.png)
 
-### Step 2 - Drill Holes for Air Intake
+### Step 2. Drill Holes for Air Intake
 
 Note that this is the least precise step of this process. 
 
@@ -142,7 +142,7 @@ As you can see here, we made a couple of mistakes when drilling the hole for the
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/9.png)
 
-### Step 3 - Drill the Hole for the USB Cable
+### Step 3. Drill the Hole for the USB Cable
 
 The drill bit that we suggest using for the other holes isn’t big enough for the head of the USB cable so we suggest drilling two holes side by side.
 
@@ -152,7 +152,7 @@ Check that the USB head will fit through the hole.
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/11.png)
 
-### Step 4 - Mount the Air Exhaust Plate
+### Step 4. Mount the Air Exhaust Plate
 
 Cut the aluminum mesh so it’s the same size as the acrylic exhaust plate. Please be careful as it’s sharp metal.
 
@@ -168,7 +168,7 @@ Line up the holes of the plate with the holes on the case (with the mesh between
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/15.png)
 
-### Step 5 - Mount the Air Sensor
+### Step 5. Mount the Air Sensor
 
 Place a strip of double-sided foam tape on the left side of the air sensor next to the intake port.
 
@@ -178,7 +178,7 @@ Place the air sensor in the case with the port poking through the hole. Firmly p
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/17.png)
 
-### Step 6 - Before Mounting the PCB
+### Step 6. Before Mounting the PCB
 
 We included a couple of jumpers in your parts bag - those black square components. Here’s where to place them.
 
@@ -187,7 +187,7 @@ We included a couple of jumpers in your parts bag - those black square component
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/18.png)
 
-### Step 7 - Mount the PCB
+### Step 7. Mount the PCB
 
 Using the 4 standoffs and the 8 screws, mount the bottom of the PCB to the acrylic plate. 
 
@@ -197,7 +197,7 @@ Stick a few pieces of the double-sided foam tape to the bottom of the acrylic pl
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/20.png)
 
-### Step 8 - Plug in the USB / Seal the Hole
+### Step 8. Plug in the USB / Seal the Hole
 
 Feed the USB cable through the hole and plug it into the Teensy board. Determine how much cord length is required to open and close the case. Unplug the cable and make a knot inside the case where the hole is. This will prevent the cable from sliding out.
 
@@ -209,13 +209,13 @@ Glue in the hole to create a seal.
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/23.png)
 
-### Step 9 - Plug in Cables
+### Step 9. Plug in the Cables
 
 Plug your air sensor cable into the air sensor and the OPC-N2 header on the PCB. Plug the power cord into a wall. Check that everything boots up as expected. You should start to see readings in about 60 seconds. (See below if you want to use a battery instead of the power cord).
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/24.png)
 
-### Step 10 - Set Up the Air Kit Outside
+### Step 10. Set Up the Air Kit Outside
 
 Find an appropriate location outside that has access to a power outlet and is easily accessible and not stealable! Plug in the power. Check that it boots up and takes readings (PM 1.0, 2.5, 10, humidity, temperature). Close up the case.
 
