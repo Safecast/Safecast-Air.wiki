@@ -1,6 +1,6 @@
 ![](https://cdn.shopify.com/s/files/1/0768/3907/products/Safecast_Air_Quality_Kit_45526039-9610-41c0-8ed8-6c480902e2a0_480x480.png?v=1480618805)
 
-Welcome to the Safecast-Air wiki! This documentation will guide you through the processing of building, mounting, and using your Safecast Air Quality Monitoring Kit.
+Welcome to the Safecast Air wiki! This documentation will guide you through the processing of building, mounting, and using your Safecast Air Quality Monitoring Kit.
 
 
 You can navigate through the documentation using the sidebar menu. 
@@ -22,7 +22,7 @@ One of these is **through-hole soldering**, a process for attaching surface moun
 
 It may also be helpful to refer to a [glossary of electronics terms](http://www.hobbyprojects.com/dictionary/a.html) as needed.
 
-You can order a Safecast-Air kit at [KitHub.cc](https://shop.kithub.cc/products/safecast-air-quality-monitoring-kit-beta-version).  
+You can order a Safecast Air kit at [KitHub.cc](https://shop.kithub.cc/products/safecast-air-quality-monitoring-kit-beta-version).  
 
 If you wish to buy the parts, view the list of parts [here](https://github.com/Safecast/Safecast-Air/wiki/Parts-List).
 
@@ -31,7 +31,7 @@ If you wish to buy the parts, view the list of parts [here](https://github.com/S
 If you get stuck, try checking this wiki documentation. You can also get help from these sources:
 
 
-* [Safecast-Air Beta Tester Discussion Group](https://groups.google.com/forum/#!forum/safecast-air)
+* [Safecast Air Beta Tester Discussion Group](https://groups.google.com/forum/#!forum/safecast-air)
 * [Safecast Devices Discussions and Support](https://groups.google.com/forum/#!forum/safecast-devices)
 
 
