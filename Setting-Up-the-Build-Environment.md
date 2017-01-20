@@ -100,7 +100,9 @@ The SD card comes with two pre-loaded files, config.txt and safecast.txt. You do
 
 After completing these steps, your safecast.txt file should look like this:
 
-    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/safecast.png)
+![](https://dl.dropboxusercontent.com/u/46299238/KitHub/safecast-txt.png)
+
+The second to last line, opcn2_ids, contains information about the particulate sensor. The last line contains IDs for the humidity and temperature sensors.
 
 ## About the Safecast API
 
