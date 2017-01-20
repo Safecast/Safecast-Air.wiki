@@ -1,4 +1,4 @@
-## Safecast-Air Kit Operating Instructions, Version 1 (January, 2017)
+## Safecast Air Kit Operating Instructions, Version 1 (January, 2017)
 
 # Table of Contents
 
