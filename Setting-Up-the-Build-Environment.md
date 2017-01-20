@@ -10,10 +10,10 @@ Firmware is software that’s embedded in a device or piece of hardware. To mana
 
 ## External Packages
 
-The first package you'll need is Arduino IDE, an open source electronics software program. You can find instructions, tutorials, and other helpful information at the [Arduino website](https://www.arduino.cc/en/Guide/HomePage).
+The first package you'll need is Arduino IDE, an open source electronics software program you'll use to update the Teensy Arduino board. You can find instructions, tutorials, and other helpful information at the [Arduino website](https://www.arduino.cc/en/Guide/HomePage).
 
 
-The second is Teensy, a software add-on for Arduino that allows you to build and run sketches on the Teensy circuit board. The Teensy board comes with the firmware already installed. You’ll use the Teensy software to update the existing firmware later on, but install it now.
+The second is Teensy, a software add-on for Arduino that allows you to build and run sketches on the Teensy circuit board. The Teensy board comes with the firmware already installed. You’ll use the Teensy software to update the existing firmware later on, but install it now. You may also need to update the Teensy firmware again if Safecast makes its own firmware updates.
 
 
 1. Install [Arduino IDE 1.6.11](https://www.arduino.cc/en/Main/OldSoftwareReleases#previous).
