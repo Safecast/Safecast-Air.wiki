@@ -7,13 +7,12 @@
 3. [Confirming the Device is Connected to Wifi](#confirming-the-device-is-connected-to-wifi)  
     1. [Find Your Router’s IP Address on OS X](#find-your-routers-ip-address-on-os-x)
     2. [Find Your Router’s IP Address on Windows](#find-your-routers-ip-address-on-windows)
-
-
-[Ensuring the Firmware is Up-to-Date](#ensuring-the-firmware-is-up-to-date)  
-[Overview of the Display Panel](#overview-of-the-display-panel)  
-[Verifying Data Submission](#verifying-data-submission)  
-[Verifying That the Device is Logging Data](#verifying-that-the-device-is-logging-data)  
-[Troubleshooting](#troubleshooting)  
+4. [Ensuring the Firmware is Up-to-Date](#ensuring-the-firmware-is-up-to-date)  
+5. [Overview of the Display Panel](#overview-of-the-display-panel)  
+6. [Verifying Data Submission](#verifying-data-submission)  
+7. [Verifying That the Device is Logging Data](#verifying-that-the-device-is-logging-data)  
+8. [Troubleshooting](#troubleshooting)  
+    1. [error: config file](#error:-config-file)
 
 # Introduction
 
