@@ -39,9 +39,13 @@ The device submits the measurements to the Safecast dataset for inclusion in an 
 
 # Powering the Device On
 
-* Just plug it in?
+To turn the device on:
 
-The device is equipped with a LED indicator that lights up when the unit is powered on.
+1. Make sure the air sensor is connected to the PCB. 
+2. Plug the USB into the Teensy.
+3. Plug the USB into a socket. 
+
+The device is equipped with a LED indicator that will automatically illuminate when the unit is powered on. The device does not have an off/on switch.
 
 #Confirming the Device is Connected to Wifi
 
