@@ -12,7 +12,7 @@
 6. [Verifying Data Submission](#verifying-data-submission)  
 7. [Verifying That the Device is Logging Data](#verifying-that-the-device-is-logging-data)  
 8. [Troubleshooting](#troubleshooting)  
-    1. [error: config file](#error:-config-file)
+    1. [error: config file](#error-config-file)
 
 # Introduction
 
