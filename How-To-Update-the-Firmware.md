@@ -1,8 +1,13 @@
 # Table of Contents
 
-[Installing the Firmware](#installing-the-firmware)  
-[Editing the Safecast Text File](#editing-the-safecast-text-file)  
-[Setting Up the Wifi Connection](#setting-up-the-wifi-connection)  
+1. [Installing the Firmware](#installing-the-firmware)  
+    1. [External Packages](#external-packages)
+    2. [Safecast Firmware Files](#safecast-firmware-files)
+    3. [Configuration](#configuration)
+2. [Editing the Safecast Text File](#editing-the-safecast-text-file)  
+3. [Setting Up the Wifi Connection](#setting-up-the-wifi-connection)  
+    1. [About the Safecast API](#about-the-safecast-api)
+
 
 # Installing the Firmware
 
