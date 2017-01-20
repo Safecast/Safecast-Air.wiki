@@ -138,12 +138,13 @@ This section addresses common issues that you may run into while setting up, ass
 
 ## Error: Config File
 
+There are two common configuration file errors:
 
-display.println("error: config file");
-display.println(configuration.errorMsg())
+* display.println("error: config file");  
+* display.println(configuration.errorMsg())
 
 
-The configuration.errMsg() method will return a string which is set when extracting values from the parsed json in the configuration file ... e.g. "no username" or "no wifi_ssid". 
+The configuration.errMsg() message will appear when information is missing from the configuration file. The message will also indicate what information is missing by displaying "no username," "no wifi_ssid," or similar text. 
 
 
 If no message is displayed, then either zero bytes are returned, or the firmware was unable to parse the data in the JSON in the file.  
