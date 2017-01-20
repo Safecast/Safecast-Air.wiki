@@ -7,8 +7,8 @@
 [Confirming the Device is Connected to Wifi](#confirming-the-device-is-connected-to-wifi)  
 [Ensuring the Firmware is Up-to-Date](#ensuring-the-firmware-is-up-to-date)  
 [Overview of the Display Panel](#overview-of-the-display-panel)  
-[Verifying Data Submission](#verifying-data-submission)
-[Verifying That the Device is Logging Data](#verifying-that-the-device-is-logging-data)
+[Verifying Data Submission](#verifying-data-submission)  
+[Verifying That the Device is Logging Data](#verifying-that-the-device-is-logging-data)  
 [Troubleshooting](#troubleshooting)  
 
 # Introduction
