@@ -2,11 +2,18 @@
 
 # Table of Contents
 
-[Introduction](#introduction)  
-[Tools You'll Need](#tools-youll-need)  
-[Parts List](#parts-list)  
-[Electronics Assembly](#electronics-assembly)  
-[Mounting Components and Drilling Instructions](#mounting-components-and-drilling-instructions)  
+1. [Introduction](#introduction)  
+2. [Tools You'll Need](#tools-youll-need)  
+3. [Parts List](#parts-list)  
+4. [Electronics Assembly](#electronics-assembly)  
+5. [Mounting Components and Drilling Instructions](#mounting-components-and-drilling-instructions)  
+    1. [Step 1: Drill Holes for Air Exhaust](#step-1-drill-holes-for-air-exhaust)
+    2. [Step 2: Drill Holes for Air Intake](#step-2-drill-holes-for-air-intake)
+    3. [Step 3: Drill the Hole for the USB Cable](#step-3-drill-the-hole-for-the-USB-cable)
+    4. [Step 4 - Mount the Air Exhaust Plate](#)
+
+
+
 [Next Steps](#next-steps)  
 
 # Introduction
