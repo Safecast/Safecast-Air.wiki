@@ -136,25 +136,32 @@ Each individual file should look like the image below.
 
 This section addresses common issues that you may run into while setting up, assembling, and using the Safecast-Air.
 
-## Error: Config File
+## Errors
 
 There are two common configuration file errors:
 
 * display.println("error: config file");  
 * display.println(configuration.errorMsg())
 
+### error: config file
+
+This error may be due to zero bytes being received or invalid JSON.
+
+#### Zero Bytes
+
+Bad solder joints could cause this sort of problem - either zeros bytes or garbage bytes. There are a number of possible cases - e.g., the OpenLog might not be getting reliable power or ground. Alternatively, there could be an issue with the RX to TX lines between the teensy and the OpenLog. This problem can be fixed easily this with a soldering iron.  
+
+#### Invalid JSON
+
+Another possibility is that the safecast.txt file doesn’t contain valid [JSON](https://developer.mozilla.org/en-US/docs/Glossary/JSON) code. This happens when it has been edited with a text editor that uses UTF-8 encoding instead of ASCII.
+
+
+### configuration.errorMsg()
 
 The configuration.errMsg() message will appear when information is missing from the configuration file. The message will also indicate what information is missing by displaying "no username," "no wifi_ssid," or similar text. 
 
 
 If no message is displayed, then either zero bytes are returned, or the firmware was unable to parse the data in the JSON in the file.  
-  
-### Zero Bytes
+    
 
-Bad solder joints could cause this sort of problem - either zeros bytes or garbage bytes. There are a number of possible cases - e.g., the OpenLog might not be getting reliable power or ground. Alternatively, there could be an issue with the RX to TX lines between the teensy and the OpenLog. This problem can be fixed easily this with a soldering iron.  
-
-### Invalid JSON
-
-Another possibility is that the safecast.txt file doesn’t contain valid [JSON](https://developer.mozilla.org/en-US/docs/Glossary/JSON) code. This happens when it has been edited with a text editor that uses UTF-8 encoding instead of ASCII.  
-
-There is some test firmware for reading data from the OpenLog in the firmware/tests/read_file_test sub-directory. It is just a really short sketch read_file_test.ino which tries to read the SAFECAST.txt configuration file on the SD card. It prints (to the serial console) the number of bytes read and then tries to parse the file. It does this in loop. It could be useful for checking if the hardware is OK.
+There is some test firmware for reading data from the OpenLog in the firmware/tests/read_file_test sub-directory. It is just a really short sketch read_file_test.ino which tries to read the SAFECAST.txt configuration file on the SD card. It prints (to the serial console) the number of bytes read and then tries to parse the file. It does this in loop. It could be useful for checking whether the hardware is OK.
