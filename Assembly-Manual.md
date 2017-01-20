@@ -1,4 +1,4 @@
-## Safecast-Air Kit Assembly Instructions, Version 1 (January, 2017)
+## Safecast Air Kit Assembly Instructions, Version 1 (January, 2017)
 
 # Table of Contents
 
@@ -22,7 +22,7 @@
 
 # Introduction
 
-This manual provides instructions for assembling the [Safecast-Air Quality Monitoring Station kit](https://shop.kithub.cc/products/safecast-air-quality-monitoring-kit-beta-version).
+This manual provides instructions for assembling the [Safecast Air Quality Monitoring Station kit](https://shop.kithub.cc/products/safecast-air-quality-monitoring-kit-beta-version).
 
 We're happy to be able to deliver this high-performance air quality monitor with GPS logging and memory, which is currently being field-tested by Safecast volunteers.
 
@@ -91,13 +91,13 @@ If you have the Some Assembly Required, pre-soldered kit, you can skip the Elect
 
 ## Electronics Assembly
 
-The first step is to assemble the electronic components. To accomplish this, follow the SafeCast Electronics Assembly Instructions. _Note that you should begin with the [Joystick Input](http://safecast.github.io/Safecast-Air/particulate_only/v4_pcb_2.html) section, as we’ve already completed the previous steps for you_.
+The first step is to assemble the electronic components. To accomplish this, follow the Safecast Electronics Assembly Instructions. _Note that you should begin with the [Joystick Input](http://safecast.github.io/Safecast-Air/particulate_only/v4_pcb_2.html) section, as we’ve already completed the previous steps for you_.
 
-[SafeCast Electronics Assembly Instructions](http://safecast.github.io/Safecast-Air/particulate_only/)
+[Safecast Electronics Assembly Instructions](http://safecast.github.io/Safecast-Air/particulate_only/)
 
 ## Mounting Components and Drilling Instructions
 
-After assembling the electronic components, you will need to mount the Safecast-Air parts into the Serpac case. These instructions guide you through the process. This is the first version of the instructions, so not everything is exact. As Beta testers, we look to you to offer ideas on how to improve the design and make this kit easier to build. Please provide all thoughts and feedback in the [Safecast Air forum](https://groups.google.com/forum/#!forum/safecast-air).
+After assembling the electronic components, you will need to mount the Safecast Air parts into the Serpac case. These instructions guide you through the process. This is the first version of the instructions, so not everything is exact. As Beta testers, we look to you to offer ideas on how to improve the design and make this kit easier to build. Please provide all thoughts and feedback in the [Safecast Air forum](https://groups.google.com/forum/#!forum/safecast-air).
   
 
 TIME:    
@@ -106,7 +106,7 @@ TIME:
 
 ### Step 1. Drill Holes for Air Exhaust
 
-Note: When we refer to the left and right side of the Serpac case, the case clasp is facing you. Place the exhaust plate on the right side of the case, in the middle, and trace the circles with your pen or marker. You can use Scotch tape to temporarily hold the plate in place.
+Note that when we refer to the left and right side of the Serpac case, the case clasp is facing you. Place the exhaust plate on the right side of the case, in the middle, and trace the circles with your pen or marker. You can use Scotch tape to temporarily hold the plate in place.
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/1.png)
 
@@ -121,7 +121,7 @@ Note: When we refer to the left and right side of the Serpac case, the case clas
 Note that this is the least precise step of this process. 
 
 
-1. Use your marker and color the intake valve
+1. Use your marker to color the intake valve.
 2. Look at the left side of the case. Place the air sensor in the back left of the box with the intake port facing left.
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/5.png)
@@ -132,23 +132,23 @@ The intake tube should have left a mark on the inside of the case.
 Using your pen or marker, place a mark on the inside of the case where the middle of the port is. 
 
 
-Use a pin or small sharp tool and poke a hole through the middle of the Intake tube.
+Use a pin or small, sharp tool to poke a hole through the middle of the intake tube.
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/6.png)
 
-If you don’t have a small sharp tool that will poke through the case, then looking at the left outside of the case, hold the case up to the light and place a mark that matches the mark you made on the inside of the case. It’s approximately 14 mm under the lip of the case. THIS IS APPROXIMATE.
+If you don’t have a small, sharp tool that will poke through the case, looking at the left outside of the case, hold the case up to the light and place a mark that matches the mark you made on the inside of the case. It’s approximately 14 mm under the lip of the case. THIS IS APPROXIMATE.
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/7.png)
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/8.png)
 
-As you can see here, we made a couple of mistakes when drilling the hole for the air intake port. It’s most important to make sure that the air sensor port will fit through the hole, the sensor will be secure in the case and that the lid will close. We plugged the unused ‘oops’ holes with hot glue. Do not fill the air sensor intake port with glue!
+As you can see here, we made a couple of mistakes when drilling the hole for the air intake port. It’s most important to make sure that the air sensor port will fit through the hole, that the sensor will be secure in the case, and that the lid will close. We plugged the unused ‘oops’ holes with hot glue. Do not fill the air sensor intake port with glue!
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/9.png)
 
 ### Step 3. Drill the Hole for the USB Cable
 
-The drill bit that we suggest using for the other holes isn’t big enough for the head of the USB cable so we suggest drilling two holes side by side.
+Because the drill bit that we suggest using for the other holes isn’t big enough for the head of the USB cable, we suggest drilling two holes side by side.
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/10.png)
 
@@ -158,17 +158,17 @@ Check that the USB head will fit through the hole.
 
 ### Step 4. Mount the Air Exhaust Plate
 
-Cut the aluminum mesh so it’s the same size as the acrylic exhaust plate. Please be careful as it’s sharp metal.
+Cut the aluminum mesh so that it’s the same size as the acrylic exhaust plate. Please be careful, as it’s sharp metal.
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/12.png)
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/13.png)
 
-Place a couple dabs of glue or strong double sided tape on the plate. Be sure to avoid the holes. Glue on the aluminum mesh.
+Place a couple dabs of glue or strong double-sided tape on the plate. Be sure to avoid the holes. Glue on the aluminum mesh.
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/14.png)
 
-Line up the holes of the plate with the holes on the case (with the mesh between the case and the plate). Press firmly to hold in place. This prevents bugs from getting in.
+Line up the holes on the plate with the holes on the case (with the mesh between the case and the plate). Press firmly to hold in place. This prevents bugs from getting in.
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/15.png)
 
@@ -184,16 +184,16 @@ Place the air sensor in the case with the port poking through the hole. Firmly p
 
 ### Step 6. Before Mounting the PCB
 
-We included a couple of jumpers in your parts bag - those black square components. Here’s where to place them.
+We included a couple of jumpers in your parts bag; they are black, square components. Here’s where to place them.
 
-1. On the "UEXT VOUT" header selecting the 5V setting. This is need for the pull-ups on the SHT31 temperature & humidity sensor which are shared with I2C on the UEXT header.   
-2. On the  3VSEL header selecting a 3.3V voltage source - TNY
+1. On the "UEXT VOUT" header selecting the 5V setting. This is needed for the pull-ups on the SHT31 temperature and humidity sensor, which are shared with I2C on the UEXT header.   
+2. On the 3VSEL header selecting a 3.3V voltage source - TNY.
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/18.png)
 
 ### Step 7. Mount the PCB
 
-Using the 4 standoffs and the 8 screws, mount the bottom of the PCB to the acrylic plate. 
+Using the four standoffs and the eight screws, mount the bottom of the PCB to the acrylic plate. 
 
 Stick a few pieces of the double-sided foam tape to the bottom of the acrylic plate, and then mount the plate to the inside right of the case lid.
 
@@ -203,7 +203,7 @@ Stick a few pieces of the double-sided foam tape to the bottom of the acrylic pl
 
 ### Step 8. Plug in the USB and Seal the Hole
 
-Feed the USB cable through the hole and plug it into the Teensy board. Determine how much cord length is required to open and close the case. Unplug the cable and make a knot inside the case where the hole is. This will prevent the cable from sliding out.
+Feed the USB cable through the hole and plug it into the Teensy board. Determine how much cord length is required to open and close the case. Unplug the cable and knot it inside the case, where the hole is. This will prevent the cable from sliding out.
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/21.png)
 
@@ -215,35 +215,35 @@ Glue in the hole to create a seal.
 
 ### Step 9. Plug in the Cables
 
-Plug your air sensor cable into the air sensor and the OPC-N2 header on the PCB. Plug the power cord into a wall. Check that everything boots up as expected. You should start to see readings in about 60 seconds. (See below if you want to use a battery instead of the power cord).
+Plug your air sensor cable into the air sensor and the OPC-N2 header on the PCB. Plug the power cord into a wall socket. Check that everything boots up as expected. You should start to see readings in about 60 seconds (see below if you want to use a battery instead of the power cord).
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/24.png)
 
 ### Step 10. Set Up the Air Kit Outside
 
-Find an appropriate location outside that has access to a power outlet and is easily accessible and not stealable! Plug in the power. Check that it boots up and takes readings (PM 1.0, 2.5, 10, humidity, temperature). Close up the case.
+Find an appropriate location outside that has access to a power outlet, is easily accessible, and that won't attract thieves. Plug in the power. Check that it boots up and takes readings (PM 1.0, 2.5, 10, humidity, and temperature). Close up the case.
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/25.png)
 
 ### Battery Powered
 
-You will notice that there is empty space in the bottom of the Serpac case. That is on purpose. The space allows flexibility as the Beta team determines the best placement of the components. It also allows you to add additional components, such as a battery.
+You will notice that there's empty space in the bottom of the Serpac case. The space is deliberate; it allows flexibility as the Beta team determines the best placement of the components. It also allows you to add more  components, such as a battery.
 
-Note! Using a battery will be extra work for you because you’ll need to charge it frequently.
+Note that using a battery will be extra work for you because you’ll need to charge it frequently.
 
-Use a portable external battery pack for charging phones, etc.  They have their own recharging circuitry and just plug into the teensy's USB port. Here are two recommendations:
+Use a portable external battery pack for charging phones, etc.  They have their own recharging circuitry, and simply plug into the Teensy's USB port. Here are two recommendations:
 
 [https://www.amazon.com/gp/product/B00V9SLR0O/ref=oh_aui_detailpage_o05_s01?ie=UTF8&psc=1](https://www.amazon.com/gp/product/B00V9SLR0O/ref=oh_aui_detailpage_o05_s01?ie=UTF8&psc=1)
 
 [https://www.amazon.com/gp/product/B00H8A2QY8/ref=oh_aui_detailpage_o05_s01?ie=UTF8&psc=1](https://www.amazon.com/gp/product/B00H8A2QY8/ref=oh_aui_detailpage_o05_s01?ie=UTF8&psc=1)
 
-The larger 10400mAh battery will run the sensor for at least 24hr. 
+The larger 10400mAh battery will run the sensor for at least 24 hours. 
 
-Some things to note.  Because they are really chargers they require a minimum current draw. If the current draw is below this they will automatically shutdown after a period of time. The OPC-N2 particulate sensor has a pretty high current draw and is sufficient then on. However, the teensy by itself (no sensor attached)  draws very little current and is below the minimum level. This is only an issue when trying to power the teensy without the OPC-N2 sensor. 
+Because these batteries are really chargers, they require a minimum current draw. If the current draw is below the minimum, they will automatically shutdown after a period of time. The OPC-N2 particulate sensor has a fairly  high current draw, and is sufficient. However, the Teensy by itself (with no sensor attached) draws very little current, and is below the minimum level. This is only an issue when trying to power the Teensy without the OPC-N2 sensor. 
 
-Note, the PCB also has a 5V input. It is possible to battery + voltage regulator to this. Be careful not to attach power to this and the teensy's USB port at the same time unless you've cut the special trace on the bottom on the teensy. There are some notes here: [https://www.pjrc.com/teensy/external_power.html](https://www.pjrc.com/teensy/external_power.html). 
+Note that the PCB also has a 5V input. It is possible to battery + voltage regulator to this. Be careful not to attach power to this and the Teensy's USB port at the same time, unless you've cut the special trace on the bottom on the Teensy. There are some notes here: [https://www.pjrc.com/teensy/external_power.html](https://www.pjrc.com/teensy/external_power.html). 
 
-For the most part the external battery/charging packs are the easiest.  I generally Velcro them into the enclosure so they can be hot swapped. Buy two battery packs and then leave one charging while you use the device. Then swap when they are running low.  They have LED indicators for the battery level. 
+For the most part, the external battery/charging packs are the easiest to use.  I generally Velcro them into the enclosure so they can be hot swapped. Buy two battery packs, and then leave one charging while you use the device. Then swap when they are running low. They have LED indicators for the battery level. 
 
 ## Next Steps
 
