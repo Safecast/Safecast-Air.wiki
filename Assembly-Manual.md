@@ -14,7 +14,7 @@
     5. [Step 5. Mount the Air Sensor](#step-5-mount-the-air-sensor)
     6. [Step 6. Before Mounting the PCB](#step-6-before-mounting-the-pcb)
     7. [Step 7. Mount the PCB](#step-7-mount-the-pcb)  
-    8. [Step 8. Plug in the USB / Seal the Hole](#step-8-plug-in-the-pcb) 
+    8. [Step 8. Plug in the USB and Seal the Hole](#step-8-plug-in-the-usb-and-seal-the-hole) 
     9. [Step 9. Plug in the Cables](#step-9-plug-in-the-cables)
     10. [Step 10. Set Up the Air Kit Outside](#step-10-set-up-the-air-kit-outside)
     11. [Battery Powered](#battery-powered)
@@ -201,7 +201,7 @@ Stick a few pieces of the double-sided foam tape to the bottom of the acrylic pl
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/20.png)
 
-### Step 8. Plug in the USB / Seal the Hole
+### Step 8. Plug in the USB and Seal the Hole
 
 Feed the USB cable through the hole and plug it into the Teensy board. Determine how much cord length is required to open and close the case. Unplug the cable and make a knot inside the case where the hole is. This will prevent the cable from sliding out.
 
