@@ -136,7 +136,7 @@ Each individual file should look like the image below.
 
 # Troubleshooting
 
-This section addresses common issues that you may run into while setting up, assembling, and using the Safecast-Air.
+This section addresses common issues that you may run into while setting up, assembling, and using the Safecast Air.
 
 There are two common configuration file errors:
 
