@@ -111,7 +111,7 @@ The display has three columns. The leftmost column contains labels for the readi
 | FIX   | status of GPS fix |  Displays "true" when the GPS has a fix, and "false" when it does not. This may be a temporary issue due to the movement/visibility of GPS satellites. Note that it can take up to five minutes to get a GPS fix.  |
 | WIFI  | the status of the wifi connection | should read “ok” |
 
-Verifying Data Submission
+# Verifying Data Submission
 If you are a Beta participant, you can confirm that your device is transmitting data to the Safecast database by visiting the URL you received from KitHub. The URL is unique to your device, and includes the device_id at the end of the string. 
 
 Here is a sample URL. Click on the URL to view the data associated with this particular device. 
@@ -119,6 +119,13 @@ Here is a sample URL. Click on the URL to view the data associated with this par
 [http://dev.safecast.org/en-US/measurements.json?device_id=50001](http://dev.safecast.org/en-US/measurements.json?device_id=50001) 
 
 After the Beta period has ended, users will login into the [Safecast site](http://blog.safecast.org/) to retrieve their data. 
+
+# Verifying That the Device is Logging Data
+
+To confirm that your device is logging data on the micro SD card, put it into the micro SD adapter, and then into your computer. If everything is working correctly, you should see a list of log files that looks like the image below.
+
+![list of log files](https://dl.dropboxusercontent.com/u/46299238/KitHub/log-files.png)
+
 
 # Troubleshooting
 
