@@ -10,7 +10,7 @@
     1. [Step 1. Drill Holes for Air Exhaust](#step-1-drill-holes-for-air-exhaust)
     2. [Step 2. Drill Holes for Air Intake](#step-2-drill-holes-for-air-intake)
     3. [Step 3. Drill the Hole for the USB Cable](#step-3-drill-the-hole-for-the-usb-cable)
-    4. [Step 4. Mount the Air Exhaust Plate](#step-4-mount-the-exhaust-plate)
+    4. [Step 4. Mount the Air Exhaust Plate](#step-4-mount-the-air-exhaust-plate)
     5. [Step 5. Mount the Air Sensor](#step-5-mount-the-air-sensor)
     6. [Step 6. Before Mounting the PCB](#step-6-before-mounting-the-pcb)
     7. [Step 7. Mount the PCB](#step-7-mount-the-pcb)  
