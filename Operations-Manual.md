@@ -128,6 +128,9 @@ To confirm that your device is logging data on the micro SD card, put it into th
 
 ![list of log files](https://dl.dropboxusercontent.com/u/46299238/KitHub/log-files.png)
 
+Each individual file should look like the image below.
+
+![an individual log file](https://dl.dropboxusercontent.com/u/46299238/KitHub/log-file-detail.png)
 
 # Troubleshooting
 
