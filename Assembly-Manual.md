@@ -239,12 +239,12 @@ Use a portable external battery pack for charging phones, etc.  They have their 
 
 The larger 10400mAh battery will run the sensor for at least 24 hours. 
 
-Because these batteries are really chargers, they require a minimum current draw. If the current draw is below the minimum, they will automatically shutdown after a period of time. The OPC-N2 particulate sensor has a fairly  high current draw, and is sufficient. However, the Teensy by itself (with no sensor attached) draws very little current, and is below the minimum level. This is only an issue when trying to power the Teensy without the OPC-N2 sensor. 
+Because these batteries are really chargers, they require a minimum current draw. If the current draw is below the minimum, they will automatically shutdown after a period of time. The OPC-N2 particulate sensor has a fairly high current draw, and is sufficient. However, the Teensy by itself (with no sensor attached) draws very little current, and is below the minimum level. This is only an issue when trying to power the Teensy without the OPC-N2 sensor. 
 
 Note that the PCB also has a 5V input. It is possible to battery + voltage regulator to this. Be careful not to attach power to this and the Teensy's USB port at the same time, unless you've cut the special trace on the bottom on the Teensy. There are some notes here: [https://www.pjrc.com/teensy/external_power.html](https://www.pjrc.com/teensy/external_power.html). 
 
-For the most part, the external battery/charging packs are the easiest to use.  I generally Velcro them into the enclosure so they can be hot swapped. Buy two battery packs, and then leave one charging while you use the device. Then swap when they are running low. They have LED indicators for the battery level. 
+For the most part, the external battery/charging packs are the easiest to use.  I generally Velcro them into the enclosure so they can be hot-swapped. Buy two battery packs, and then leave one charging while you use the device. Then swap when they are running low. They have LED indicators for the battery level. 
 
 ## Next Steps
 
-Now you’re ready to use your Safecast-Air! For operating instructions, see the [Operations Manual](https://github.com/Safecast/Safecast-Air/wiki/Operations-Manual).
+Now you’re ready to use your Safecast Air! For operating instructions, see the [Operations Manual](https://github.com/Safecast/Safecast-Air/wiki/Operations-Manual).
