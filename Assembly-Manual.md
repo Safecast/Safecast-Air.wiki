@@ -100,7 +100,7 @@ TIME
 ~30-45 mins
 
 
-### Step 1 - Drill Holes for Air Exhaust
+### Step 1. Drill Holes for Air Exhaust
 
 Note: When we refer to the left and right side of the Serpac case, the case clasp is facing you. Place the exhaust plate on the right side of the case, in the middle, and trace the circles with your pen or marker. You can use Scotch tape to temporarily hold the plate in place.
 
