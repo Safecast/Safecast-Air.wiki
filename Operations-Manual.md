@@ -2,9 +2,13 @@
 
 # Table of Contents
 
-[Introduction](#introduction)  
-[Powering the Device On](#powering-the-device-on)  
-[Confirming the Device is Connected to Wifi](#confirming-the-device-is-connected-to-wifi)  
+1. [Introduction](#introduction)  
+2. [Powering the Device On](#powering-the-device-on)  
+3. [Confirming the Device is Connected to Wifi](#confirming-the-device-is-connected-to-wifi)  
+    1. [Find Your Router’s IP Address on OS X](#find-your-routers-ip-address-on-os-x)
+    2. [Find Your Router’s IP Address on Windows](#find-your-routers-ip-address-on-windows)
+
+
 [Ensuring the Firmware is Up-to-Date](#ensuring-the-firmware-is-up-to-date)  
 [Overview of the Display Panel](#overview-of-the-display-panel)  
 [Verifying Data Submission](#verifying-data-submission)  
@@ -136,27 +140,25 @@ Each individual file should look like the image below.
 
 This section addresses common issues that you may run into while setting up, assembling, and using the Safecast-Air.
 
-## Errors
-
 There are two common configuration file errors:
 
 * display.println("error: config file");  
 * display.println(configuration.errorMsg())
 
-### error: config file
+## error: config file
 
 This error may be due to zero bytes being received or invalid JSON.
 
-#### Zero Bytes
+### Zero Bytes
 
 Bad solder joints could cause this sort of problem - either zeros bytes or garbage bytes. There are a number of possible cases - e.g., the OpenLog might not be getting reliable power or ground. Alternatively, there could be an issue with the RX to TX lines between the teensy and the OpenLog. This problem can be fixed easily this with a soldering iron.  
 
-#### Invalid JSON
+### Invalid JSON
 
 Another possibility is that the safecast.txt file doesn’t contain valid [JSON](https://developer.mozilla.org/en-US/docs/Glossary/JSON) code. This happens when it has been edited with a text editor that uses UTF-8 encoding instead of ASCII.
 
 
-### configuration.errorMsg()
+## configuration.errorMsg()
 
 The configuration.errMsg() message will appear when information is missing from the configuration file. The message will also indicate what information is missing by displaying "no username," "no wifi_ssid," or similar text. 
 
