@@ -9,7 +9,7 @@
 5. [Mounting Components and Drilling Instructions](#mounting-components-and-drilling-instructions)  
     1. [Step 1. Drill Holes for Air Exhaust](#step-1-drill-holes-for-air-exhaust)
     2. [Step 2. Drill Holes for Air Intake](#step-2-drill-holes-for-air-intake)
-    3. [Step 3. Drill the Hole for the USB Cable](#step-3-drill-the-hole-for-the-USB-cable)
+    3. [Step 3. Drill the Hole for the USB Cable](#step-3-drill-the-hole-for-the-usb-cable)
     4. [Step 4. Mount the Air Exhaust Plate](#step-4-mount-the-exhaust-plate)
     5. [Step 5. Mount the Air Sensor](#step-5-mount-the-air-sensor)
     6. [Step 6. Before Mounting the PCB](#step-6-before-mounting-the-pcb)
@@ -100,7 +100,7 @@ The first step is to assemble the electronic components. To accomplish this, fol
 After assembling the electronic components, you will need to mount the Safecast-Air parts into the Serpac case. These instructions guide you through the process. This is the first version of the instructions, so not everything is exact. As Beta testers, we look to you to offer ideas on how to improve the design and make this kit easier to build. Please provide all thoughts and feedback in the [Safecast Air forum](https://groups.google.com/forum/#!forum/safecast-air).
   
 
-TIME
+TIME:    
 ~30-45 mins
 
 
