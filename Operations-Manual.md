@@ -108,7 +108,7 @@ The display has three columns. The leftmost column contains labels for the readi
 | PM10  | particulate matter 10 microns or less in diameter | in micrograms per cubic meter of air |
 | TEMP  | temperature | in degrees Celsius |
 | HUMD  | relative humidity | as a percentage of water vapor in the air |
-| FIX   | status of GPS fix |  true - the GPS has a fix, false -  the GPS does not have a fix (this may be a temporary issue due to the movement/visibility of GPS satellites). Note that it can take up to 5 minutes to get a GPS fix.  |
+| FIX   | status of GPS fix |  Displays "true" when the GPS has a fix, and "false" when it does not. This may be a temporary issue due to the movement/visibility of GPS satellites. Note that it can take up to 5 minutes to get a GPS fix.  |
 | WIFI  | the status of the wifi connection | should read “ok” |
 
 Verifying Data Submission
