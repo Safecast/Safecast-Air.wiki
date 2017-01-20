@@ -55,7 +55,7 @@ While this link goes directly to the location of the firmware files, you’ll ne
 
 ## Configuration
 
-Configure Arduino so that it recognizes the teensy board, and make sure that your Arduino sketchbook location is pointing to the location where you just added the Safecast-Air firmware files on your local drive.
+Configure Arduino so that it recognizes the Teensy board, and make sure that your Arduino sketchbook location is pointing to the location where you just added the Safecast Air firmware files on your local drive.
 
 1. Connect the Teensy to your computer using a USB cable.
 
@@ -68,7 +68,7 @@ Configure Arduino so that it recognizes the teensy board, and make sure that you
     ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/about-arduino.png)
 
 5. Browse to the location of your Safecast-Air-Master firmware download and select the firmware subfolder.
-6. Go to **File | Open**, then navigate to the firmware/particulate_only subdirectory.  Select the particulate_only.ino file. 
+6. Go to **File | Open**, then navigate to the firmware/particulate_only subdirectory. Select the particulate_only.ino file. 
 7. Configure the settings for the Teensy board.
     * Go to **Tools | Board** and select the board type (Teensy 3.1/3.2). 
     * Go to **Tools | USB** Type and select the  USB type (Serial). 
@@ -113,7 +113,7 @@ The second to last line, opcn2_ids, contains information about the particulate s
 
 Your device is designed to submit data to the Safecast database through the Safecast API. To enable data submission, you’ll need to obtain an API key. The key is a credential that gives you access to the API, much like a username and password give you access to an email account.
 
-If you’re a Safecast-Air beta tester, we’ll send you the API key privately. Once the kit is out of beta testing, users will [register on the Safecast site](https://api.safecast.org/en-US/users/sign_up) to get an API key. 
+If you’re a Safecast Air beta tester, we’ll send you the API key privately. Once the kit is out of beta testing, users will [register on the Safecast site](https://api.safecast.org/en-US/users/sign_up) to get an API key. 
 
 You can learn about how the Safecast API works by visiting the [API documentation](https://api.safecast.org/).
 
