@@ -64,7 +64,7 @@ If you have the Some Assembly Required, pre-soldered kit, you can skip the Elect
 * 7 pos female header
 * Resistor array, isolated
 * Schmitt buffer
-* Adafruit temperature humidity breakout
+* [Adafruit temperature humidity breakout](https://cdn-shop.adafruit.com/product-files/2857/Sensirion_Humidity_SHT3x_Datasheet_digital-767294.pdf)
 * P-Channel MOSFET (SOT-323)
 * PCB with surface mounts
 * Custom Cables for the OPC-N2 (Particle counter)
