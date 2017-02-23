@@ -96,7 +96,7 @@ Before you proceed, make sure that you’ve already installed the firmware files
 
 If you’re new to updating Arduino, we also suggest you complete this [quick tutorial](https://www.pjrc.com/teensy/tutorial.html). Start with "Install Arduino," and then practice with the Blink exercise. You will then apply this same logic to upload the Safecast files.
 
-
+Thank you to Safecast Air Beta Tester John Stanke for [outlining the steps to update the firmware](https://groups.google.com/d/msg/safecast-air/si-nY-za8uk/oQ7HGELxFQAJ).
 
 # Overview of the Display Panel 
 
