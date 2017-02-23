@@ -94,9 +94,8 @@ Before using your device, you will need to make sure it is using the latest vers
 Before you proceed, make sure that you’ve already installed the firmware files and related software. 
 
 
-If you’re new to updating Arduino, we also suggest you complete this quick tutorial. Start with "Install Arduino," and then practice with the Blink exercise. You will then apply this same logic to upload the Safecast files.
+If you’re new to updating Arduino, we also suggest you complete this [quick tutorial](https://www.pjrc.com/teensy/tutorial.html). Start with "Install Arduino," and then practice with the Blink exercise. You will then apply this same logic to upload the Safecast files.
 
-MORE TO ADD HERE?
 
 
 # Overview of the Display Panel 
