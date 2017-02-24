@@ -62,7 +62,7 @@ If you have the Some Assembly Required, pre-soldered kit, you can skip the Elect
 * Slide switch
 * 9 pos female header
 * Adafruit Ultimate GPS Breakout
-* XBEE or RN-XV WiFly
+* ESP8266 Wee wifi module (replaced WiFly)
 * 2mm 10pin XBee Socket
 * 8 pos female header
 * Monochrome 1.3” 128x64 OLED graphic display
