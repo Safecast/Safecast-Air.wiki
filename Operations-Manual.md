@@ -63,7 +63,7 @@ You can pull up the interface by plugging your router’s IP address into any br
 
 ## Find Your Router’s IP Address on OS X
  
-1. Click on the **wifi icon** in your computer’s menu bar.
+1. Click on the **Wi-Fi icon** in your computer’s menu bar.
 2. Select **Open Network Preferences**.
 3. Click on the **Advanced…** button.
 4. Select the **TCP/IP** tab. 
