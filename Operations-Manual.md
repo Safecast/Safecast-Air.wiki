@@ -100,7 +100,7 @@ Thank you to Safecast Air Beta Tester John Stanke for [outlining the steps to up
 
 # Overview of the Display Panel 
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/safecast-air-display.JPG)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/safecast-air-display.JPG]]
 
 The display has three columns. The leftmost column contains labels for the readings, the middle column shows the readings themselves, and the last column displays the unit of measurement.
 
@@ -127,11 +127,11 @@ After the Beta period has ended, users will login into the [Safecast site](http:
 
 To confirm that your device is logging data on the micro SD card, put it into the micro SD adapter, and then into your computer. If everything is working correctly, you should see a list of log files that looks like the image below.
 
-![list of log files](https://dl.dropboxusercontent.com/u/46299238/KitHub/log-files.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/log-files.png]]
 
 Each individual file should look like the image below.
 
-![an individual log file](https://dl.dropboxusercontent.com/u/46299238/KitHub/log-file-detail.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/log-file-detail.png]]
 
 # Troubleshooting
 
