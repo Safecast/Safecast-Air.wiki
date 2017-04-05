@@ -70,11 +70,11 @@ Note that when we refer to the left and right side of the Serpac case, the case 
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/1.png]]
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/2.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/2.png]]
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/3.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/3.png]]
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/4.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/4.png]]
 
 ### Step 2. Drill Holes for Air Intake
 
