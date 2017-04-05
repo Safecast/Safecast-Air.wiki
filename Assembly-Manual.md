@@ -1,4 +1,4 @@
-## Safecast Air Kit Assembly Instructions, Version 1 (January, 2017)
+## Safecast Air Kit Assembly Instructions, PCB Version 01.R4, Document Version 1 (Updated April 2017)
 
 # Table of Contents
 
@@ -28,9 +28,9 @@ We're happy to be able to deliver this high-performance air quality monitor with
 
 These instructions cover both versions of the kit. 
 
-The Assembly Required version involves three phases: setting up the build environment, electronics assembly, and mounting the hardware. This kit requires approximately two to four hours to complete.
+The **Assembly Required version** involves three phases: setting up the build environment, electronics assembly, and mounting the hardware. This kit requires approximately two to four hours to complete.
 
-The Some Assembly Required version comes with a pre-soldered printed circuit board (PCB) that powers on. Assembly involves setting up the build environment and mounting the electronics in the Serpac case. The estimated build time for this version of the kit is one hour.
+The **Some Assembly Required version** comes with a pre-soldered printed circuit board (PCB) that powers on. Assembly involves setting up the build environment and mounting the electronics in the SE120 Serpac protective case. The estimated build time for this version of the kit is one hour.
 
 You can purchase a kit at [KitHub.cc](https://shop.kithub.cc/collections/environmental-monitoring-kits/products/safecast-air-quality-monitoring-kit-beta-version).
 
