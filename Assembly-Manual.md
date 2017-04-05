@@ -84,7 +84,7 @@ Note that this is the least precise step of this process.
 1. Use your marker to color the intake valve.
 2. Look at the left side of the case. Place the air sensor in the back left of the box with the intake port facing left.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/5.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/5.png]]
 
 The intake tube should have left a mark on the inside of the case.
 
@@ -94,27 +94,27 @@ Using your pen or marker, place a mark on the inside of the case where the middl
 
 Use a pin or small, sharp tool to poke a hole through the middle of the intake tube.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/6.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/6.png]]
 
 If you don’t have a small, sharp tool that will poke through the case, looking at the left outside of the case, hold the case up to the light and place a mark that matches the mark you made on the inside of the case. It’s approximately 14 mm under the lip of the case. THIS IS APPROXIMATE.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/7.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/7.png]]
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/8.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/8.png]]
 
 As you can see here, we made a couple of mistakes when drilling the hole for the air intake port. It’s most important to make sure that the air sensor port will fit through the hole, that the sensor will be secure in the case, and that the lid will close. We plugged the unused ‘oops’ holes with hot glue. Do not fill the air sensor intake port with glue!
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/9.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/9.png]]
 
 ### Step 3. Drill the Hole for the USB Cable
 
 Because the drill bit that we suggest using for the other holes isn’t big enough for the head of the USB cable, we suggest drilling two holes side by side.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/10.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/10.png]]
 
 Check that the USB head will fit through the hole.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/11.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/11.png]]
 
 ### Step 4. Mount the Air Exhaust Plate
 
