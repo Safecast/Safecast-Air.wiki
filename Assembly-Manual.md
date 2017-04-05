@@ -68,7 +68,7 @@ TIME:
 
 Note that when we refer to the left and right side of the Serpac case, the case clasp is facing you. Place the exhaust plate on the right side of the case, in the middle, and trace the circles with your pen or marker. You can use Scotch tape to temporarily hold the plate in place.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/1.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/1.png]]
 
 ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/2.png)
 
