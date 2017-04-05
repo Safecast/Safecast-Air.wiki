@@ -25,10 +25,10 @@ The second is Teensy, a software add-on for Arduino that allows you to build and
 2. Install [Teensy 3.2](https://www.pjrc.com/teensy/teensyduino.html). _Caution: if you navigate to the Download+Install link and select the software, you will get the latest version, which is 1.34. This is not the version you need. Be sure to download either version 1.32 or 1.33._
 3. After the download is complete, open the main project folder, **pjrc_2016_12_14**. Open the **teensy** subfolder, then the **td_133** folder. This folder contains an installation file for each supported operating system.
 
-    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/teensy-folders.png)
+    [[https://github.com/Safecast/Safecast-Air/blob/master/images/teensy-folders.png]]
 4. Double-click on the file that corresponds to your computer’s operating system to begin the installation. 
 5. Follow the prompts and complete the installation process.
-    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/teensy-install.png)
+    [[https://github.com/Safecast/Safecast-Air/blob/master/images/teensy-install.png]]
 
 ## Safecast Firmware Files
 
@@ -39,15 +39,15 @@ While this link goes directly to the location of the firmware files, you’ll ne
 
 1. Click on the **[Safecast-Air](https://github.com/Safecast/Safecast-Air) breadcrumb link**.
 
-    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/github-breadcrumb-link.png)
+    [[https://github.com/Safecast/Safecast-Air/blob/master/images/github-breadcrumb-link.png]]
 
 2. Click the green **Clone or download** button.
 
-    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/clone.png)
+    [[https://github.com/Safecast/Safecast-Air/blob/master/images/clone.png]]
        
 3. Select **Download ZIP**.
 
-    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/zip.png)
+    [[https://github.com/Safecast/Safecast-Air/blob/master/images/zip.png]]
 
 4. After the file downloads, move it a folder that makes sense, such as a “KitHub” folder.
 
@@ -59,7 +59,7 @@ Configure Arduino so that it recognizes the Teensy board, and make sure that you
 
 1. Connect the Teensy to your computer using a USB cable.
 
-    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/usb.png)
+    [[https://github.com/Safecast/Safecast-Air/blob/master/images/usb.png]]
         
 2. Launch the Arduino IDE application.
 3. From the Arduino menu, select About Arduino.
