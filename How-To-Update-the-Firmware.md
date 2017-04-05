@@ -65,7 +65,7 @@ Configure Arduino so that it recognizes the Teensy board, and make sure that you
 3. From the Arduino menu, select About Arduino.
 4. You should see the following window with the Arduino 1.6.11 and Teensyduino 1.33 indicated at the top. This verifies that you are ready to configure the setup.
 
-    ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/about-arduino.png)
+    [[https://github.com/Safecast/Safecast-Air/blob/master/images/about-arduino.png]]
 
 5. Browse to the location of your Safecast-Air-Master firmware download and select the firmware subfolder.
 6. Go to **File | Open**, then navigate to the firmware/particulate_only subdirectory. Select the particulate_only.ino file. 
@@ -78,11 +78,11 @@ Configure Arduino so that it recognizes the Teensy board, and make sure that you
     * Build the firmware by selecting the **Sketch | Verify/Compile** menu item (or the "check mark" menu icon).
     * Go to **File | Sketchbook | particulate_only**.
 
-        ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/sketch.png)
+        [[https://github.com/Safecast/Safecast-Air/blob/master/images/sketch.png]]
 
     * After the sketch loads, select **Sketch | Upload** (or the "right arrow" menu icon) to upload the firmware to your Teensy 3.2. 
 
-        ![](https://dl.dropboxusercontent.com/u/46299238/KitHub/upload-sketch.png)
+        [[https://github.com/Safecast/Safecast-Air/blob/master/images/upload-sketch.png]]
 
         The sketch should compile and create a hex file, then load it onto the Teensy board. You may have to push the silver button on the Teensy. You should note any errors that may occur during this process. Errors will appear at the bottom of the Arduino screen.
 
@@ -105,7 +105,7 @@ The SD card comes with two pre-loaded files, config.txt and safecast.txt. You do
 
 After completing these steps, your safecast.txt file should look like this:
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/safecast-txt.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/safecast.txt.png]]
 
 The second to last line, opcn2_ids, contains information about the particulate sensor. The last line contains IDs for the humidity and temperature sensors.
 
