@@ -177,17 +177,17 @@ Glue in the hole to create a seal.
 
 Plug your air sensor cable into the air sensor and the OPC-N2 header on the PCB. Plug the power cord into a wall socket. Check that everything boots up as expected. You should start to see readings in about 60 seconds (see below if you want to use a battery instead of the power cord).
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/24.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/24.png]]
 
 ### Step 10. Set Up the Air Kit Outside
 
 Find an appropriate location outside that has access to a power outlet, is easily accessible, and that won't attract thieves. Plug in the power. Check that it boots up and takes readings (PM 1.0, 2.5, 10, humidity, and temperature). Close up the case.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/25.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/25.png]]
 
 ### Battery Powered
 
-You will notice that there's empty space in the bottom of the Serpac case. The space is deliberate; it allows flexibility as the Beta team determines the best placement of the components. It also allows you to add more  components, such as a battery.
+You will notice that there's empty space in the bottom of the Serpac case. The space is deliberate; it allows flexibility as the Beta team determines the best placement of the components. It also allows you to add more components, such as a battery.
 
 Note that using a battery will be extra work for you because you’ll need to charge it frequently.
 
