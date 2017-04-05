@@ -120,27 +120,27 @@ Check that the USB head will fit through the hole.
 
 Cut the aluminum mesh so that it’s the same size as the acrylic exhaust plate. Please be careful, as it’s sharp metal.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/12.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/12.png]]
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/13.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/13.png]]
 
 Place a couple dabs of glue or strong double-sided tape on the plate. Be sure to avoid the holes. Glue on the aluminum mesh.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/14.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/14.png]]
 
 Line up the holes on the plate with the holes on the case (with the mesh between the case and the plate). Press firmly to hold in place. This prevents bugs from getting in.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/15.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/15.png]]
 
 ### Step 5. Mount the Air Sensor
 
 Place a strip of double-sided foam tape on the left side of the air sensor next to the intake port.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/16.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/16.png]]
 
 Place the air sensor in the case with the port poking through the hole. Firmly press the sensor against the inside wall of the case.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/17.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/17.png]]
 
 ### Step 6. Before Mounting the PCB
 
