@@ -149,7 +149,7 @@ We included a couple of jumpers in your parts bag; they are black, square compon
 1. On the "UEXT VOUT" header selecting the 5V setting. This is needed for the pull-ups on the SHT31 temperature and humidity sensor, which are shared with I2C on the UEXT header.   
 2. On the 3VSEL header selecting a 3.3V voltage source - TNY.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/18.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/18.png]]
 
 ### Step 7. Mount the PCB
 
@@ -157,21 +157,21 @@ Using the four standoffs and the eight screws, mount the bottom of the PCB to th
 
 Stick a few pieces of the double-sided foam tape to the bottom of the acrylic plate, and then mount the plate to the inside right of the case lid.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/19.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/19.png]]
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/20.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/20.png]]
 
 ### Step 8. Plug in the USB and Seal the Hole
 
 Feed the USB cable through the hole and plug it into the Teensy board. Determine how much cord length is required to open and close the case. Unplug the cable and knot it inside the case, where the hole is. This will prevent the cable from sliding out.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/21.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/21.png]]
 
 Glue in the hole to create a seal.
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/22.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/22.png]]
 
-![](https://dl.dropboxusercontent.com/u/46299238/KitHub/hardware-mounting-instructions/23.png)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/23.png]]
 
 ### Step 9. Plug in the Cables
 
