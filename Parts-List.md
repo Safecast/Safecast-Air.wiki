@@ -44,7 +44,7 @@
 
 REF | Qty | Description | Vendor | Part # |
 --- | --- | ----------- | ------ | ------ |
-| #R1-23 (odd) [1] | 12 | 68k resistor (±0.1%; SMD, 0805) |Digikey | YAG1958CT-ND |
+| #R1-23 (odd) [1] | 12 | 68k&U+03A9; resistor (±0.1%; SMD, 0805) |Digikey | YAG1958CT-ND |
 | R2-24 (even) [1] | 12 | 20k resistor |±0.1%; SMD, 0805) | Digikey | P20KDACT-ND |
 | R25 | 1 | 22  resistor (±5%; SMD, 0805) | Digikey | RMCF0805JT22R0CT-ND |
 | R26 | 1 | 10k resistor (±5%; SMD, 0805) | Digikey | 311-10KARCT-ND |
