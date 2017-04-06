@@ -50,7 +50,7 @@ REF | Qty | Description | Vendor | Part # |
 | R26 | 1 | 10k&ohm; resistor (±5%; SMD, 0805) | Digikey | 311-10KARCT-ND |
 | R27 | 1 | 20k&ohm; resistor (±5%; SMD, 0805) | Digikey | 311-20.0KCRCT-ND |
 | R28 | 1 | 12k resistor (±5%; SMD, 0805) | Digikey | 311-12KARCT-ND |
-| R29, R30 | 24.7k&ohm; resistor (±5%; SMD, 0805) -I2C pull-up | Digikey | 311-4.70KCRCT-ND | 
+| R29, R30 | 2 | 4.7k&ohm; resistor (±5%; SMD, 0805) -I2C pull-up | Digikey | 311-4.70KCRCT-ND | 
 | C1 | 1 | 0.1&mu;f ceramic capacitor (SMD, 0805) | Digikey | 311-1361-1-ND |
 | P1, P2[1] | 2 | Mini shroudedheader, 5x2 | Digikey | WM18560-ND |
 | P3 | 1 | Shrouded header, 5x2 | Digikey | S9169-ND |
