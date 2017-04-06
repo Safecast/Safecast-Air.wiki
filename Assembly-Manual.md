@@ -22,7 +22,7 @@
 
 # Introduction
 
-This manual provides instructions for assembling the [Safecast Air Quality Monitoring Station kit](https://shop.kithub.cc/products/safecast-air-quality-monitoring-kit-beta-version).
+This manual provides instructions for assembling the [Safecast Air Quality Monitoring Station kit](https://shop.kithub.cc/products/safecast-air-quality-monitoring-kit-beta-version) for the "Particulate Only" application.
 
 We're happy to be able to deliver this high-performance air quality monitor with GPS logging and memory, which is currently being field-tested by Safecast volunteers.
 
