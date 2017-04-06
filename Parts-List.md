@@ -34,7 +34,7 @@ REF | Qty | Description | Vendor | Part # |
 | U9 | 1 | Adafruit temperature/humiditybreakout | Adafruit/Digikey | 2857/1528-1540-ND | 
 | Q1 | 1 | P-Channel MOSFET (SOT-323) | Digikey | DMP2160UWDICT-ND | 
 
-The kit also contains the following items:
+**The kit also contains the following items:**
 
 - [Particulate Sensor OPC-N2](http://www.alphasense.com/index.php/products/optical-particle-counter/)
 - Custom cable for the OPC-N2 Particle Counter (6 wires)
