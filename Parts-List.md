@@ -45,12 +45,12 @@
 REF | Qty | Description | Vendor | Part # |
 --- | --- | ----------- | ------ | ------ |
 | #R1-23 (odd) [1] | 12 | 68k&ohm; resistor (±0.1%; SMD, 0805) |Digikey | YAG1958CT-ND |
-| R2-24 (even) [1] | 12 | 20k resistor |±0.1%; SMD, 0805) | Digikey | P20KDACT-ND |
-| R25 | 1 | 22  resistor (±5%; SMD, 0805) | Digikey | RMCF0805JT22R0CT-ND |
-| R26 | 1 | 10k resistor (±5%; SMD, 0805) | Digikey | 311-10KARCT-ND |
-| R27 | 1 | 20k resistor (±5%; SMD, 0805) | Digikey | 311-20.0KCRCT-ND |
+| R2-24 (even) [1] | 12 | 20k&ohm; resistor |±0.1%; SMD, 0805) | Digikey | P20KDACT-ND |
+| R25 | 1 | 22&ohm; resistor (±5%; SMD, 0805) | Digikey | RMCF0805JT22R0CT-ND |
+| R26 | 1 | 10k&ohm; resistor (±5%; SMD, 0805) | Digikey | 311-10KARCT-ND |
+| R27 | 1 | 20k&ohm; resistor (±5%; SMD, 0805) | Digikey | 311-20.0KCRCT-ND |
 | R28 | 1 | 12k resistor (±5%; SMD, 0805) | Digikey | 311-12KARCT-ND |
-| R29, R30 | 24.7k resistor (±5%; SMD, 0805) -I2C pull-up | Digikey | 311-4.70KCRCT-ND | 
+| R29, R30 | 24.7k&ohm; resistor (±5%; SMD, 0805) -I2C pull-up | Digikey | 311-4.70KCRCT-ND | 
 | C1 | 1 | 0.1f ceramic capacitor (SMD, 0805) | Digikey | 311-1361-1-ND |
 | P1, P2[1] | 2 | Mini shroudedheader, 5x2 | Digikey | WM18560-ND |
 | P3 | 1 | Shrouded header, 5x2 | Digikey | S9169-ND |
@@ -73,7 +73,7 @@ REF | Qty | Description | Vendor | Part # |
 | U6 | 2 | 14 pos. female header | Digikey | S7012-ND | 
 | U6 | 2 | 5 pos. female header | Digikey | S6103-ND |
 | U6 | 2 | 7 pos. female header | Digikey | S7005-ND | 
-| U7 | 1 | 1kresistor array, 4xisolated | Digikey | 4608X-2-102LF-ND | 
+| U7 | 1 | 1k&ohm; resistor array, 4x isolated | Digikey | 4608X-2-102LF-ND | 
 | U8 | 1 | Schmitt Trigger | Digikey | TC7SZ17FU(T5LJFTCT-ND) |
 | U9 | 1 | Adafruit temperature/humiditybreakout | Adafruit/Digikey | 2857/1528-1540-ND | 
 | Q1 | 1 | P-Channel MOSFET (SOT-323) | Digikey | DMP2160UWDICT-ND | 
