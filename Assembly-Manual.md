@@ -304,7 +304,70 @@ They must be soldered to the main board, with the exception of the Teensyduino, 
 
 Caption: Placement Guide for Breakout Modules
 
- 
+#### OpenLog Memory Unit
+
+This unit writes the data to a micro-SD card.
+
+Caption: OpenLog Unit with MicroSD Card
+
+- A 6-pin length of male header goes into the 6 holes at the top of the "OPEN LOG" spot on the main board; the long pins should be facing up.
+- Solder the 6 pins of the header to the OpenLog from above. 
+    NOTE: The other 4-holes of the OpenLog module remain unused. 
+
+Caption: OpenLog Unit soldered on main board 
+
+The MicroSD card is inserted into the MicroSD slot with the card's gold terminals facing up. Gently push the card in until it clicks into place.
+
+#### Pololu 3.3 V Switching Regulator
+
+This unit writes the data to a micro-SD card.
+
+Place the Pololu 3V3 module onto the 4-pin header with the components side facing down, and solder in place as shown in the image below:
+
+Caption: 3.3 V Switching Regulator soldered in place
+
+#### Temperature/Humidity Sensor
+
+Place the temperature/humidity sensor onto the 7-pin header, and solder in place as shown in the following image:
+
+Caption: Temperature/humidity sensor soldered in place
+
+#### GPS Module
+
+***GPS:*** Global Positioning System receiver. Makes it possible to precisely locate where the readings are taken.
+
+**NOTE:** The unit comes with a male pin header strip and a metal battery clip.
+
+Caption: GPS Complete Kit
+
+The battery clip is not absolutely necessary, and in fact can be ignored. The male header shall be cut to a 9 position length and soldered to the GPS module as described further.
+
+#### Pin header Assembling 
+
+- Mount two female-female standoffs to the main board, fixing them with two screws from the backside. These standoffs will help keep the header properly positioned while soldering it.
+- Place the GPS board on its 9-pin male header, and fasten the board to the standoffs with a couple of screws.
+- Solder the 9 pins male header to the top of the GPS breakout.
+
+Caption: GPS board with headers (back side)
+
+#### Battery Clip
+
+**NOTE:** This step is not necessary, and can be skipped to simplify the procedure.  
+
+- Wet with a thin layer of solder the battery clip contacts and their PCB pads
+
+Caption: Preparing the battery clip mount
+
+- Secure the GPS board in a vise (or with a “third hand”), with the components facing down.
+- Using tweezers, keep the clip in place AND well centered on the two pads of the PCB. Then solder it:
+
+Caption: Battery clip soldering
+
+#### Trimming the GPS Standoffs
+
+With the battery clip in place, the two metal standoffs may touch the (very close) battery clip and get at the positive voltage of the battery. 
+
+If necessary, this contact can be avoided by trimming the edges of the standoffs, as shown in the following images:
 
 ## Mounting Components and Drilling Instructions
 
