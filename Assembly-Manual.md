@@ -12,6 +12,8 @@
         3. [Solder Flux Residue Cleaning](#solder-flux-residue-cleaning)
     2. [Safecast V0.1R4 Change Notes](#safecast-v0.1r4-change-notes)
     3. [Sort and Check Parts](#sort-and-check-parts)
+    4. [Main Printed Circuit Board Layout](#main-printed-circuit-board-layout)
+    5. [Resistor Array and Joystick Placement](#resistor-array-and-joystick-placement)
 5. [Mounting Components and Drilling Instructions](#mounting-components-and-drilling-instructions)  
     1. [Step 1. Drill Holes for Air Exhaust](#step-1-drill-holes-for-air-exhaust)
     2. [Step 2. Drill Holes for Air Intake](#step-2-drill-holes-for-air-intake)
