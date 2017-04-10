@@ -92,6 +92,7 @@ The first step is to assemble the electronic components.
 
 - You can find [basic resources on soldering](http://www.almit.com/dloads/Agents/Hand%20Solder%20Training.pdf) and [how to identify and avoid the most common soldering problems](https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems) on the Internet. 
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/solder-joint-examples.png]]
 
 Caption: Solder Joint Examples (from Adafruit)
 
