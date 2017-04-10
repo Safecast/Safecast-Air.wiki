@@ -505,10 +505,29 @@ e) Take the AC power cord, and cut away the female receptacle:
 Caption: Cutting away the socket
 
 f) Insert the free end of the AC cable into the grommet.
-
 g) Remove the outer sheath of the 2-core mains cable for a length of about 6 cm.
 
 Caption: Preparing the AC cord
+
+h) Take care not to damage the insulation of the inner wires. For instance: with a sharp blade, make an initial shallow cut around the jacket. Bend the cable at the cut and make small, gentle cuts until the jacket pulls away and exposes the inner wires.
+i) Strip bare the ends of the two inner wires (blue and brown) for about 4÷5 mm, and twist them so to avoid loose strand-ends that may cause short-circuits.
+j) Insert the twisted strands into the PCB holes and solder them.
+
+Caption: Soldering the AC wires to the PCB
+
+k) Wrap a cable tie around the AC cable and tighten it as shown in the following image:
+
+Caption: AC wires secured with a cable tie
+
+l) Insert the PCB into the body (backshell) of the wall adapter:
+
+Caption: Wall adapter with PCB back in place
+
+m) Close the wall adapter and secure it by tightening the fixing screw.
+
+Caption: Finished wall adapter with Europlug
+
+
 
 ## Mounting Components and Drilling Instructions
 
