@@ -1,5 +1,5 @@
 ## Safecast Air Kit Assembly Instructions, PCB Version 01.R4, Document Version 1 (Updated April 2017)
-
+pre-t
 # Table of Contents
 
 1. [Introduction](#introduction)  
@@ -408,6 +408,38 @@ f) Once the alignment is correct solder the remaining terminals.
 Caption: Pre-tinning for SMT header firts end soldering
 
 Caption: SMT header soldered
+
+##### 14 pos.and 5 pos. headers mount 
+
+Continue by installing two 14 pin headers on the sides
+
+Caption: 14 pos. headers in place
+
+**NOTE:** The plastic body of the 5 pos. header that must be placed at the end of the Teensy module could slightly interfere with the end of the adjacent SMT header (see previous image). 
+
+a) Verify the situation, and should the problem occur proceed by trimming one side of the 5 pin terminal case (the one looking towards the SMT header), rubbing it on sandpaper.
+
+Caption: Example of misaligned end header
+
+Caption: Thinning the 5 pos. end header
+
+b) If necessary, using a sharp cutter tool remove also a bit of plastic from the end of the SMT header:
+
+Caption: Trimming the SMTheader case
+
+c) Solder the 5 pos. header in place, verifying that it is correctly aligned with the end pins of the two 14 pos. headers.
+d) Reposition if required by reheating the soldered terminal.
+
+##### Modified 5 pos. header mount
+
+Caption: Place for modified 5-pin header
+
+Take the last 5 pos. terminal. Remove the second pin by simply pulling it out of the assembly. Solder the modified header to the Teensy board:
+
+Caption: Pin Removal
+
+Caption: Completed Teensy board
+
 
 
 
