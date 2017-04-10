@@ -68,9 +68,6 @@ If you have the Some Assembly Required, pre-soldered kit, you can skip the Elect
 * Needle-nosed pliers
 * Nippers (for cutting component leads)
 
-## Parts List
-
-See the Parts List [here](https://github.com/Safecast/Safecast-Air/wiki/Parts-List). 
 
 ## Electronics Assembly
 
@@ -94,7 +91,7 @@ The first step is to assemble the electronic components.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/solder-joint-examples.png]]
 
-Caption: Solder Joint Examples (from Adafruit)
+_Caption: Solder Joint Examples (from Adafruit)_
 
 **NOTE:**
 
