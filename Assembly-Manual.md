@@ -14,6 +14,21 @@ pre-t
     3. [Sort and Check Parts](#sort-and-check-parts)
     4. [Main Printed Circuit Board Layout](#main-printed-circuit-board-layout)
     5. [Resistor Array and Joystick Placement](#resistor-array-and-joystick-placement)
+    6. [Ext. 5 V Terminal Block and Slide Switch](#ext-5-v-terminal-block-and-slide-switch)
+    7. [Shrouded Headers Placement](#shrouded-headers-placement)
+    8. [Pin Headers: General Information](#pin-headers-general-information)
+    9. [Male Headers Placement](#male-headers-placement)
+    10. [Female Headers Placement](#female-headers-placement)
+    11. [Daughter Boards](#daughter-boards)
+        1. [OpenLog Memory Unit](#openlog-memory-unit)
+        2. [Pololu 3.3 V Switching Regulator](#pololu-3.3-v-switching-regulator)
+        3. [Temperature and Humidity Sensor](#temperature-and-humidity-sensor)
+        4. [GPS Module](#gps-module)
+        5. [Wi-Fi Module (Wee)](#wi-fi-module-wee)
+        6. [Teensyduino Module (uP)](#teensyduino-module-up)
+        7. [OLED Display Module](#oled-display-module)
+    12. [Main Board Complete Assembly](#main-board-complete-assembly)
+    13. [Wall Plug Adaptor Modification](#wall-plug-adaptor-modification)
 5. [Mounting Components and Drilling Instructions](#mounting-components-and-drilling-instructions)  
     1. [Step 1. Drill Holes for Air Exhaust](#step-1-drill-holes-for-air-exhaust)
     2. [Step 2. Drill Holes for Air Intake](#step-2-drill-holes-for-air-intake)
@@ -186,11 +201,11 @@ The long headers included in the kit need to be cut to length, as described furt
 
 Caption: Cutting the straight headers to length (photos from the Web)
 
-Should it be necessary tocut to length a female header (socket), we recommend scoring it first with a sharp knife. One pin gets lost in this operation.
+Should it be necessary to cut to length a female header (socket), we recommend scoring it first with a sharp knife. One pin gets lost in this operation.
 
 **NOTE:** 
 
-a) The male headers have long pins on one side and short pins on the other. In most cases they can go either way, but we advise orienting them so the short pins will go in the holes on the main board and the long ones project above, to be soldered to the breakouts. 
+a) The male headers have long pins on one side and short pins on the other. In most cases, they can go either way, but we advise orienting them so the short pins will go in the holes on the main board and the long ones project above, to be soldered to the breakouts. 
 b) To visualize the fit of the parts, study the relevant photos and diagrams and the parts, and do a few dry test fits each way to see. The breakout boards can usually be used as placement aids for the headers. 
 c) Also, we advise soldering the pins at each end first, and then checking to make sure the header is perpendicular and properly aligned before soldering the rest.
 d) It's possible to either solder the headers to the main board first, and then to each of the breakouts, or attach them to the breakouts first and then to the main board. 
@@ -223,7 +238,7 @@ The kit includes a 36-position male breakaway header and two of the 2x2 pin head
 
 Caption: Placement guide for ConfigurationHeaders
 
-Caption: ConfigurationHeadersin place
+Caption: Configuration headers in place
 
 #### Breakouts Connection Headers
 
@@ -239,13 +254,13 @@ Caption: OpenLog and 3.3V Regulator Headers
 
 b) Solder the 7-pin header into position U9 as shown in the image below. Solder preferably with the shorter pin side facing up. 
 
-This header will be used to connect the Adafruit Temperature/humidity sensor later in the instructions.
+This header will be used to connect the Adafruit temperature/humidity sensor later in the instructions.
 
 c) Solder the 2-pin header into position P10. For this header, solder with the longer pin side facing up. 
 
 This header can be used with a jumper to change the I2C address of the Adafruit Temperature/humidity sensor in the event of a conflict with an optional device on the UEXT header.
 
-Caption: Adafruit Temp./Humidity Sensor and I2C Jumper Headers
+Caption: Adafruit temperature/humidity sensor and I2C jumper headers
 
 ### Female Headers Placement
 
@@ -293,12 +308,13 @@ Breakouts sometimes are called “daughter boards” or “shields.” In the ai
 
 - OpenLog memory unit
 - 3.3 V Switching Regulator
-- Temperature & Humidity Sensor
+- Temperature and Humidity Sensor
 - GPS module
  -Wi-Fi module
 - Teensyduino microprocessor module
 - OLEDdisplay
-Each module is delivered in its own small bag or package. 
+
+Each module comes in its own small bag or package. 
 
 They must be soldered to the main board, with the exception of the Teensyduino, the GPSand the OLED Display. These last ones must be provided with pin headers, and then plugged into their female headers(see previous sections).
 
@@ -326,7 +342,7 @@ Place the Pololu 3V3 module onto the 4-pin header with the components side facin
 
 Caption: 3.3 V Switching Regulator soldered in place
 
-#### Temperature/Humidity Sensor
+#### Temperature and Humidity Sensor
 
 Place the temperature/humidity sensor onto the 7-pin header, and solder in place as shown in the following image:
 
@@ -342,7 +358,7 @@ Caption: GPS Complete Kit
 
 The battery clip is not absolutely necessary, and in fact can be ignored. The male header shall be cut to a 9 position length and soldered to the GPS module as described further.
 
-#### Pin header Assembling 
+**Pin header Assembling** 
 
 - Mount two female-female standoffs to the main board, fixing them with two screws from the backside. These standoffs will help keep the header properly positioned while soldering it.
 - Place the GPS board on its 9-pin male header, and fasten the board to the standoffs with a couple of screws.
@@ -350,7 +366,7 @@ The battery clip is not absolutely necessary, and in fact can be ignored. The ma
 
 Caption: GPS board with headers (back side)
 
-#### Battery Clip
+**Battery Clip**
 
 **NOTE:** This step is not necessary, and can be skipped to simplify the procedure.  
 
@@ -363,7 +379,7 @@ Caption: Preparing the battery clip mount
 
 Caption: Battery clip soldering
 
-#### Trimming the GPS Standoffs
+**Trimming the GPS Standoffs**
 
 With the battery clip in place, the two metal standoffs may touch the (very close) battery clip and get at the positive voltage of the battery. 
 
@@ -371,15 +387,15 @@ If necessary, this contact can be avoided by trimming the edges of the standoffs
 
 Caption: Trimming the GPS Standoffs
 
-#### GPS Final Mount
+**GPS Final Mount**
 
 Once placed on the main board by inserting it in the 9-pin female header, secure the GPS module with two screws, as shown below:
 
 Caption: GPS module mounted on main board
 
-#### WiFi Module (Wee)
+#### Wi-Fi Module (Wee)
 
-Insert the WiFi RF module into the sockets as shown in the following image:
+Insert the Wi-Fi RF module into the sockets as shown in the following image:
 
 Caption: Wi-Fi module in place
 
@@ -394,7 +410,7 @@ The Teensy board must be completed with the following male headers:
 - One 5 pin
 - One modified 5 pin (one pin removed) 
 
-##### 11.6.1SMT (2x7 pos.) header mount
+**11.6.1SMT (2x7 pos.) header mount**
 
 The SMT header is the one with two rows of seven pins with flat foot terminals.
 
@@ -409,7 +425,7 @@ Caption: Pre-tinning for SMT header firts end soldering
 
 Caption: SMT header soldered
 
-##### 14 pos.and 5 pos. headers mount 
+**14 pos.and 5 pos. headers mount** 
 
 Continue by installing two 14 pin headers on the sides
 
@@ -430,7 +446,7 @@ Caption: Trimming the SMTheader case
 c) Solder the 5 pos. header in place, verifying that it is correctly aligned with the end pins of the two 14 pos. headers.
 d) Reposition if required by reheating the soldered terminal.
 
-##### Modified 5 pos. header mount
+**Modified 5 pos. header mount**
 
 Caption: Place for modified 5-pin header
 
