@@ -440,8 +440,42 @@ Caption: Pin Removal
 
 Caption: Completed Teensy board
 
+#### OLED Display Module
 
+a) Mount two metal standoffs (female-female) on the main board, close to the female header of the display module(screws on back side).
+b) The OLED Display comes with an 8 pos. male header:
 
+Caption: OLED Display delivered with 8 pos. male header
+
+c) Insert the long pins of this header into the main board 8-pin socket. 
+d) Fasten the OLED module to the metal standoffs with two screws. Proceed carefully, to avoid damaging the OLED screen.
+e) Solder the display header pins.
+
+Caption: Installed OLED Display
+
+### Main Board Complete Assembly
+
+The main board should now look like this: 
+
+Caption: Finished Board
+
+Now attach by means of screws four standoffs on the back side of the main board, through the holes in the corners. See below:
+
+Caption: Mainboard with standoffs
+
+To complete the first phase of the assembly procedures, attach by means of screws the acrylic supporting plate to the main board, as shown in the following image:
+
+Caption: Mainboard mounted on acrylic plate
+
+### Wall Plug Adaptor Modification
+
+This section describes how a SFE-5V2AU Wall Adaptor Power Supply with a NEMA 1-15 plug (US standard, with two parallel blades) can be provided with a European standard (CEE 7/16) Europlug.
+
+Caption: SFE-5V2AU Wall Adapter (USStandard) and Europlug
+
+You need the following items: 
+
+- An AC cable terminated with an Europlug (standard 2-pin), live and neutral wires only. Here's an example you can find [on Amazon](https://www.amazon.com/SF-Cable-6ft-EN50075-European/dp/B01AQ6FCY6/ref=sr_1_21?s=aht&ie=UTF8&qid=1489928096&sr=1-21&keywords=2-pin+Standard+Power+Cord).
 
 ## Mounting Components and Drilling Instructions
 
