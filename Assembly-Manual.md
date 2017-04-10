@@ -6,10 +6,12 @@
 2. [Tools You'll Need](#tools-youll-need)  
 3. [Parts List](#parts-list)  
 4. [Electronics Assembly](#electronics-assembly) 
-    1. General Recommendations
+    1. [General Recommendations](#general-recommendations)
         1. [Before You Start](#before-you-start) 
         2. [Common Soldering Problems](#common-soldering-problems)
         3. [Solder Flux Residue Cleaning](#solder-flux-residue-cleaning)
+    2. [Safecast V0.1R4 Change Notes](#safecast-v0.1r4-change-notes)
+    3. [Sort and Check Parts](#sort-and-check-parts)
 5. [Mounting Components and Drilling Instructions](#mounting-components-and-drilling-instructions)  
     1. [Step 1. Drill Holes for Air Exhaust](#step-1-drill-holes-for-air-exhaust)
     2. [Step 2. Drill Holes for Air Intake](#step-2-drill-holes-for-air-intake)
