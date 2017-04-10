@@ -475,7 +475,23 @@ Caption: SFE-5V2AU Wall Adapter (USStandard) and Europlug
 
 You need the following items: 
 
-- An AC cable terminated with an Europlug (standard 2-pin), live and neutral wires only. Here's an example you can find [on Amazon](https://www.amazon.com/SF-Cable-6ft-EN50075-European/dp/B01AQ6FCY6/ref=sr_1_21?s=aht&ie=UTF8&qid=1489928096&sr=1-21&keywords=2-pin+Standard+Power+Cord).
+- An AC cable terminated with a Europlug (standard 2-pin), live and neutral wires only. Here's an example you can find [on Amazon](https://www.amazon.com/SF-Cable-6ft-EN50075-European/dp/B01AQ6FCY6/ref=sr_1_21?s=aht&ie=UTF8&qid=1489928096&sr=1-21&keywords=2-pin+Standard+Power+Cord).
+
+Caption: Ac Power Cord with 2-pin Europlug
+
+- A cable protection rubber grommet (possibly with a flexible extension sleeve) for 6 mm cables.
+Here's an example from [RS Components Ltd](http://uk.rs-online.com/web/p/cable-grommets-grommet-strips/0543282/?searchTerm=543-282&relevancy-data=636F3D3126696E3D4931384E525353746F636B4E756D6265724D504E266C753D656E266D6D3D6D61746368616C6C26706D3D5E283F69292852537C5253207C52532D293F5C647B337D285C73293F5B5C732D2F255C2E2C5D285C73293F5C647B332C347D2426706F3D313426736E3D592673743D52535F53544F434B5F4E554D4245522677633D4E4F4E45267573743D3534332D323832267374613D3035343332383226).
+
+Caption: Rubber grommets with sleeve
+
+a) Open the wall adapter (rear cover) by releasing its securing screw:
+
+Caption: Opened SFE-5V2AU Wall Adapter
+
+b) Unsolder the black AC wires from the printed circuit board (PCB) and from the two blades in the plastic back plate. Clean the PCB holes.
+
+Caption: AC wires removed from PCB
+
 
 ## Mounting Components and Drilling Instructions
 
