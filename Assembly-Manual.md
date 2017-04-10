@@ -149,6 +149,111 @@ A 5-position joystick toggle switch (S1) is used for accessing device configurat
 
 Caption: Resistor array and toggle switch soldering
 
+### Ext. 5 V Terminal Block and Slide Switch
+
+An optional source of higher current rating can be used as an alternative to powering from the USB connector on the Teensy (500 mA limit). The slide switch (S2) can be used as an on/off switch for the device when using the external 5V power.Solder the blue 2-position terminal block and the slide switch onto the board as shown below. Make sure the terminal block is positioned with the connector side facing out. Also, the switch side lever must be facing out:
+
+
+Caption: Placement of 5 V terminal block and slide switch
+
+### Shrouded Headers Placement
+
+The main board can accept up to four shrouded headers for connecting sensors to the board. NOTE: In the “Particulate-only” board described here, the Alphasense Gas sensor shrouded headers P1 and P2 are not provided. The only used ones are: 
+
+- P9 (a single row of 6 pins): Connects the Alphasense OPC-N2 particulate sensor.
+- P3(2rowsof 5pins): UEXT general purpose expansion header. Has I2C, SPI and UART interfaces. Can also be used as additional analog inputs, e.g. for connecting a methane sensor.
+
+Solder these headers onto the board as shown in the images below:
+
+Caption: Placement of the shrouded headers
+
+Now the main board should look like this:
+
+
+Caption: Main board with the first set of components
+
+### Pin Headers: General Information
+
+The straight pin headers are long black components with pins or legs. They are provided in several types and lengths, several which need to be cut to the proper size (wirecutters work well for this). They are used for attaching the breakouts (the daughter boards) to the main board.
+
+Caption: Male and female straight headers examples
+
+The headers in the kit include what's needed for all of the breakouts. In any case, a 9-pin male header for the GPS module should be in the GPS module bag, and an 8-pin length male header should be included in the OLED bag. Their installation is detailed further below.
+
+**NOTE: Be careful when cutting the long headers to length**. As mentioned above, cutting is done easily with wirecutters, but it's also possible by scoring with a knife and snapping them off. Some people prefer to cut them all to length first, while some prefer to cut them as needed.
+
+The long headers included in the kit need to be cut to length, as described further.
+
+Caption: Cutting the straight headers to length (photos from the Web)
+
+Should it be necessary tocut to length a female header (socket), we recommend scoring it first with a sharp knife. One pin gets lost in this operation.
+
+**NOTE:** 
+
+a) The male headers have long pins on one side and short pins on the other. In most cases they can go either way, but we advise orienting them so the short pins will go in the holes on the main board and the long ones project above, to be soldered to the breakouts. 
+b) To visualize the fit of the parts, study the relevant photos and diagrams and the parts, and do a few dry test fits each way to see. The breakout boards can usually be used as placement aids for the headers. 
+c) Also, we advise soldering the pins at each end first, and then checking to make sure the header is perpendicular and properly aligned before soldering the rest.
+d) It's possible to either solder the headers to the main board first, and then to each of the breakouts, or attach them to the breakouts first and then to the main board. 
+e) We've found it easier to attach the headers to the main board first, and then to the breakout boards. 
+f) Installation order is not critical, but because of the heights and placement of the breakouts, we recommend following the sequence we’ve laid out. 
+
+The following figure is a placement guide showing where all the male and female pin headers must be placed.
+
+Caption: Pin headers placement guide
+
+### Male Headers Placement
+
+#### Configuration Headers
+
+These pins provide access to additional features on the Teensy microcontroller board and some additional configuration options for the device.
+
+- AOUT (P8) - This header provides access to the onboard DAC (digital to analog converter) on theTeensy.
+- 3V3SEL (P4) - Selects between the 3.3V regulator on the Teensy or the higher current external 3.3V Pololu regulator. You might use the higher current Pololu regulator when using the XBEE or WiFlymodules. The Wee WiFi replacement module(?)
+- PROG (P7) - Provides access to the Teensy program signal which reboots the microcontroller into Bootloader mode. (Development option).
+- VBUS (P5)-For connecting the external power to the Teensy. If you are using the external power you will want to put a jumper on these pins.
+- UEXT VOUT (P11) - Selects the power for the UEXT expansion header, whether it is 5V or 3.3V. For example, to select 5V, place a jumper on the right pins.
+
+
+Caption: Configuration presetting headers PCB positions
+
+The kit includes a 36-position male breakaway header and two of the 2x2 pin headers. Take the breakaway header and carefully snap off three sets of 2-position pin headers (2x1).Then, keeping the longer pins facing up:
+
+- Solder the 2x2 pins into positions P4and P11.
+- Solder the 2x1 headers into positions P5, P7 and P8.
+
+Caption: Placement guide for ConfigurationHeaders
+
+Caption: ConfigurationHeadersin place
+
+#### Breakouts Connection Headers
+
+Take the same breakaway male header from the previous step, and break off a 4-pin, a 6-pin, a 2-pin and a 7-pin header.
+
+Caption: Prepared Breakout Headers
+
+a) Solder the 6-pin and 4-pin into positions U4 and U5 as shown in the image below. Solder preferably with the shorter pin side facing up.
+
+These headers will be used to connect the OpenLog SD card data logger and Pololu 3V3 optional power regulator later in the instructions.
+
+Caption: OpenLog and 3.3V Regulator Headers
+
+b) Solder the 7-pin header into position U9 as shown in the image below. Solder preferably with the shorter pin side facing up. 
+
+This header will be used to connect the Adafruit Temperature/humidity sensor later in the instructions.
+
+c) Solder the 2-pin header into position P10. For this header, solder with the longer pin side facing up. 
+
+This header can be used with a jumper to change the I2C address of the Adafruit Temperature/humidity sensor in the event of a conflict with an optional device on the UEXT header.
+
+Caption: Adafruit Temp./Humidity Sensor and I2C Jumper Headers
+
+### Female Headers Placement
+
+#### Teensy Sockets
+
+Use the pairs of 5, 7 and 13 positions female headers in the kit to build up a Teensy interconnecting header on the main board.
+
+
 
 ## Mounting Components and Drilling Instructions
 
