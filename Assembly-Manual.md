@@ -118,10 +118,28 @@ Figure 6: Layout of Printed Circuit Board in Version 01.R4
 
 The parts are packed in several smaller bags placed into the Serpac case. Identify, count and check the parts against the parts list included in the delivery. 
 
+**NOTE:** The Particulate SensorOPC-N2and the Wee replacement WiFi module (to be mounted instead of the one delivered with the kit, not suitable because of recent firmware changes) are shipped separately.
+
+A list of parts is also available on [this wiki](https://github.com/Safecast/Safecast-Air/wiki/Parts-List).
+
+If parts are missing or damaged, contact us at [info@safecast.org](mailto:info@safecast.org).
+
+Caption: Sensor OPC-N2(left) and replacement WiFi module (right)
+
+### Main Printed Circuit Board Layout
+
+The top side of the main board is shown in the following photo, where the positions of the different components have been identified:
 
 
 
+Caption: Main Board with pre-soldered SMT components
 
+### Resistor Array and Joystick Placement
+
+A 5-position joystick toggle switch (S1) is used for accessing device configuration menus. It is not yet enabled in firmware. A resistor array (U7) is also required.Solder the toggle switch and resistor array onto the board as shown here below (the array orientation is not important):
+
+
+Caption: Resistor array and toggle switch soldering
 
 
 ## Mounting Components and Drilling Instructions
