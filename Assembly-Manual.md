@@ -492,6 +492,23 @@ b) Unsolder the black AC wires from the printed circuit board (PCB) and from the
 
 Caption: AC wires removed from PCB
 
+c) Place the back plate with blades in a vise. Heat carefully the blades with the iron tip to soften the plastic. Extract the blades from the molded case pulling them from the soldering side:
+
+Caption: Blades removal steps
+
+d) Drill a hole with sufficient diameter (9.5 mm) in the upper blade slot, and place the grommet by forcing it into the hole:
+
+Caption: Mounting the cable protection grommet 
+
+e) Take the AC power cord, and cut away the female receptacle:
+
+Caption: Cutting away the socket
+
+f) Insert the free end of the AC cable into the grommet.
+
+g) Remove the outer sheath of the 2-core mains cable for a length of about 6 cm.
+
+Caption: Preparing the AC cord
 
 ## Mounting Components and Drilling Instructions
 
