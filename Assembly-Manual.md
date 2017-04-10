@@ -369,6 +369,48 @@ With the battery clip in place, the two metal standoffs may touch the (very clos
 
 If necessary, this contact can be avoided by trimming the edges of the standoffs, as shown in the following images:
 
+Caption: Trimming the GPS Standoffs
+
+#### GPS Final Mount
+
+Once placed on the main board by inserting it in the 9-pin female header, secure the GPS module with two screws, as shown below:
+
+Caption: GPS module mounted on main board
+
+#### WiFi Module (Wee)
+
+Insert the WiFi RF module into the sockets as shown in the following image:
+
+Caption: Wi-Fi module in place
+
+#### Teensyduino Module (uP)
+
+Caption: Teensyduino board
+
+The Teensy board must be completed with the following male headers: 
+
+- One surface-mount (SMT) 2x7 pins
+- Two 14 pins 
+- One 5 pin
+- One modified 5 pin (one pin removed) 
+
+##### 11.6.1SMT (2x7 pos.) header mount
+
+The SMT header is the one with two rows of seven pins with flat foot terminals.
+
+a) Place the board solder side up with the board flat. 
+b) Wet with a thin layer of solder one end terminal of the header, and the corresponding pad on the Teensy board.
+c) Locate the teensy header over the solder pads, carefully centering the feet over the pads. 
+d) Solder the pre-tinned end terminal to secure the header.
+e) Check the alignment, then reposition if required by reheating the end terminal. 
+f) Once the alignment is correct solder the remaining terminals.
+
+Caption: Pre-tinning for SMT header firts end soldering
+
+Caption: SMT header soldered
+
+
+
 ## Mounting Components and Drilling Instructions
 
 After assembling the electronic components, you will need to mount the Safecast Air parts into the Serpac case. These instructions guide you through the process. This is the first version of the instructions, so not everything is exact. As Beta testers, we look to you to offer ideas on how to improve the design and make this kit easier to build. Please provide all thoughts and feedback in the [Safecast Air forum](https://groups.google.com/forum/#!forum/safecast-air).
