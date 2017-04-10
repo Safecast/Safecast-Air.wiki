@@ -109,11 +109,15 @@ Generally, the solder flux residue can be removed using, for instance, isopropyl
 
 - The isopropyl alcohol leaves a thin residue when dry. To avoid this purely cosmetic issue, rinse the PCB with deionized (DI) water before the alcohol is evaporated. Then dry it completely with compressed air.
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/pcb-cleaning-kits.png]]
+
 Caption: Printed circuit board (PCB) cleaning kits.
 
 **NOTE:**
 
 Soldering residues are a potential risk, especially in humid environments. They may cause corrosion and leakage currents. In turn, the leakage currents cause electrochemical migration of metal ions that in the long term may create low-resistance paths between adjacent pins of the PCB.
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/cleaned-pcb.png]]
 
 Caption: Cleaned PCB solder joints
 
@@ -131,11 +135,9 @@ You can also choose to follow the Safecast Electronics Assembly Instructions. _N
 capacitors - with surface mount components. This makes layout easier. Used the larger of the surface mount packages e.g. SM0805.
 6. Added the Safecast logo to the silkscreen (back).
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/pbc-layout.png]]
 
-
-
-
-Figure 6: Layout of Printed Circuit Board in Version 01.R4
+Caption: Layout of Printed Circuit Board in Version 01.R4
 
 ### Sort and Check Parts
 
@@ -147,13 +149,15 @@ A list of parts is also available on [this wiki](https://github.com/Safecast/Saf
 
 If parts are missing or damaged, contact us at [info@safecast.org](mailto:info@safecast.org).
 
-Caption: Sensor OPC-N2(left) and replacement WiFi module (right)
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/shipped-sep.png]]
+
+Caption: Sensor OPC-N2 (left) and replacement WiFi module (right)
 
 ### Main Printed Circuit Board Layout
 
 The top side of the main board is shown in the following photo, where the positions of the different components have been identified:
 
-
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/main-board-first-set-components.png]]
 
 Caption: Main Board with pre-soldered SMT components
 
@@ -161,6 +165,7 @@ Caption: Main Board with pre-soldered SMT components
 
 A 5-position joystick toggle switch (S1) is used for accessing device configuration menus. It is not yet enabled in firmware. A resistor array (U7) is also required.Solder the toggle switch and resistor array onto the board as shown here below (the array orientation is not important):
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/resistorarray-toggleswitch-soldering.png]]
 
 Caption: Resistor array and toggle switch soldering
 
@@ -168,6 +173,7 @@ Caption: Resistor array and toggle switch soldering
 
 An optional source of higher current rating can be used as an alternative to powering from the USB connector on the Teensy (500 mA limit). The slide switch (S2) can be used as an on/off switch for the device when using the external 5V power.Solder the blue 2-position terminal block and the slide switch onto the board as shown below. Make sure the terminal block is positioned with the connector side facing out. Also, the switch side lever must be facing out:
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/5v.png]]
 
 Caption: Placement of 5 V terminal block and slide switch
 
@@ -180,16 +186,21 @@ The main board can accept up to four shrouded headers for connecting sensors to 
 
 Solder these headers onto the board as shown in the images below:
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/placement-shrouded-headers.png]]
+
 Caption: Placement of the shrouded headers
 
 Now the main board should look like this:
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/main-board-first-set-components.png]]
 
 Caption: Main board with the first set of components
 
 ### Pin Headers: General Information
 
 The straight pin headers are long black components with pins or legs. They are provided in several types and lengths, several which need to be cut to the proper size (wirecutters work well for this). They are used for attaching the breakouts (the daughter boards) to the main board.
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/pin-headers.png]]
 
 Caption: Male and female straight headers examples
 
@@ -198,6 +209,8 @@ The headers in the kit include what's needed for all of the breakouts. In any ca
 **NOTE: Be careful when cutting the long headers to length**. As mentioned above, cutting is done easily with wirecutters, but it's also possible by scoring with a knife and snapping them off. Some people prefer to cut them all to length first, while some prefer to cut them as needed.
 
 The long headers included in the kit need to be cut to length, as described further.
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/cutting-straight-headers.png]]
 
 Caption: Cutting the straight headers to length (photos from the Web)
 
@@ -214,6 +227,8 @@ f) Installation order is not critical, but because of the heights and placement 
 
 The following figure is a placement guide showing where all the male and female pin headers must be placed.
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/pin-headers-placement-guide.png]]
+
 Caption: Pin headers placement guide
 
 ### Male Headers Placement
@@ -228,6 +243,7 @@ These pins provide access to additional features on the Teensy microcontroller b
 - VBUS (P5)-For connecting the external power to the Teensy. If you are using the external power you will want to put a jumper on these pins.
 - UEXT VOUT (P11) - Selects the power for the UEXT expansion header, whether it is 5V or 3.3V. For example, to select 5V, place a jumper on the right pins.
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/config-presetting-headers-pcb-pos.png]]
 
 Caption: Configuration presetting headers PCB positions
 
@@ -236,7 +252,11 @@ The kit includes a 36-position male breakaway header and two of the 2x2 pin head
 - Solder the 2x2 pins into positions P4and P11.
 - Solder the 2x1 headers into positions P5, P7 and P8.
 
-Caption: Placement guide for ConfigurationHeaders
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/Placement-guide-for-Configuration-Headers.png]]
+
+Caption: Placement guide for Configuration Headers
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/configuration-headers-in-place.png]]
 
 Caption: Configuration headers in place
 
@@ -250,6 +270,8 @@ a) Solder the 6-pin and 4-pin into positions U4 and U5 as shown in the image bel
 
 These headers will be used to connect the OpenLog SD card data logger and Pololu 3V3 optional power regulator later in the instructions.
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/openlog-headers.png]]
+
 Caption: OpenLog and 3.3V Regulator Headers
 
 b) Solder the 7-pin header into position U9 as shown in the image below. Solder preferably with the shorter pin side facing up. 
@@ -260,6 +282,8 @@ c) Solder the 2-pin header into position P10. For this header, solder with the l
 
 This header can be used with a jumper to change the I2C address of the Adafruit Temperature/humidity sensor in the event of a conflict with an optional device on the UEXT header.
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/adafruit-temp-humidity.png]]
+
 Caption: Adafruit temperature/humidity sensor and I2C jumper headers
 
 ### Female Headers Placement
@@ -268,17 +292,25 @@ Caption: Adafruit temperature/humidity sensor and I2C jumper headers
 
 Use the pairs of 5, 7 and 13 positions female headers in the kit to build up a Teensy interconnecting header on the main board.
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/teensy-conn-female-headers.png]]
+
 Caption: Teensy connection female headers
 
 a) Start with one of the two 5-pos headers. Use wire clippers to cut off the second pin leg:
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/remov-1pin-leg-5pos-female-header.png]]
 
 Caption: Removing one pin leg from 5 pos female header
 
 Place this onto the board and solder it.
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/mod-5pos-fem-header-soldered.png]]
+
 Caption: Modified 5 pos female header soldered in place
 
 b) Continue to build up the rest of the headers using the images below as a guide.
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/teensy-sockets-mounting-steps.png]]
 
 Caption: Teensy sockets mounting steps
 
@@ -288,17 +320,23 @@ These female headers will be used to connect the Teensy later in the instruction
 
 Solder a 9-pos female header into U1:
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/gps-mounting.png]]
+
 Caption: GPS -9 pin socket mounting steps
 
 #### OLED Display Socket
 
-Solder a 8-pos female header into U3:
+Solder an 8-pos female header into U3:
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/oled-mounting.png]]
 
 Caption: OLED Display -8 pin socket mounting steps
 
 #### WiFi Module (Wee) Sockets
 
 Take the two 10-position XBEE/Wee headers. These are shorter than the ones used in the previous steps. Solder these into the board at position U2.
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/wee-mounting.png]]
 
 Caption: WiFi module (Wee) -10 pin sockets mounting steps
 
@@ -316,7 +354,7 @@ Breakouts sometimes are called “daughter boards” or “shields.” In the ai
 
 Each module comes in its own small bag or package. 
 
-They must be soldered to the main board, with the exception of the Teensyduino, the GPSand the OLED Display. These last ones must be provided with pin headers, and then plugged into their female headers(see previous sections).
+They must be soldered to the main board, with the exception of the Teensyduino, the GPSand the OLED Display. These last ones must be provided with pin headers, and then plugged into their female headers (see previous sections).
 
 Caption: Placement Guide for Breakout Modules
 
@@ -324,11 +362,15 @@ Caption: Placement Guide for Breakout Modules
 
 This unit writes the data to a micro-SD card.
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/openlog-unit.png]]
+
 Caption: OpenLog Unit with MicroSD Card
 
 - A 6-pin length of male header goes into the 6 holes at the top of the "OPEN LOG" spot on the main board; the long pins should be facing up.
 - Solder the 6 pins of the header to the OpenLog from above. 
     NOTE: The other 4-holes of the OpenLog module remain unused. 
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/openlog-unit-soldered.png]]
 
 Caption: OpenLog Unit soldered on main board 
 
@@ -340,11 +382,15 @@ This unit writes the data to a micro-SD card.
 
 Place the Pololu 3V3 module onto the 4-pin header with the components side facing down, and solder in place as shown in the image below:
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/switching-regulator-soldered.png]]
+
 Caption: 3.3 V Switching Regulator soldered in place
 
 #### Temperature and Humidity Sensor
 
 Place the temperature/humidity sensor onto the 7-pin header, and solder in place as shown in the following image:
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/temp-humid-sensor-soldered.png]]
 
 Caption: Temperature/humidity sensor soldered in place
 
@@ -356,13 +402,15 @@ Caption: Temperature/humidity sensor soldered in place
 
 Caption: GPS Complete Kit
 
-The battery clip is not absolutely necessary, and in fact can be ignored. The male header shall be cut to a 9 position length and soldered to the GPS module as described further.
+The battery clip isn't absolutely necessary, and can be ignored. Cut the male header to a 9-position length, and solder it to the GPS module as described further.
 
 **Pin header Assembling** 
 
 - Mount two female-female standoffs to the main board, fixing them with two screws from the backside. These standoffs will help keep the header properly positioned while soldering it.
 - Place the GPS board on its 9-pin male header, and fasten the board to the standoffs with a couple of screws.
 - Solder the 9 pins male header to the top of the GPS breakout.
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/gps-board-with-headers-back.png]]
 
 Caption: GPS board with headers (back side)
 
@@ -385,11 +433,15 @@ With the battery clip in place, the two metal standoffs may touch the (very clos
 
 If necessary, this contact can be avoided by trimming the edges of the standoffs, as shown in the following images:
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/Trimming-the-GPS-Standoffs.png]]
+
 Caption: Trimming the GPS Standoffs
 
 **GPS Final Mount**
 
 Once placed on the main board by inserting it in the 9-pin female header, secure the GPS module with two screws, as shown below:
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/gps-module-mounted.png]]
 
 Caption: GPS module mounted on main board
 
@@ -397,9 +449,13 @@ Caption: GPS module mounted on main board
 
 Insert the Wi-Fi RF module into the sockets as shown in the following image:
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/wifi-module-in-place.png]]
+
 Caption: Wi-Fi module in place
 
 #### Teensyduino Module (uP)
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/teensyduino-board.png]]
 
 Caption: Teensyduino board
 
@@ -421,7 +477,11 @@ d) Solder the pre-tinned end terminal to secure the header.
 e) Check the alignment, then reposition if required by reheating the end terminal. 
 f) Once the alignment is correct solder the remaining terminals.
 
-Caption: Pre-tinning for SMT header firts end soldering
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/pre-tinning-smt.png]]
+
+Caption: Pre-tinning for SMT header first end soldering
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/SMT-header-soldered.png]]
 
 Caption: SMT header soldered
 
@@ -429,30 +489,46 @@ Caption: SMT header soldered
 
 Continue by installing two 14 pin headers on the sides
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/14pos-headers-in-place.png]]
+
 Caption: 14 pos. headers in place
 
 **NOTE:** The plastic body of the 5 pos. header that must be placed at the end of the Teensy module could slightly interfere with the end of the adjacent SMT header (see previous image). 
 
 a) Verify the situation, and should the problem occur proceed by trimming one side of the 5 pin terminal case (the one looking towards the SMT header), rubbing it on sandpaper.
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/misaligned-end-header.png]]
+
 Caption: Example of misaligned end header
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/thinning-the-5pos-end-header.png]]
 
 Caption: Thinning the 5 pos. end header
 
 b) If necessary, using a sharp cutter tool remove also a bit of plastic from the end of the SMT header:
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/thinning-the-5pos-end-header.png]]
 
 Caption: Trimming the SMTheader case
 
 c) Solder the 5 pos. header in place, verifying that it is correctly aligned with the end pins of the two 14 pos. headers.
 d) Reposition if required by reheating the soldered terminal.
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/mod-5pos-fem-header-soldered.png]]
+
 **Modified 5 pos. header mount**
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/place-for-modified-5pin-header.png]]
 
 Caption: Place for modified 5-pin header
 
 Take the last 5 pos. terminal. Remove the second pin by simply pulling it out of the assembly. Solder the modified header to the Teensy board:
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/pin-removal.png]]
+
 Caption: Pin Removal
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/completed-teensy-board.png]]
 
 Caption: Completed Teensy board
 
@@ -461,11 +537,15 @@ Caption: Completed Teensy board
 a) Mount two metal standoffs (female-female) on the main board, close to the female header of the display module(screws on back side).
 b) The OLED Display comes with an 8 pos. male header:
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/oled-display-8pos-male.png]]
+
 Caption: OLED Display delivered with 8 pos. male header
 
 c) Insert the long pins of this header into the main board 8-pin socket. 
 d) Fasten the OLED module to the metal standoffs with two screws. Proceed carefully, to avoid damaging the OLED screen.
 e) Solder the display header pins.
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/Installed-OLED-Display.png]]
 
 Caption: Installed OLED Display
 
@@ -473,55 +553,79 @@ Caption: Installed OLED Display
 
 The main board should now look like this: 
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/finished-board.png]]
+
 Caption: Finished Board
 
 Now attach by means of screws four standoffs on the back side of the main board, through the holes in the corners. See below:
 
-Caption: Mainboard with standoffs
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/main-board-with-standoffs.png]]
+
+Caption: Main board with standoffs
 
 To complete the first phase of the assembly procedures, attach by means of screws the acrylic supporting plate to the main board, as shown in the following image:
 
-Caption: Mainboard mounted on acrylic plate
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/main-board-mounted-on-acrylic-plate.png]]
+
+Caption: Main board mounted on acrylic plate
 
 ### Wall Plug Adaptor Modification
 
 This section describes how a SFE-5V2AU Wall Adaptor Power Supply with a NEMA 1-15 plug (US standard, with two parallel blades) can be provided with a European standard (CEE 7/16) Europlug.
 
-Caption: SFE-5V2AU Wall Adapter (USStandard) and Europlug
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/wall-adaptor-and-europlug.png]]
+
+Caption: SFE-5V2AU Wall Adapter (US Standard) and Europlug
 
 You need the following items: 
 
 - An AC cable terminated with a Europlug (standard 2-pin), live and neutral wires only. Here's an example you can find [on Amazon](https://www.amazon.com/SF-Cable-6ft-EN50075-European/dp/B01AQ6FCY6/ref=sr_1_21?s=aht&ie=UTF8&qid=1489928096&sr=1-21&keywords=2-pin+Standard+Power+Cord).
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/ac-power-cord-with-2-pin-Europlug.png]]
 
 Caption: Ac Power Cord with 2-pin Europlug
 
 - A cable protection rubber grommet (possibly with a flexible extension sleeve) for 6 mm cables.
 Here's an example from [RS Components Ltd](http://uk.rs-online.com/web/p/cable-grommets-grommet-strips/0543282/?searchTerm=543-282&relevancy-data=636F3D3126696E3D4931384E525353746F636B4E756D6265724D504E266C753D656E266D6D3D6D61746368616C6C26706D3D5E283F69292852537C5253207C52532D293F5C647B337D285C73293F5B5C732D2F255C2E2C5D285C73293F5C647B332C347D2426706F3D313426736E3D592673743D52535F53544F434B5F4E554D4245522677633D4E4F4E45267573743D3534332D323832267374613D3035343332383226).
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/rubber-grommets-with-sleeve.png]]
+
 Caption: Rubber grommets with sleeve
 
 a) Open the wall adapter (rear cover) by releasing its securing screw:
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/Opened-SFE-5V2AU-Wall-Adapter.png]]
 
 Caption: Opened SFE-5V2AU Wall Adapter
 
 b) Unsolder the black AC wires from the printed circuit board (PCB) and from the two blades in the plastic back plate. Clean the PCB holes.
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/ac-wires-removed-from-PCB.png]]
+
 Caption: AC wires removed from PCB
 
 c) Place the back plate with blades in a vise. Heat carefully the blades with the iron tip to soften the plastic. Extract the blades from the molded case pulling them from the soldering side:
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/blades-removal-steps.png]]
 
 Caption: Blades removal steps
 
 d) Drill a hole with sufficient diameter (9.5 mm) in the upper blade slot, and place the grommet by forcing it into the hole:
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/mounting-the-cable-protection-grommet.png]]
+
 Caption: Mounting the cable protection grommet 
 
 e) Take the AC power cord, and cut away the female receptacle:
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/cutting-away-the-socket.png]]
 
 Caption: Cutting away the socket
 
 f) Insert the free end of the AC cable into the grommet.
 g) Remove the outer sheath of the 2-core mains cable for a length of about 6 cm.
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/Preparing-the-AC-cord.png]]
 
 Caption: Preparing the AC cord
 
@@ -529,20 +633,27 @@ h) Take care not to damage the insulation of the inner wires. For instance: with
 i) Strip bare the ends of the two inner wires (blue and brown) for about 4÷5 mm, and twist them so to avoid loose strand-ends that may cause short-circuits.
 j) Insert the twisted strands into the PCB holes and solder them.
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/Soldering-the-AC-wires-to-the-PCB.png]]
+
 Caption: Soldering the AC wires to the PCB
 
 k) Wrap a cable tie around the AC cable and tighten it as shown in the following image:
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/ac%20wires-secured-with-a-cable-tie.png]]
 
 Caption: AC wires secured with a cable tie
 
 l) Insert the PCB into the body (backshell) of the wall adapter:
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/wall-adapter-with-PCB-back-in-place.png]]
+
 Caption: Wall adapter with PCB back in place
 
 m) Close the wall adapter and secure it by tightening the fixing screw.
 
-Caption: Finished wall adapter with Europlug
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/finished-wall-adapter-with-Europlug.png]]
 
+Caption: Finished wall adapter with Europlug
 
 
 ## Mounting Components and Drilling Instructions
