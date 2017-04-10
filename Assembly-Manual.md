@@ -5,7 +5,11 @@
 1. [Introduction](#introduction)  
 2. [Tools You'll Need](#tools-youll-need)  
 3. [Parts List](#parts-list)  
-4. [Electronics Assembly](#electronics-assembly)  
+4. [Electronics Assembly](#electronics-assembly) 
+    1. General Recommendations
+        1. [Before You Start](#before-you-start) 
+        2. [Common Soldering Problems](#common-soldering-problems)
+        3. [Solder Flux Residue Cleaning](#solder-flux-residue-cleaning)
 5. [Mounting Components and Drilling Instructions](#mounting-components-and-drilling-instructions)  
     1. [Step 1. Drill Holes for Air Exhaust](#step-1-drill-holes-for-air-exhaust)
     2. [Step 2. Drill Holes for Air Intake](#step-2-drill-holes-for-air-intake)
