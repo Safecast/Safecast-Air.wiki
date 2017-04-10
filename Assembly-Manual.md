@@ -51,9 +51,78 @@ See the Parts List [here](https://github.com/Safecast/Safecast-Air/wiki/Parts-Li
 
 ## Electronics Assembly
 
-The first step is to assemble the electronic components. To accomplish this, follow the Safecast Electronics Assembly Instructions. _Note that you should begin with the [Joystick Input](http://safecast.github.io/Safecast-Air/particulate_only/v4_pcb_2.html) section, as we’ve already completed the previous steps for you_.
+The first step is to assemble the electronic components. 
+
+### General Recommendations
+
+#### Before You Start
+
+- Solder iron temperature should be about 300÷360 degrees Celsius (570÷680 degrees Fahrenheit). The optimal temperature depends on the iron tip size and on the joint characteristics.
+
+- Because smoke from solder is dangerous for your health, you should work in a well-ventilated area.
+
+- Wear safety glasses when cutting off leads. They become needle-like projectiles that could blind you or your cat.
+
+- Be gentle with the kit, as some of the components are fragile.
+
+#### Common Soldering Problems
+
+- You can find [basic resources on soldering](http://www.almit.com/dloads/Agents/Hand%20Solder%20Training.pdf) and [how to identify and avoid the most common soldering problems](https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems) on the Internet. 
+
+
+Caption: Solder Joint Examples (from Adafruit)
+
+**NOTE:**
+
+- The quicker the joint temperature is brought up and the less time the soldering iron is on the joint and less heat is transferred to the component. This is why, in general, a higher tip temperature results in faster soldering and a lower probability of damaging the components being soldered.
+
+- Keep clean the iron tip (wipe it on a wet sponge).
+
+#### Solder Flux Residue Cleaning
+
+Generally, the solder flux residue can be removed using, for instance, isopropyl alcohol with a trimmed down paint brush (more firm for scrubbing), or an old toothbrush. More specific flux removers (possibly with zero reside) are also available.
+
+- Use latex gloves and protective goggles, and work in a ventilated area.
+
+- The isopropyl alcohol leaves a thin residue when dry. To avoid this purely cosmetic issue, rinse the PCB with deionized (DI) water before the alcohol is evaporated. Then dry it completely with compressed air.
+
+Caption: Printed circuit board (PCB) cleaning kits.
+
+**NOTE:**
+
+Soldering residues are a potential risk, especially in humid environments. They may cause corrosion and leakage currents. In turn, the leakage currents cause electrochemical migration of metal ions that in the long term may create low-resistance paths between adjacent pins of the PCB.
+
+Caption: Cleaned PCB solder joints
+
+You can also choose to follow the Safecast Electronics Assembly Instructions. _Note that you should begin with the [Joystick Input](http://safecast.github.io/Safecast-Air/particulate_only/v4_pcb_2.html) section, as we’ve already completed the previous steps for you_.
 
 [Safecast Electronics Assembly Instructions](http://safecast.github.io/Safecast-Air/particulate_only/)
+
+### Safecast V0.1R4 Change Notes
+
+1. Removed header for Amphenol/Shinyei particle sensor. Note that this type of sensor could still be connected to the UEXT header if someone wants to use this type of sensor - we just removed the dedicated header for this.
+2. Disconnected pin D33. This pin can be problematic if state can’t be guaranteed at Teensy start up. This pin was used for SPI CS line on UEXT and wifly/XBEE/Lora header. New version is now using pin D32 for the CS line.
+3. Added on-board temperature and humidity sensor (I2C). This way the device will always have temperature and humidity regardless of sensor configuration (single sensor, multi-sensor, etc). In previous versions the only temperature sensors were on the gas sensor adaptor boards - so the device only had temperature measurements when the gas sensors were connected.
+4. Added mosfet switch for controlling power to wifly/XBEE using IO pin on the Teensy. This way the Teensy can toggle the power to the Wifly if it detects that there is an issue e.g. it is unresponsive.
+5. Replaced some of the existing through-hole components - resistors,
+capacitors - with surface mount components. This makes layout easier. Used the larger of the surface mount packages e.g. SM0805.
+6. Added the Safecast logo to the silkscreen (back).
+
+
+
+
+
+Figure 6: Layout of Printed Circuit Board in Version 01.R4
+
+### Sort and Check Parts
+
+The parts are packed in several smaller bags placed into the Serpac case. Identify, count and check the parts against the parts list included in the delivery. 
+
+
+
+
+
+
 
 ## Mounting Components and Drilling Instructions
 
