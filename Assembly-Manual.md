@@ -253,7 +253,58 @@ Caption: Adafruit Temp./Humidity Sensor and I2C Jumper Headers
 
 Use the pairs of 5, 7 and 13 positions female headers in the kit to build up a Teensy interconnecting header on the main board.
 
+Caption: Teensy connection female headers
 
+a) Start with one of the two 5-pos headers. Use wire clippers to cut off the second pin leg:
+
+Caption: Removing one pin leg from 5 pos female header
+
+Place this onto the board and solder it.
+
+Caption: Modified 5 pos female header soldered in place
+
+b) Continue to build up the rest of the headers using the images below as a guide.
+
+Caption: Teensy sockets mounting steps
+
+These female headers will be used to connect the Teensy later in the instructions.
+
+#### GPS Module Socket
+
+Solder a 9-pos female header into U1:
+
+Caption: GPS -9 pin socket mounting steps
+
+#### OLED Display Socket
+
+Solder a 8-pos female header into U3:
+
+Caption: OLED Display -8 pin socket mounting steps
+
+#### WiFi Module (Wee) Sockets
+
+Take the two 10-position XBEE/Wee headers. These are shorter than the ones used in the previous steps. Solder these into the board at position U2.
+
+Caption: WiFi module (Wee) -10 pin sockets mounting steps
+
+### Daughter Boards
+
+Breakouts sometimes are called “daughter boards” or “shields.” In the air kit they include:
+
+- OpenLog memory unit
+- 3.3 V Switching Regulator
+- Temperature & Humidity Sensor
+- GPS module
+ -Wi-Fi module
+- Teensyduino microprocessor module
+- OLEDdisplay
+Each module is delivered in its own small bag or package. 
+
+They must be soldered to the main board, with the exception of the Teensyduino, the GPSand the OLED Display. These last ones must be provided with pin headers, and then plugged into their female headers(see previous sections).
+
+Caption: Placement Guide for Breakout Modules
+
+ 
 
 ## Mounting Components and Drilling Instructions
 
