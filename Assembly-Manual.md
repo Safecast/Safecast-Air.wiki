@@ -18,7 +18,13 @@ pre-t
     7. [Shrouded Headers Placement](#shrouded-headers-placement)
     8. [Pin Headers: General Information](#pin-headers-general-information)
     9. [Male Headers Placement](#male-headers-placement)
+        1. [Configuration Headers](#configuration-headers)
+        2. [Breakouts Connection Headers](#breakouts-connection-headers)
     10. [Female Headers Placement](#female-headers-placement)
+        1. [Teensy Sockets](#teensy-sockets)
+        2. [GPS Module Socket](#gps-module-socket)
+        3. [OLED Display Socket](#oled-display-socket)
+        4. [WiFi Module Sockets](#wifi-module-sockets)
     11. [Daughter Boards](#daughter-boards)
         1. [OpenLog Memory Unit](#openlog-memory-unit)
         2. [Pololu 3.3 V Switching Regulator](#pololu-3.3-v-switching-regulator)
@@ -286,7 +292,7 @@ _Caption: Adafruit temperature/humidity sensor and I2C jumper headers_
 
 ### Female Headers Placement
 
-#### Teensy Sockets
+**Teensy Sockets**
 
 Use the pairs of 5, 7 and 13 positions female headers in the kit to build up a Teensy interconnecting header on the main board.
 
@@ -330,7 +336,7 @@ Solder an 8-pos female header into U3:
 
 _Caption: OLED Display -8 pin socket mounting steps_
 
-#### WiFi Module (Wee) Sockets
+#### WiFi Module Sockets
 
 Take the two 10-position XBEE/Wee headers. These are shorter than the ones used in the previous steps. Solder these into the board at position U2.
 
