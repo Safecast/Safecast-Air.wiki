@@ -159,7 +159,7 @@ _Caption: Sensor OPC-N2 (left) and replacement Wi-Fi module (right)_
 
 ## Main Printed Circuit Board Layout
 
-The top side of the main board is shown in the following photo, where the positions of the different components have been identified:
+The image below shows the top side of the main board. We've labeled the positions of the various components.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/main-board-first-set-components.png]]
 
