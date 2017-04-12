@@ -108,7 +108,7 @@ The solder flux residue can generally be removed by applying isopropyl alcohol w
 
 The isopropyl alcohol leaves a thin residue when dry. To avoid this purely cosmetic issue, rinse the PCB with deionized (DI) water before the alcohol is evaporated. Then dry it completely with compressed air.
 
-Flux removers are also available. Some of these leave zero residue.
+Flux removers are also available. Some of these are residue-free.
 
 - Use latex gloves, wear protective goggles, and work in a ventilated area.
 
@@ -175,7 +175,7 @@ _Caption: Resistor array and toggle switch soldering_
 
 ## Step 3: Place the External 5V Terminal Block and Slide Switch
 
-As an alternative to powering the device from the USB connector on the Teensy (500 mA limit), you may opt to use a higher-current source. The slide switch (S2) can be used as an on/off switch for the device when using external 5V power. 
+As an alternative to powering the device from the USB connector on the Teensy (500 mA limit), you may opt to use a higher current source. The slide switch (S2) can be used as an on/off switch for the device when using external 5V power. 
 
 Solder the blue two-position terminal block and the slide switch onto the board as shown below. Make sure to position the terminal block with the connector side facing out. Position the switch side with the lever facing out.
 
@@ -187,8 +187,8 @@ _Caption: Placement of 5V terminal block and slide switch_
 
 The main board can accept up to four shrouded headers for connecting sensors to the board. NOTE: In the "Particulate Only" board described here, the Alphasense gas sensor shrouded headers P1 and P2 are not provided. You will only need to install: 
 
-- P9 (a single row of six pins) - Connects the Alphasense OPC-N2 particulate sensor.
-- P3 (two rows of five pins) - UEXT general purpose expansion header with I2C, SPI and UART interfaces. Can also be used to connect additional analog inputs, such as a methane sensor.
+- P9 (a single row of six pins) - Connects the Alphasense OPC-N2 particulate sensor
+- P3 (two rows of five pins) - UEXT general purpose expansion header with I2C, SPI and UART interfaces; can also be used to connect additional analog inputs, such as a methane sensor
 
 Solder these headers onto the board as shown in the images below.
 
@@ -253,17 +253,19 @@ These pins provide access to additional features on the Teensy microcontroller b
 - AOUT (P8) - Provides access to the onboard DAC (digital to analog converter) on the Teensy.
 - 3V3SEL (P4) - Selects between the 3.3V regulator on the Teensy or the higher-current external 3.3V Pololu regulator. 
 - PROG (P7) - Provides access to the Teensy program signal which reboots the microcontroller into Bootloader mode (development option).
-- VBUS (P5) - Connects the external power to the Teensy. If you're using the external power, you'll want to put a jumper on these pins.
-- UEXT VOUT (P11) - Selects the power for the UEXT expansion header, whether it is 5V or 3.3V (to select 5V, for example, place a jumper on the right pins)
+- VBUS (P5) - Connects the external power to the Teensy. If using the external power, put a jumper on these pins.
+- UEXT VOUT (P11) - Selects the power for the UEXT expansion header (5V or 3.3V); to select 5V, for example, place a jumper on the right pins
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/config-presetting-headers-pcb-pos.png]]
 
 _Caption: Configuration presetting headers PCB positions_
 
-The kit includes a 36-position male breakaway header and two of the 2x2 pin headers. Take the breakaway header and carefully snap off three sets of 2-position pin headers (2x1).Then, keeping the longer pins facing up:
+The kit includes a 36-position male breakaway header and two of the 2x2 pin headers. 
 
-- Solder the 2x2 pins into positions P4and P11.
-- Solder the 2x1 headers into positions P5, P7 and P8.
+1. Take the breakaway header and carefully snap off three sets of two-position pin headers (2x1).Then, keeping the longer pins facing up:
+
+    - Solder the 2x2 pins into positions P4 and P11.
+    - Solder the 2x1 headers into positions P5, P7, and P8.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/Placement-guide-for-Configuration-Headers.png]]
 
@@ -275,25 +277,25 @@ _Caption: Configuration headers in place_
 
 ### Step 6b: Place the Breakout Connection Headers
 
-Take the same breakaway male header from the previous step, and break off a 4-pin, a 6-pin, a 2-pin and a 7-pin header.
+1. Take the same breakaway male header from the previous step, and break off a four-pin, a six-pin, a two-pin, and a seven-pin header.
 
-_Caption: Prepared Breakout Headers_
+_Caption: Prepared breakout headers_
 
-a) Solder the 6-pin and 4-pin into positions U4 and U5 as shown in the image below. Solder preferably with the shorter pin side facing up.
+a) Solder the six-pin and four-pin into positions U4 and U5, as shown in the image below. Solder with the shorter pin side facing up.
 
-These headers will be used to connect the OpenLog SD card data logger and Pololu 3V3 optional power regulator later in the instructions.
+You will use these headers to connect the OpenLog SD card data logger and the Pololu 3V3 optional power regulator at a future step in these instructions.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/openlog-headers.png]]
 
-_Caption: OpenLog and 3.3V Regulator Headers_
+_Caption: OpenLog and 3.3V regulator headers_
 
-b) Solder the 7-pin header into position U9 as shown in the image below. Solder preferably with the shorter pin side facing up. 
+b) Solder the seven-pin header into position U9, as shown in the image below. Solder with the shorter pin side facing up. 
 
-This header will be used to connect the Adafruit temperature/humidity sensor later in the instructions.
+You'll use this header to connect the Adafruit temperature/humidity sensor later on.
 
-c) Solder the 2-pin header into position P10. For this header, solder with the longer pin side facing up. 
+c) Solder the two-pin header into position P10. Solder with the longer pin side facing up. 
 
-This header can be used with a jumper to change the I2C address of the Adafruit Temperature/humidity sensor in the event of a conflict with an optional device on the UEXT header.
+This header can be used with a jumper to change the I2C address of the Adafruit temperature/humidity sensor in the event of a conflict with an optional device on the UEXT header.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/adafruit-temp-humidity.png]]
 
@@ -303,55 +305,55 @@ _Caption: Adafruit temperature/humidity sensor and I2C jumper headers_
 
 ### Step 7a: Place the Teensy Sockets
 
-Use the pairs of 5, 7 and 13 positions female headers in the kit to build up a Teensy interconnecting header on the main board.
+Use the pairs of five, seven, and 13-position female headers in the kit to build up a Teensy interconnecting header on the main board.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/teensy-conn-female-headers.png]]
 
 _Caption: Teensy connection female headers_
 
-a) Start with one of the two 5-pos headers. Use wire clippers to cut off the second pin leg:
+a) Start with one of the two five-position headers. Use wire clippers to cut off the second pin leg.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/remov-1pin-leg-5pos-female-header.png]]
 
 _Caption: Removing one pin leg from five-position female header_
 
-Place this onto the board and solder it.
+Place the cut header onto the board and solder it.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/mod-5pos-fem-header-soldered.png]]
 
 _Caption: Modified five-position female header soldered in place_
 
-b) Continue to build up the rest of the headers using the images below as a guide.
+b) Continue to build up the rest of the headers, using the images below as a guide.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/teensy-sockets-mounting-steps.png]]
 
-_Caption: Teensy sockets mounting steps_
+_Caption: Steps for mounting the Teensy sockets
 
-These female headers will be used to connect the Teensy later in the instructions.
+You'll use these female headers to connect the Teensy later on.
 
 ### Step 7b: Place the GPS Module Socket
 
-Solder a 9-pos female header into U1:
+Solder a nine-position female header into U1.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/gps-mounting.png]]
 
-_Caption: GPS -9 pin socket mounting steps_
+_Caption: Steps for mounting the GPS nine-pin socket
 
 ### Step 7c: Place the OLED Display Socket
 
-Solder an 8-pos female header into U3:
+Solder an eight-position female header into U3.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/oled-mounting.png]]
 
-_Caption: OLED Display -8 pin socket mounting steps_
+_Caption: Steps for mounting the OLED Display eight-pin socket
 
 ### Step 7d: Place the Wi-Fi Module Sockets (Wee)
 
-Take the two 10-position XBEE/Wee headers. These are shorter than the ones used in the previous steps. Solder these into the board at position U2.
+Take the two 10-position XBEE/Wee headers. These are shorter than the ones you used in the previous steps. Solder these into the board at position U2.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/wee-mounting.png]]
 
-_Caption: Wi-Fi module (Wee) -10 pin sockets mounting steps_
+_Caption: Steps for mounting the Wi-Fi module (Wee) 10-pin sockets_
 
 ## Step 8: Place the Daughter Boards
 
