@@ -135,24 +135,23 @@ As an alternative to the electronics assembly instructions on this page, you may
 1. Removed the dedicated header for the Amphenol/Shinyei particle sensor. Note that you can still connect this type of sensor to the UEXT header if desired.
 2. Disconnected pin D33. This pin can be problematic if the state can’t be guaranteed at Teensy start up. The pin was used for the SPI CS line on the UEXT and WiFly/Xbee/Lora headers. The new version is now using pin D32 for the CS line.
 3. Added an on-board temperature and humidity sensor (I2C). This addition will enable continuous temperature and humidity measurements, regardless of sensor configuration (single sensor, multi-sensor, etc.). In previous versions of the kit, the only temperature sensors were located on the gas sensor adaptor boards. As a result, the device only collected temperature measurements when the gas sensors were connected.
-4. Added a MOSFET switch for controlling power to the WiFly/Xbee using the IO pin on the Teensy. This way the Teensy can toggle the power to the WiFly if it detects that there is an issue e.g. it is unresponsive.
-5. Replaced some of the existing through-hole components - resistors,
-capacitors - with surface mount components. This makes layout easier. Used the larger of the surface mount packages e.g. SM0805.
+4. Added a MOSFET switch for controlling power to the WiFly/Xbee using the IO pin on the Teensy. This will allow the Teensy to toggle the power to the WiFly if it detects a problem (e.g., it is unresponsive).
+5. Replaced some of the resistors, capacitors, and other through-hole components with surface mount components to make layout easier. We used the larger of the surface mount packages (SM0805).
 6. Added the Safecast logo to the silkscreen (back).
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/pbc-layout.png]]
 
-_Caption: Layout of Printed Circuit Board in Version 01.R4_
+_Caption: Layout of printed circuit board in Version 01.R4_
 
 ## Step 1: Sort and Check Parts
 
-The parts are packed in several smaller bags placed into the Serpac case. Identify, count and check the parts against the parts list included in the delivery. 
-
-**NOTE:** The Particulate SensorOPC-N2and the Wee replacement Wi-Fi module (to be mounted instead of the one delivered with the kit, not suitable because of recent firmware changes) are shipped separately.
+The parts come in several smaller bags that are inside the Serpac case. Identify, count, and check the parts against the parts list included in the delivery. 
 
 A list of parts is also available on [this wiki](https://github.com/Safecast/Safecast-Air/wiki/Parts-List).
 
 If parts are missing or damaged, contact us at [info@safecast.org](mailto:info@safecast.org).
+
+**NOTE:** Be sure to mount the Particulate Sensor OPC-N2 and the Wee replacement Wi-Fi module that are shipped separately, rather than the ones delivered with the kit. The kit versions are no longer compatible, due to recent firmware changes.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/shipped-sep.png]]
 
