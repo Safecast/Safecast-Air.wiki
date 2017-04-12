@@ -9,7 +9,7 @@
         1. [Before You Start](#before-you-start) 
         2. [Common Soldering Problems](#common-soldering-problems)
         3. [Solder Flux Residue Cleaning](#solder-flux-residue-cleaning)
-    2. [Safecast V0.1R4 Change Notes](#safecast-v0-1r4-change-notes)
+    2. [Change Notes](#change-notes)
     3. [Step 1: Sort and Check Parts](#step-1-sort-and-check-parts)
     4. [Main Printed Circuit Board Layout](#main-printed-circuit-board-layout)
     5. [Step 2: Place the Resistor Array and Joystick](#step-2-place-the-resistor-array-and-joystick)
@@ -128,7 +128,7 @@ You can also choose to follow the Safecast Electronics Assembly Instructions. _N
 
 [Safecast Electronics Assembly Instructions](http://safecast.github.io/Safecast-Air/particulate_only/)
 
-## Safecast V0.1R4 Change Notes
+## Change Notes
 
 1. Removed header for Amphenol/Shinyei particle sensor. Note that this type of sensor could still be connected to the UEXT header if someone wants to use this type of sensor - we just removed the dedicated header for this.
 2. Disconnected pin D33. This pin can be problematic if state can’t be guaranteed at Teensy start up. This pin was used for SPI CS line on UEXT and wifly/XBEE/Lora header. New version is now using pin D32 for the CS line.
