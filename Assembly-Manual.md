@@ -415,15 +415,15 @@ The Global Positioning System (GPS) receiver records latitude and longitude coor
 
 **NOTE:** The unit comes with a male pin header strip and a metal battery clip.
 
-_Caption: GPS Complete Kit_
+_Caption: GPS Complete Kit_ 
 
-The battery clip isn't absolutely necessary and can be ignored. Cut the male header to a nine-position length, and solder it to the GPS module as described further.
+Cut the male header to a nine-position length, and solder it to the GPS module.
 
-**Pin Header Assembling** 
+**Assemble the Pin Headers** 
 
-- Mount two female-female standoffs to the main board, fixing them with two screws from the backside. These standoffs will help keep the header properly positioned while soldering it.
-- Place the GPS board on its 9-pin male header, and fasten the board to the standoffs with a couple of screws.
-- Solder the 9 pins male header to the top of the GPS breakout.
+- Mount two female-female standoffs to the main board, fixing them with two screws from the back side. The standoffs will help keep the header properly positioned while soldering it.
+- Place the GPS board on its nine-pin male header, and fasten the board to the standoffs with screws.
+- Solder the nine-pin male header to the top of the GPS breakout.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/gps-board-with-headers-back.png]]
 
@@ -431,30 +431,35 @@ _Caption: GPS board with headers (back side)_
 
 **Battery Clip**
 
-**NOTE:** This step is not necessary, and can be skipped to simplify the procedure.  
+**NOTE:** The battery clip is strictly optional; simply set it aside and skip this step to simplify installation.  
 
-- Wet with a thin layer of solder the battery clip contacts and their PCB pads
+- Wet the battery clip contacts and their PCB pads with a thin layer of solder.
 
 _Caption: Preparing the battery clip mount_
 
 - Secure the GPS board in a vise (or with a “third hand”), with the components facing down.
-- Using tweezers, keep the clip in place AND well centered on the two pads of the PCB. Then solder it:
+- Using tweezers, keep the battery clip in place AND well-centered on the two pads of the PCB. 
+- Solder the battery clip.
 
 _Caption: Battery clip soldering_
 
 **Trimming the GPS Standoffs**
 
-With the battery clip in place, the two metal standoffs may touch the (very close) battery clip and get at the positive voltage of the battery. 
+**NOTE:** The battery clip is strictly optional. If you're not installing the clip, skip this step.
 
-If necessary, this contact can be avoided by trimming the edges of the standoffs, as shown in the following images:
+With the battery clip in place, the two metal standoffs may touch the battery clip and get at the positive voltage of the battery. 
+
+If necessary, this contact can be avoided by trimming the edges of the standoffs, as shown in the following images.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/Trimming-the-GPS-Standoffs.png]]
 
-_Caption: Trimming the GPS Standoffs_
+_Caption: Trimming the GPS standoffs_
 
-**GPS Final Mount**
+**Mount the GPS Module**
 
-Once placed on the main board by inserting it in the 9-pin female header, secure the GPS module with two screws, as shown below:
+1. Place the GPS module on the main board by inserting it into the nine-pin female header.
+
+2. Secure the GPS module with two screws, as shown below.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/gps-module-mounted.png]]
 
@@ -462,7 +467,7 @@ _Caption: GPS module mounted on main board_
 
 ### Step 8e: Place the Wi-Fi Module (Wee)
 
-Insert the Wi-Fi RF module into the sockets as shown in the following image:
+Insert the Wi-Fi RF module into the sockets, as shown in the image below.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/wifi-module-in-place.png]]
 
@@ -474,23 +479,23 @@ _Caption: Wi-Fi module in place_
 
 _Caption: Teensyduino board_
 
-The Teensy board must be completed with the following male headers: 
+Complete the Teensy board with the following male headers: 
 
-- One surface-mount (SMT) 2x7 pins
+- One surface-mount (SMT) 2x7 pin
 - Two 14 pins 
-- One 5 pin
-- One modified 5 pin (one pin removed) 
+- One five pin
+- One modified five pin (with one pin removed) 
 
-**11.6.1SMT (2x7-position) header mount**
+**11.6.1 SMT (2x7-position) header mount**
 
-The SMT header is the one with two rows of seven pins with flat foot terminals.
+The SMT header has two rows of seven pins with flat foot terminals.
 
-a) Place the board solder side up with the board flat. 
-b) Wet with a thin layer of solder one end terminal of the header, and the corresponding pad on the Teensy board.
-c) Locate the teensy header over the solder pads, carefully centering the feet over the pads. 
-d) Solder the pre-tinned end terminal to secure the header.
-e) Check the alignment, then reposition if required by reheating the end terminal. 
-f) Once the alignment is correct solder the remaining terminals.
+1. Place the board solder side up with the board flat. 
+2. Wet one end terminal of the header and the corresponding pad on the Teensy board with a thin layer of solder.
+3. Locate the Teensy header over the solder pads, carefully centering the feet over the pads. 
+4. Solder the pre-tinned end terminal to secure the header.
+5. Check the alignment, then reposition if required by reheating the end terminal. 
+6. Once the alignment is correct, solder the remaining terminals.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/pre-tinning-smt.png]]
 
@@ -500,17 +505,17 @@ _Caption: Pre-tinning for SMT header first end soldering_
 
 _Caption: SMT header soldered_
 
-**14-position and five-position headers mount** 
+**Mount the 14-Position and Five-Position Headers** 
 
-Continue by installing two 14 pin headers on the sides
+Installing two 14-pin headers on the sides.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/14pos-headers-in-place.png]]
 
 _Caption: 14-position headers in place_
 
-**NOTE:** The plastic body of the five-position header that must be placed at the end of the Teensy module could slightly interfere with the end of the adjacent SMT header (see previous image). 
+**NOTE:** The plastic body of the five-position header that must be placed at the end of the Teensy module could interfere with the end of the adjacent SMT header slightly (see the image above for a visualization). 
 
-a) Verify the situation, and should the problem occur proceed by trimming one side of the 5 pin terminal case (the one looking towards the SMT header), rubbing it on sandpaper.
+a) Determine whether there is interference. Should the problem occur, trim one side of the five-pin terminal case (the one facing the SMT header), rubbing it on sandpaper.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/misaligned-end-header.png]]
 
@@ -520,22 +525,22 @@ _Caption: Example of misaligned end header_
 
 _Caption: Thinning the five-position end header_
 
-b) If necessary, using a sharp cutter tool remove also a bit of plastic from the end of the SMT header:
+b) If necessary, use a sharp cutting tool to also remove a bit of plastic from the end of the SMT header:
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/thinning-the-5pos-end-header.png]]
 
-_Caption: Trimming the SMTheader case_
+_Caption: Trimming the SMT header case_
 
-c) Solder the five-position header in place, verifying that it is correctly aligned with the end pins of the two five-position headers.
-d) Reposition if required by reheating the soldered terminal.
+c) Verify that the five-position header is correctly aligned with the end pins of the two five-position headers, then solder it in place.
+d) If necessary, reposition the header by reheating the soldered terminal.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/mod-5pos-fem-header-soldered.png]]
 
-**Modified Five-Position Header Mount**
+**Modified five-position header mount**
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/place-for-modified-5pin-header.png]]
 
-_Caption: Place for modified 5-pin header_
+_Caption: Place for modified five-pin header_
 
 Take the last five-position terminal. Remove the second pin by simply pulling it out of the assembly. Solder the modified header to the Teensy board:
 
