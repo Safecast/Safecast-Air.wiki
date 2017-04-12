@@ -19,7 +19,7 @@
     9. [Step 6: Place the Male Headers](#step-6-place-the-male-headers)
         1. [Step 6a: Place the Configuration Headers](#step-6a-place-the-configuration-headers)
         2. [Step 6b: Place the Breakout Connection Headers](#step-6b-place-the-breakout-connection-headers)
-    10. [Step 7: Place the Female Headers](#step-7-place-the-female-headers-placement)
+    10. [Step 7: Place the Female Headers](#step-7-place-the-female-headers)
         1. [Step 7a: Place the Teensy Sockets](#step-7a-place-the-teensy-sockets)
         2. [Step 7b: Place the GPS Module Socket](#step-7b-place-the-gps-module-socket)
         3. [Step 7c: Place the OLED Display Socket](#step-7c-place-the-oled-display-socket)
