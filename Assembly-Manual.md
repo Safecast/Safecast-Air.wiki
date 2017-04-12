@@ -225,13 +225,20 @@ _Caption: Cutting the straight headers to length_
 **NOTE:** 
 
 a) The male headers have long pins on one side and short pins on the other. While they can be placed either way, we recommend orienting them so that the short pins attach to the main board and the long pins project above. This orientation will allow you to solder the long pins to the breakouts.   
-b) To visualize how the parts fit, study the parts, relevant photos, and diagrams. Afterwards, do a few dry test fits. The breakout boards can usually be used as placement aids for the headers.   
-c) Also, we advise soldering the pins at each end first, and then checking to make sure the header is perpendicular and properly aligned before soldering the rest.  
-d) It's possible to either solder the headers to the main board first, and then to each of the breakouts, or attach them to the breakouts first and then to the main board.   
-e) We've found it easier to attach the headers to the main board first, and then to the breakout boards.   
-f) While the order of installation isn't critical, we recommend following the sequence we’ve laid out, due to the heights and placement of the breakouts.  
 
-The image below is a placement guide showing where all of the male and female pin headers must be placed.
+
+b) To visualize how the parts fit, study the parts, relevant photos, and diagrams. Afterwards, do a few dry test fits. The breakout boards can usually be used as placement aids for the headers.   
+
+
+c) We recommend soldering the pins at each end first, and then checking to make sure the header is perpendicular and properly aligned before soldering the remaining pins.  
+
+
+d) It's typically easier to solder the headers to the main board first, and then to each of the breakouts. However, it's also possible to attach them to the breakouts first, and then to the main board.   
+
+ 
+f) While the order of installation isn't critical, it's best to follow the recommended sequence, due to the heights and placement of the breakouts.  
+
+The image below shows where to place all of the male and female pin headers.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/pin-headers-placement-guide.png]]
 
@@ -241,13 +248,13 @@ _Caption: Pin headers placement guide_
 
 ### Step 6a: Place the Configuration Headers
 
-These pins provide access to additional features on the Teensy microcontroller board and some additional configuration options for the device.
+These pins provide access to additional features on the Teensy microcontroller board, as well as some additional configuration options for the device.
 
-- AOUT (P8) - This header provides access to the onboard DAC (digital to analog converter) on theTeensy.
-- 3V3SEL (P4) - Selects between the 3.3V regulator on the Teensy or the higher current external 3.3V Pololu regulator. You might use the higher current Pololu regulator when using the Xbee or WiFly modules. The Wee Wi-Fi replacement module(?)
-- PROG (P7) - Provides access to the Teensy program signal which reboots the microcontroller into Bootloader mode. (Development option).
-- VBUS (P5) - For connecting the external power to the Teensy. If you are using the external power you will want to put a jumper on these pins.
-- UEXT VOUT (P11) - Selects the power for the UEXT expansion header, whether it is 5V or 3.3V. For example, to select 5V, place a jumper on the right pins.
+- AOUT (P8) - Provides access to the onboard DAC (digital to analog converter) on the Teensy.
+- 3V3SEL (P4) - Selects between the 3.3V regulator on the Teensy or the higher-current external 3.3V Pololu regulator. 
+- PROG (P7) - Provides access to the Teensy program signal which reboots the microcontroller into Bootloader mode (development option).
+- VBUS (P5) - Connects the external power to the Teensy. If you're using the external power, you'll want to put a jumper on these pins.
+- UEXT VOUT (P11) - Selects the power for the UEXT expansion header, whether it is 5V or 3.3V (to select 5V, for example, place a jumper on the right pins)
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/config-presetting-headers-pcb-pos.png]]
 
@@ -384,9 +391,9 @@ The MicroSD card is inserted into the MicroSD slot with the card's gold terminal
 
 ### Step 8b: Place the Pololu Switching Regulator
 
-This unit writes the data to a micro-SD card.
+You might use the higher current Pololu regulator when using the Xbee or WiFly modules. This unit writes the data to a micro-SD card.
 
-Place the Pololu 3V3 module onto the 4-pin header with the components side facing down, and solder in place as shown in the image below:
+Place the Pololu 3V3 module onto the four-pin header with the components side facing down, and solder in place as shown in the image below:
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/switching-regulator-soldered.png]]
 
