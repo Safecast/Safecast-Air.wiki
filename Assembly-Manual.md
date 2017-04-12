@@ -185,12 +185,12 @@ _Caption: Placement of 5V terminal block and slide switch_
 
 ## Step 4: Place the Shrouded Headers
 
-The main board can accept up to four shrouded headers for connecting sensors to the board. NOTE: In the particulate-only board described here, the Alphasense gas sensor shrouded headers P1 and P2 are not provided. The only used ones are: 
+The main board can accept up to four shrouded headers for connecting sensors to the board. NOTE: In the "Particulate Only" board described here, the Alphasense gas sensor shrouded headers P1 and P2 are not provided. You will only need to install: 
 
-- P9 (a single row of 6 pins): Connects the Alphasense OPC-N2 particulate sensor.
-- P3(2rowsof 5pins): UEXT general purpose expansion header. Has I2C, SPI and UART interfaces. Can also be used as additional analog inputs, e.g. for connecting a methane sensor.
+- P9 (a single row of six pins) - Connects the Alphasense OPC-N2 particulate sensor.
+- P3 (two rows of five pins) - UEXT general purpose expansion header with I2C, SPI and UART interfaces. Can also be used to connect additional analog inputs, such as a methane sensor.
 
-Solder these headers onto the board as shown in the images below:
+Solder these headers onto the board as shown in the images below.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/placement-shrouded-headers.png]]
 
@@ -204,34 +204,34 @@ _Caption: Main board with the first set of components_
 
 ## Step 5: Place the Pin Headers
 
-The straight pin headers are long black components with pins or legs. They are provided in several types and lengths, several which need to be cut to the proper size (wirecutters work well for this). They are used for attaching the breakouts (the daughter boards) to the main board.
+The straight pin headers are long black components with pins or legs that are used to attach the breakouts (daughter boards) to the main board. There are multiple types and lengths of straight pins. You'll need to cut several of them to the proper size with wire cutters. 
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/pin-headers.png]]
 
 _Caption: Male and female straight headers examples_
 
-The headers in the kit include what's needed for all of the breakouts. In any case, a 9-pin male header for the GPS module should be in the GPS module bag, and an 8-pin length male header should be included in the OLED bag. Their installation is detailed further below.
+The kit contains all of the headers you'll need to attach all of the breakouts. The nine-pin male header for the GPS module comes in the GPS module bag, and the 8-pin length male header for the OLED comes in the OLED bag.
 
-**NOTE: Be careful when cutting the long headers to length**. As mentioned above, cutting is done easily with wirecutters, but it's also possible by scoring with a knife and snapping them off. Some people prefer to cut them all to length first, while some prefer to cut them as needed.
+1. Cut the long headers to length. 
 
-The long headers included in the kit need to be cut to length, as described further.
+    **NOTE: Be careful when cutting the long headers to length**. While it's easiest to do this with wire cutters, it's also possible to score the headers with a knife and then snap them off. 
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/cutting-straight-headers.png]]
 
-_Caption: Cutting the straight headers to length (photos from the Web)_
+_Caption: Cutting the straight headers to length_
 
-Should it be necessary to cut to length a female header (socket), we recommend scoring it first with a sharp knife. One pin gets lost in this operation.
+2. If you need to cut a female header (socket) to length, we recommend scoring it first with a sharp knife. One pin gets lost in this operation.
 
 **NOTE:** 
 
-a) The male headers have long pins on one side and short pins on the other. In most cases, they can go either way, but we advise orienting them so the short pins will go in the holes on the main board and the long ones project above, to be soldered to the breakouts. 
-b) To visualize the fit of the parts, study the relevant photos and diagrams and the parts, and do a few dry test fits each way to see. The breakout boards can usually be used as placement aids for the headers. 
+a) The male headers have long pins on one side and short pins on the other. While they can be placed either way, we recommend orienting them so that the short pins attach to the main board and the long pins project above. This orientation will allow you to solder the long pins to the breakouts. 
+b) To visualize how the parts fit, study the parts, relevant photos, and diagrams. Afterwards, do a few dry test fits. The breakout boards can usually be used as placement aids for the headers. 
 c) Also, we advise soldering the pins at each end first, and then checking to make sure the header is perpendicular and properly aligned before soldering the rest.
 d) It's possible to either solder the headers to the main board first, and then to each of the breakouts, or attach them to the breakouts first and then to the main board. 
 e) We've found it easier to attach the headers to the main board first, and then to the breakout boards. 
-f) Installation order is not critical, but because of the heights and placement of the breakouts, we recommend following the sequence we’ve laid out. 
+f) While the order of installation isn't critical, we recommend following the sequence we’ve laid out, due to the heights and placement of the breakouts. 
 
-The following figure is a placement guide showing where all the male and female pin headers must be placed.
+The image below is a placement guide showing where all of the male and female pin headers must be placed.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/pin-headers-placement-guide.png]]
 
