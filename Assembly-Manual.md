@@ -357,11 +357,11 @@ _Caption: Steps for mounting the Wi-Fi module (Wee) 10-pin sockets_
 
 ## Step 8: Place the Daughter Boards
 
-Breakouts sometimes are called “daughter boards” or “shields.” In the air kit they include:
+Daughter boards are also referred to as breakouts or “shields.” The kit contains the following daughter boards:
 
 - OpenLog memory unit
-- 3.3 V Switching Regulator
-- Temperature and Humidity Sensor
+- 3.3V switching regulator
+- Temperature and humidity sensor
 - GPS module
  -Wi-Fi module
 - Teensyduino microprocessor module
@@ -375,43 +375,43 @@ _Caption: Placement Guide for Breakout Modules_
 
 ### Step 8a: Place the OpenLog Memory Unit
 
-This unit writes the data to a micro-SD card.
+The OpenLog memory unit writes the data to a micro-SD card.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/openlog-unit.png]]
 
 _Caption: OpenLog Unit with MicroSD Card_
 
-- A 6-pin length of male header goes into the 6 holes at the top of the "OPEN LOG" spot on the main board; the long pins should be facing up.
-- Solder the 6 pins of the header to the OpenLog from above. 
-    NOTE: The other 4-holes of the OpenLog module remain unused. 
+- Place a six-pin length of male header into the six holes at the top of the "OPEN LOG" spot on the main board. The long pins should be facing up.
+- Solder the six pins of the header to the OpenLog from above. 
+    NOTE: The other four holes of the OpenLog module remain unused. 
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/openlog-unit-soldered.png]]
 
-_Caption: OpenLog Unit soldered on main board_ 
+_Caption: OpenLog unit soldered on main board_ 
 
-The MicroSD card is inserted into the MicroSD slot with the card's gold terminals facing up. Gently push the card in until it clicks into place.
+Insert the Micro-SD card into the Micro-SD slot with the card's gold terminals facing up. Gently push the card in until it clicks into place.
 
 ### Step 8b: Place the Pololu Switching Regulator
 
-You might use the higher current Pololu regulator when using the Xbee or WiFly modules. This unit writes the data to a micro-SD card.
+You may want to use the higher current Pololu regulator when using the Xbee or WiFly modules. This unit writes the data to a micro-SD card.
 
-Place the Pololu 3V3 module onto the four-pin header with the components side facing down, and solder in place as shown in the image below:
+Place the Pololu 3.3V module onto the four-pin header with the components side facing down, then solder it into place, as shown in the image below.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/switching-regulator-soldered.png]]
 
-_Caption: 3.3 V Switching Regulator soldered in place_
+_Caption: 3.3V Switching Regulator soldered in place_
 
 ### Step 8c: Place the Temperature and Humidity Sensor
 
-Place the temperature/humidity sensor onto the 7-pin header, and solder in place as shown in the following image:
+Place the temperature and humidity sensor onto the seven-pin header, then solder it into place, as shown in the image below.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/temp-humid-sensor-soldered.png]]
 
-_Caption: Temperature/humidity sensor soldered in place_
+_Caption: Temperature and humidity sensor soldered in place_
 
 ### Step 8d: Place the GPS Module
 
-***GPS:*** Global Positioning System receiver. Makes it possible to precisely locate where the readings are taken.
+The Global Positioning System (GPS) receiver records latitude and longitude coordinates for the locations where the readings are taken.
 
 **NOTE:** The unit comes with a male pin header strip and a metal battery clip.
 
