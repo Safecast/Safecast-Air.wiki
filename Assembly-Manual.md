@@ -26,7 +26,7 @@
         4. [Step 7d: Place the Wi-Fi Module Sockets (Wee)](#step-7d-place-the-wi-fi-module-sockets-wee)
     11. [Step 8: Place the Daughter Boards](#step-8-place-the-daughter-boards)
         1. [Step 8a: Place the OpenLog Memory Unit](#step-8a-place-the-openlog-memory-unit)
-        2. [Step 8b: Place the Pololu 3.3 V Switching Regulator](#step-8b-place-the-pololu-3.3-v-switching-regulator)
+        2. [Step 8b: Place the Pololu Switching Regulator](#step-8b-place-the-pololu-switching-regulator)
         3. [Step 8c: Place the Temperature and Humidity Sensor](#step-8c-place-the-temperature-and-humidity-sensor)
         4. [Step 8d: Place the GPS Module](#step-8d-place-the-gps-module)
         5. [Step 8e: Place the Wi-Fi Module (Wee)](#step-8e-place-the-wi-fi-module-wee)
@@ -381,7 +381,7 @@ _Caption: OpenLog Unit soldered on main board_
 
 The MicroSD card is inserted into the MicroSD slot with the card's gold terminals facing up. Gently push the card in until it clicks into place.
 
-### Step 8b: Place the Pololu 3.3 V Switching Regulator
+### Step 8b: Place the Pololu Switching Regulator
 
 This unit writes the data to a micro-SD card.
 
