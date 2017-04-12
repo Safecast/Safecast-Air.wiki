@@ -167,7 +167,7 @@ _Caption: Main Board with pre-soldered SMT components_
 
 ## Step 2: Place the Resistor Array and Joystick
 
-A 5-position joystick toggle switch (S1) is used for accessing device configuration menus. It is not yet enabled in firmware. A resistor array (U7) is also required.Solder the toggle switch and resistor array onto the board as shown here below (the array orientation is not important):
+A five-position joystick toggle switch (S1) is used for accessing device configuration menus. It is not yet enabled in firmware. A resistor array (U7) is also required.Solder the toggle switch and resistor array onto the board as shown here below (the array orientation is not important):
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/resistorarray-toggleswitch-soldering.png]]
 
@@ -175,7 +175,7 @@ _Caption: Resistor array and toggle switch soldering_
 
 ## Step 3: Place the Ext. 5 V Terminal Block and Slide Switch
 
-An optional source of higher current rating can be used as an alternative to powering from the USB connector on the Teensy (500 mA limit). The slide switch (S2) can be used as an on/off switch for the device when using the external 5V power.Solder the blue 2-position terminal block and the slide switch onto the board as shown below. Make sure the terminal block is positioned with the connector side facing out. Also, the switch side lever must be facing out:
+An optional source of higher current rating can be used as an alternative to powering from the USB connector on the Teensy (500 mA limit). The slide switch (S2) can be used as an on/off switch for the device when using the external 5V power. Solder the blue two-position terminal block and the slide switch onto the board as shown below. Make sure the terminal block is positioned with the connector side facing out. Also, the switch side lever must be facing out:
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/5v.png]]
 
@@ -304,13 +304,13 @@ a) Start with one of the two 5-pos headers. Use wire clippers to cut off the sec
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/remov-1pin-leg-5pos-female-header.png]]
 
-_Caption: Removing one pin leg from 5-position female header_
+_Caption: Removing one pin leg from five-position female header_
 
 Place this onto the board and solder it.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/mod-5pos-fem-header-soldered.png]]
 
-_Caption: Modified 5-position female header soldered in place_
+_Caption: Modified five-position female header soldered in place_
 
 b) Continue to build up the rest of the headers using the images below as a guide.
 
@@ -406,7 +406,7 @@ _Caption: Temperature/humidity sensor soldered in place_
 
 _Caption: GPS Complete Kit_
 
-The battery clip isn't absolutely necessary, and can be ignored. Cut the male header to a 9-position length, and solder it to the GPS module as described further.
+The battery clip isn't absolutely necessary and can be ignored. Cut the male header to a nine-position length, and solder it to the GPS module as described further.
 
 **Pin Header Assembling** 
 
@@ -470,7 +470,7 @@ The Teensy board must be completed with the following male headers:
 - One 5 pin
 - One modified 5 pin (one pin removed) 
 
-**11.6.1SMT (2x7 pos.) header mount**
+**11.6.1SMT (2x7-position) header mount**
 
 The SMT header is the one with two rows of seven pins with flat foot terminals.
 
@@ -489,15 +489,15 @@ _Caption: Pre-tinning for SMT header first end soldering_
 
 _Caption: SMT header soldered_
 
-**14 pos.and 5 pos. headers mount** 
+**14-position and five-position headers mount** 
 
 Continue by installing two 14 pin headers on the sides
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/14pos-headers-in-place.png]]
 
-_Caption: 14 pos. headers in place_
+_Caption: 14-position headers in place_
 
-**NOTE:** The plastic body of the 5 pos. header that must be placed at the end of the Teensy module could slightly interfere with the end of the adjacent SMT header (see previous image). 
+**NOTE:** The plastic body of the five-position header that must be placed at the end of the Teensy module could slightly interfere with the end of the adjacent SMT header (see previous image). 
 
 a) Verify the situation, and should the problem occur proceed by trimming one side of the 5 pin terminal case (the one looking towards the SMT header), rubbing it on sandpaper.
 
@@ -507,7 +507,7 @@ _Caption: Example of misaligned end header_
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/thinning-the-5pos-end-header.png]]
 
-_Caption: Thinning the 5 pos. end header_
+_Caption: Thinning the five-position end header_
 
 b) If necessary, using a sharp cutter tool remove also a bit of plastic from the end of the SMT header:
 
@@ -515,22 +515,22 @@ b) If necessary, using a sharp cutter tool remove also a bit of plastic from the
 
 _Caption: Trimming the SMTheader case_
 
-c) Solder the 5 pos. header in place, verifying that it is correctly aligned with the end pins of the two 14 pos. headers.
+c) Solder the five-position header in place, verifying that it is correctly aligned with the end pins of the two five-position headers.
 d) Reposition if required by reheating the soldered terminal.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/mod-5pos-fem-header-soldered.png]]
 
-**Modified 5 pos. header mount**
+**Modified Five-Position Header Mount**
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/place-for-modified-5pin-header.png]]
 
 _Caption: Place for modified 5-pin header_
 
-Take the last 5 pos. terminal. Remove the second pin by simply pulling it out of the assembly. Solder the modified header to the Teensy board:
+Take the last five-position terminal. Remove the second pin by simply pulling it out of the assembly. Solder the modified header to the Teensy board:
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/pin-removal.png]]
 
-_Caption: Pin Removal_
+_Caption: Pin removal_
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/completed-teensy-board.png]]
 
@@ -539,13 +539,13 @@ _Caption: Completed Teensy board_
 ### Step 8g: Place the OLED Display Module
 
 a) Mount two metal standoffs (female-female) on the main board, close to the female header of the display module(screws on back side).
-b) The OLED Display comes with an 8 pos. male header:
+b) The OLED Display comes with an eight-position male header:
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/oled-display-8pos-male.png]]
 
-_Caption: OLED Display delivered with 8 pos. male header_
+_Caption: OLED display delivered with eight-position male header_
 
-c) Insert the long pins of this header into the main board 8-pin socket. 
+c) Insert the long pins of this header into the main board eight-pin socket. 
 d) Fasten the OLED module to the metal standoffs with two screws. Proceed carefully, to avoid damaging the OLED screen.
 e) Solder the display header pins.
 
