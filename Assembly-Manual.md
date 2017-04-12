@@ -224,12 +224,12 @@ _Caption: Cutting the straight headers to length_
 
 **NOTE:** 
 
-a) The male headers have long pins on one side and short pins on the other. While they can be placed either way, we recommend orienting them so that the short pins attach to the main board and the long pins project above. This orientation will allow you to solder the long pins to the breakouts. 
-b) To visualize how the parts fit, study the parts, relevant photos, and diagrams. Afterwards, do a few dry test fits. The breakout boards can usually be used as placement aids for the headers. 
-c) Also, we advise soldering the pins at each end first, and then checking to make sure the header is perpendicular and properly aligned before soldering the rest.
-d) It's possible to either solder the headers to the main board first, and then to each of the breakouts, or attach them to the breakouts first and then to the main board. 
-e) We've found it easier to attach the headers to the main board first, and then to the breakout boards. 
-f) While the order of installation isn't critical, we recommend following the sequence we’ve laid out, due to the heights and placement of the breakouts. 
+a) The male headers have long pins on one side and short pins on the other. While they can be placed either way, we recommend orienting them so that the short pins attach to the main board and the long pins project above. This orientation will allow you to solder the long pins to the breakouts.   
+b) To visualize how the parts fit, study the parts, relevant photos, and diagrams. Afterwards, do a few dry test fits. The breakout boards can usually be used as placement aids for the headers.   
+c) Also, we advise soldering the pins at each end first, and then checking to make sure the header is perpendicular and properly aligned before soldering the rest.  
+d) It's possible to either solder the headers to the main board first, and then to each of the breakouts, or attach them to the breakouts first and then to the main board.   
+e) We've found it easier to attach the headers to the main board first, and then to the breakout boards.   
+f) While the order of installation isn't critical, we recommend following the sequence we’ve laid out, due to the heights and placement of the breakouts.  
 
 The image below is a placement guide showing where all of the male and female pin headers must be placed.
 
