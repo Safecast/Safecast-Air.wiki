@@ -13,7 +13,7 @@
     3. [Step 1: Sort and Check Parts](#step-1-sort-and-check-parts)
     4. [Main Printed Circuit Board Layout](#main-printed-circuit-board-layout)
     5. [Step 2: Place the Resistor Array and Joystick](#step-2-place-the-resistor-array-and-joystick)
-    6. [Step 3: Place the Ext. 5 V Terminal Block and Slide Switch](#step-3-place-the-ext-5-v-terminal-block-and-slide-switch)
+    6. [Step 3: Place the External 5V Terminal Block and Slide Switch](#step-3-place-the-external-5v-terminal-block-and-slide-switch)
     7. [Step 4: Place the Shrouded Headers](#step-4-place-the-shrouded-headers)
     8. [Step 5: Place the Pin Headers](#step-5-place-the-pin-headers)
     9. [Step 6: Place the Male Headers](#step-6-place-the-male-headers)
@@ -159,27 +159,27 @@ _Caption: Sensor OPC-N2 (left) and replacement Wi-Fi module (right)_
 
 ## Main Printed Circuit Board Layout
 
-The image below shows the top side of the main board. We've labeled the positions of the various components.
+The image below shows the top side of the main board, with the positions of the various components labeled.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/main-board-first-set-components.png]]
 
-_Caption: Main Board with pre-soldered SMT components_
+_Caption: Main board with pre-soldered SMT components_
 
 ## Step 2: Place the Resistor Array and Joystick
 
-A five-position joystick toggle switch (S1) is used for accessing device configuration menus. It is not yet enabled in firmware. A resistor array (U7) is also required.Solder the toggle switch and resistor array onto the board as shown here below (the array orientation is not important):
+The device enables access to configuration menus through a five-position joystick toggle switch (S1). The switch is not yet enabled in firmware. A resistor array (U7) is also required. Solder the toggle switch and resistor array onto the board as shown in the image below. Note that you may orient the array in any direction.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/resistorarray-toggleswitch-soldering.png]]
 
 _Caption: Resistor array and toggle switch soldering_
 
-## Step 3: Place the Ext. 5 V Terminal Block and Slide Switch
+## Step 3: Place the External 5V Terminal Block and Slide Switch
 
-An optional source of higher current rating can be used as an alternative to powering from the USB connector on the Teensy (500 mA limit). The slide switch (S2) can be used as an on/off switch for the device when using the external 5V power. Solder the blue two-position terminal block and the slide switch onto the board as shown below. Make sure the terminal block is positioned with the connector side facing out. Also, the switch side lever must be facing out:
+You can use an optional source of higher current rating as an alternative to powering the device from the USB connector on the Teensy (500 mA limit). The slide switch (S2) can be used as an on/off switch for the device when using the external 5V power. Solder the blue two-position terminal block and the slide switch onto the board as shown below. Make sure the terminal block is positioned with the connector side facing out. Also, the switch side lever must be facing out:
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/5v.png]]
 
-_Caption: Placement of 5 V terminal block and slide switch_
+_Caption: Placement of 5V terminal block and slide switch_
 
 ## Step 4: Place the Shrouded Headers
 
