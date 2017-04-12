@@ -78,9 +78,9 @@ If you have the Some Assembly Required, pre-soldered kit, you can skip the Elect
 
 The first step is to assemble the electronic components. 
 
-### General Recommendations
+## General Recommendations
 
-#### Before You Start
+### Before You Start
 
 - Solder iron temperature should be about 300÷360 degrees Celsius (570÷680 degrees Fahrenheit). The optimal temperature depends on the iron tip size and on the joint characteristics.
 
@@ -90,7 +90,7 @@ The first step is to assemble the electronic components.
 
 - Be gentle with the kit, as some of the components are fragile.
 
-#### Common Soldering Problems
+### Common Soldering Problems
 
 - You can find [basic resources on soldering](http://www.almit.com/dloads/Agents/Hand%20Solder%20Training.pdf) and [how to identify and avoid the most common soldering problems](https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems) on the Internet. 
 
@@ -104,7 +104,7 @@ _Caption: Solder Joint Examples (credit: Adafruit)_
 
 - Keep clean the iron tip (wipe it on a wet sponge).
 
-#### Solder Flux Residue Cleaning
+### Solder Flux Residue Cleaning
 
 Generally, the solder flux residue can be removed using, for instance, isopropyl alcohol with a trimmed down paint brush (more firm for scrubbing), or an old toothbrush. More specific flux removers (possibly with zero reside) are also available.
 
@@ -128,7 +128,7 @@ You can also choose to follow the Safecast Electronics Assembly Instructions. _N
 
 [Safecast Electronics Assembly Instructions](http://safecast.github.io/Safecast-Air/particulate_only/)
 
-### Safecast V0.1R4 Change Notes
+## Safecast V0.1R4 Change Notes
 
 1. Removed header for Amphenol/Shinyei particle sensor. Note that this type of sensor could still be connected to the UEXT header if someone wants to use this type of sensor - we just removed the dedicated header for this.
 2. Disconnected pin D33. This pin can be problematic if state can’t be guaranteed at Teensy start up. This pin was used for SPI CS line on UEXT and wifly/XBEE/Lora header. New version is now using pin D32 for the CS line.
@@ -142,7 +142,7 @@ capacitors - with surface mount components. This makes layout easier. Used the l
 
 _Caption: Layout of Printed Circuit Board in Version 01.R4_
 
-### Sort and Check Parts
+## Sort and Check Parts
 
 The parts are packed in several smaller bags placed into the Serpac case. Identify, count and check the parts against the parts list included in the delivery. 
 
@@ -156,7 +156,7 @@ If parts are missing or damaged, contact us at [info@safecast.org](mailto:info@s
 
 _Caption: Sensor OPC-N2 (left) and replacement WiFi module (right)_
 
-### Main Printed Circuit Board Layout
+## Main Printed Circuit Board Layout
 
 The top side of the main board is shown in the following photo, where the positions of the different components have been identified:
 
@@ -164,7 +164,7 @@ The top side of the main board is shown in the following photo, where the positi
 
 _Caption: Main Board with pre-soldered SMT components_
 
-### Resistor Array and Joystick Placement
+## Resistor Array and Joystick Placement
 
 A 5-position joystick toggle switch (S1) is used for accessing device configuration menus. It is not yet enabled in firmware. A resistor array (U7) is also required.Solder the toggle switch and resistor array onto the board as shown here below (the array orientation is not important):
 
@@ -172,7 +172,7 @@ A 5-position joystick toggle switch (S1) is used for accessing device configurat
 
 _Caption: Resistor array and toggle switch soldering_
 
-### Ext. 5 V Terminal Block and Slide Switch
+## Ext. 5 V Terminal Block and Slide Switch
 
 An optional source of higher current rating can be used as an alternative to powering from the USB connector on the Teensy (500 mA limit). The slide switch (S2) can be used as an on/off switch for the device when using the external 5V power.Solder the blue 2-position terminal block and the slide switch onto the board as shown below. Make sure the terminal block is positioned with the connector side facing out. Also, the switch side lever must be facing out:
 
@@ -180,7 +180,7 @@ An optional source of higher current rating can be used as an alternative to pow
 
 _Caption: Placement of 5 V terminal block and slide switch_
 
-### Shrouded Headers Placement
+## Shrouded Headers Placement
 
 The main board can accept up to four shrouded headers for connecting sensors to the board. NOTE: In the “Particulate-only” board described here, the Alphasense Gas sensor shrouded headers P1 and P2 are not provided. The only used ones are: 
 
@@ -199,7 +199,7 @@ Now the main board should look like this:
 
 _Caption: Main board with the first set of components_
 
-### Pin Headers: General Information
+## Pin Headers: General Information
 
 The straight pin headers are long black components with pins or legs. They are provided in several types and lengths, several which need to be cut to the proper size (wirecutters work well for this). They are used for attaching the breakouts (the daughter boards) to the main board.
 
@@ -234,9 +234,9 @@ The following figure is a placement guide showing where all the male and female 
 
 _Caption: Pin headers placement guide_
 
-### Male Headers Placement
+## Male Headers Placement
 
-#### Configuration Headers
+### Configuration Headers
 
 These pins provide access to additional features on the Teensy microcontroller board and some additional configuration options for the device.
 
@@ -263,7 +263,7 @@ _Caption: Placement guide for Configuration Headers_
 
 _Caption: Configuration headers in place_
 
-#### Breakouts Connection Headers
+### Breakouts Connection Headers
 
 Take the same breakaway male header from the previous step, and break off a 4-pin, a 6-pin, a 2-pin and a 7-pin header.
 
@@ -289,9 +289,9 @@ This header can be used with a jumper to change the I2C address of the Adafruit 
 
 _Caption: Adafruit temperature/humidity sensor and I2C jumper headers_
 
-### Female Headers Placement
+## Female Headers Placement
 
-**Teensy Sockets**
+### Teensy Sockets
 
 Use the pairs of 5, 7 and 13 positions female headers in the kit to build up a Teensy interconnecting header on the main board.
 
@@ -319,7 +319,7 @@ _Caption: Teensy sockets mounting steps_
 
 These female headers will be used to connect the Teensy later in the instructions.
 
-#### GPS Module Socket
+### GPS Module Socket
 
 Solder a 9-pos female header into U1:
 
@@ -327,7 +327,7 @@ Solder a 9-pos female header into U1:
 
 _Caption: GPS -9 pin socket mounting steps_
 
-#### OLED Display Socket
+### OLED Display Socket
 
 Solder an 8-pos female header into U3:
 
@@ -335,7 +335,7 @@ Solder an 8-pos female header into U3:
 
 _Caption: OLED Display -8 pin socket mounting steps_
 
-#### WiFi Module Sockets (Wee)
+### WiFi Module Sockets (Wee)
 
 Take the two 10-position XBEE/Wee headers. These are shorter than the ones used in the previous steps. Solder these into the board at position U2.
 
@@ -343,7 +343,7 @@ Take the two 10-position XBEE/Wee headers. These are shorter than the ones used 
 
 _Caption: WiFi module (Wee) -10 pin sockets mounting steps_
 
-### Daughter Boards
+## Daughter Boards
 
 Breakouts sometimes are called “daughter boards” or “shields.” In the air kit they include:
 
@@ -361,7 +361,7 @@ They must be soldered to the main board, with the exception of the Teensyduino, 
 
 _Caption: Placement Guide for Breakout Modules_
 
-#### OpenLog Memory Unit
+### OpenLog Memory Unit
 
 This unit writes the data to a micro-SD card.
 
@@ -379,7 +379,7 @@ _Caption: OpenLog Unit soldered on main board_
 
 The MicroSD card is inserted into the MicroSD slot with the card's gold terminals facing up. Gently push the card in until it clicks into place.
 
-#### Pololu 3.3 V Switching Regulator
+### Pololu 3.3 V Switching Regulator
 
 This unit writes the data to a micro-SD card.
 
@@ -389,7 +389,7 @@ Place the Pololu 3V3 module onto the 4-pin header with the components side facin
 
 _Caption: 3.3 V Switching Regulator soldered in place_
 
-#### Temperature and Humidity Sensor
+### Temperature and Humidity Sensor
 
 Place the temperature/humidity sensor onto the 7-pin header, and solder in place as shown in the following image:
 
@@ -397,7 +397,7 @@ Place the temperature/humidity sensor onto the 7-pin header, and solder in place
 
 _Caption: Temperature/humidity sensor soldered in place_
 
-#### GPS Module
+### GPS Module
 
 ***GPS:*** Global Positioning System receiver. Makes it possible to precisely locate where the readings are taken.
 
@@ -448,7 +448,7 @@ Once placed on the main board by inserting it in the 9-pin female header, secure
 
 _Caption: GPS module mounted on main board_
 
-#### Wi-Fi Module (Wee)
+### Wi-Fi Module (Wee)
 
 Insert the Wi-Fi RF module into the sockets as shown in the following image:
 
@@ -456,7 +456,7 @@ Insert the Wi-Fi RF module into the sockets as shown in the following image:
 
 _Caption: Wi-Fi module in place_
 
-#### Teensyduino Module (uP)
+### Teensyduino Module (uP)
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/teensyduino-board.png]]
 
@@ -535,7 +535,7 @@ _Caption: Pin Removal_
 
 _Caption: Completed Teensy board_
 
-#### OLED Display Module
+### OLED Display Module
 
 a) Mount two metal standoffs (female-female) on the main board, close to the female header of the display module(screws on back side).
 b) The OLED Display comes with an 8 pos. male header:
@@ -552,7 +552,7 @@ e) Solder the display header pins.
 
 _Caption: Installed OLED Display_
 
-### Main Board Complete Assembly
+## Main Board Complete Assembly
 
 The main board should now look like this: 
 
@@ -572,7 +572,7 @@ To complete the first phase of the assembly procedures, attach by means of screw
 
 _Caption: Main board mounted on acrylic plate_
 
-### Wall Plug Adaptor Modification
+## Wall Plug Adaptor Modification
 
 This section describes how a SFE-5V2AU Wall Adaptor Power Supply with a NEMA 1-15 plug (US standard, with two parallel blades) can be provided with a European standard (CEE 7/16) Europlug.
 
