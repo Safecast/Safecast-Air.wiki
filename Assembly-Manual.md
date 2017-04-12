@@ -1,40 +1,40 @@
 ## Safecast Air Kit Assembly Instructions, PCB Version 01.R4, Document Version 1 (Updated April 2017)
-pre-t
+
 # Table of Contents
 
 1. [Introduction](#introduction)  
 2. [Tools You'll Need](#tools-youll-need)    
-3. [Electronics Assembly](#electronics-assembly) 
+3. [Part 1: Electronics Assembly](#part-1-electronics-assembly) 
     1. [General Recommendations](#general-recommendations)
         1. [Before You Start](#before-you-start) 
         2. [Common Soldering Problems](#common-soldering-problems)
         3. [Solder Flux Residue Cleaning](#solder-flux-residue-cleaning)
     2. [Safecast V0.1R4 Change Notes](#safecast-v0.1r4-change-notes)
-    3. [Sort and Check Parts](#sort-and-check-parts)
+    3. [Step 1: Sort and Check Parts](#step-1-sort-and-check-parts)
     4. [Main Printed Circuit Board Layout](#main-printed-circuit-board-layout)
-    5. [Resistor Array and Joystick Placement](#resistor-array-and-joystick-placement)
-    6. [Ext. 5 V Terminal Block and Slide Switch](#ext-5-v-terminal-block-and-slide-switch)
-    7. [Shrouded Headers Placement](#shrouded-headers-placement)
-    8. [Pin Headers: General Information](#pin-headers-general-information)
-    9. [Male Headers Placement](#male-headers-placement)
-        1. [Configuration Headers](#configuration-headers)
-        2. [Breakouts Connection Headers](#breakouts-connection-headers)
-    10. [Female Headers Placement](#female-headers-placement)
-        1. [Teensy Sockets](#teensy-sockets)
-        2. [GPS Module Socket](#gps-module-socket)
-        3. [OLED Display Socket](#oled-display-socket)
-        4. [Wi-Fi Module Sockets (Wee)](#wi-fi-module-sockets-wee)
-    11. [Daughter Boards](#daughter-boards)
-        1. [OpenLog Memory Unit](#openlog-memory-unit)
-        2. [Pololu 3.3 V Switching Regulator](#pololu-3.3-v-switching-regulator)
-        3. [Temperature and Humidity Sensor](#temperature-and-humidity-sensor)
-        4. [GPS Module](#gps-module)
-        5. [Wi-Fi Module (Wee)](#wi-fi-module-wee)
-        6. [Teensyduino Module (uP)](#teensyduino-module-up)
-        7. [OLED Display Module](#oled-display-module)
-    12. [Main Board Complete Assembly](#main-board-complete-assembly)
-    13. [Wall Plug Adaptor Modification](#wall-plug-adaptor-modification)
-4. [Mounting Components and Drilling Instructions](#mounting-components-and-drilling-instructions)  
+    5. [Step 2: Place the Resistor Array and Joystick](#step-2-place-the-resistor-array-and-joystick)
+    6. [Step 3: Place the Ext. 5 V Terminal Block and Slide Switch](#step-3-place-the-ext-5-v-terminal-block-and-slide-switch)
+    7. [Step 4: Place the Shrouded Headers](#step-4-place-the-shrouded-headers)
+    8. [Step 5: Place the Pin Headers](#step-5-place-the-pin-headers)
+    9. [Step 6: Place the Male Headers](#step-6-place-the-male-headers)
+        1. [Step 7: Place the Configuration Headers](#step-7-place-the-configuration-headers)
+        2. [Step 8: Place the Breakout Connection Headers](#step-8-place-the-breakout-connection-headers)
+    10. [Step 9: Place the Female Headers](#step-9-place-the-female-headers-placement)
+        1. [Step 10: Place the Teensy Sockets](#step-10-place-the-teensy-sockets)
+        2. [Step 11: Place the GPS Module Socket](#step-11-place-the-gps-module-socket)
+        3. [Step 12: Place the OLED Display Socket](#step-12-place-the-oled-display-socket)
+        4. [Step 13: Place the Wi-Fi Module Sockets (Wee)](#step-13-place-the-wi-fi-module-sockets-wee)
+    11. [Step 14: Place the Daughter Boards](#step-14-place-the-daughter-boards)
+        1. [Step 15: Place the OpenLog Memory Unit](#step-15-place-the-openlog-memory-unit)
+        2. [Step 16: Place the Pololu 3.3 V Switching Regulator](#step-16-place-the-pololu-3.3-v-switching-regulator)
+        3. [Step 17: Place the Temperature and Humidity Sensor](#step-17-place-the-temperature-and-humidity-sensor)
+        4. [Step 18: Place the GPS Module](#step-18-place-the-gps-module)
+        5. [Step 19: Place the Wi-Fi Module (Wee)](#step-19-place-the-wi-fi-module-wee)
+        6. [Step 20: Place the Teensyduino Module (uP)](#step-20-place-the-teensyduino-module-up)
+        7. [Step 21: Place the OLED Display Module](#step-21-place-the-oled-display-module)
+    12. [Step 22: Complete the Assembly of the Main Board](#step-22-complete-the-assembly-of-the-main-board)
+    13. [Wall Plug Adaptor Modification (optional)](#wall-plug-adaptor-modification-optional)
+4. [Part 2: Mounting Components and Drilling Instructions](#part-2-mounting-components-and-drilling-instructions)  
     1. [Step 1. Drill Holes for Air Exhaust](#step-1-drill-holes-for-air-exhaust)
     2. [Step 2. Drill Holes for Air Intake](#step-2-drill-holes-for-air-intake)
     3. [Step 3. Drill the Hole for the USB Cable](#step-3-drill-the-hole-for-the-usb-cable)
@@ -74,7 +74,7 @@ If you have the Some Assembly Required, pre-soldered kit, you can skip the Elect
 * Nippers (for cutting component leads)
 
 
-# Electronics Assembly
+# Part 1: Electronics Assembly
 
 The first step is to assemble the electronic components. 
 
@@ -142,7 +142,7 @@ capacitors - with surface mount components. This makes layout easier. Used the l
 
 _Caption: Layout of Printed Circuit Board in Version 01.R4_
 
-## Sort and Check Parts
+## Step 1: Sort and Check Parts
 
 The parts are packed in several smaller bags placed into the Serpac case. Identify, count and check the parts against the parts list included in the delivery. 
 
@@ -164,7 +164,7 @@ The top side of the main board is shown in the following photo, where the positi
 
 _Caption: Main Board with pre-soldered SMT components_
 
-## Resistor Array and Joystick Placement
+## Step 2: Place the Resistor Array and Joystick
 
 A 5-position joystick toggle switch (S1) is used for accessing device configuration menus. It is not yet enabled in firmware. A resistor array (U7) is also required.Solder the toggle switch and resistor array onto the board as shown here below (the array orientation is not important):
 
@@ -172,7 +172,7 @@ A 5-position joystick toggle switch (S1) is used for accessing device configurat
 
 _Caption: Resistor array and toggle switch soldering_
 
-## Ext. 5 V Terminal Block and Slide Switch
+## Step 3: Place the Ext. 5 V Terminal Block and Slide Switch
 
 An optional source of higher current rating can be used as an alternative to powering from the USB connector on the Teensy (500 mA limit). The slide switch (S2) can be used as an on/off switch for the device when using the external 5V power.Solder the blue 2-position terminal block and the slide switch onto the board as shown below. Make sure the terminal block is positioned with the connector side facing out. Also, the switch side lever must be facing out:
 
@@ -180,7 +180,7 @@ An optional source of higher current rating can be used as an alternative to pow
 
 _Caption: Placement of 5 V terminal block and slide switch_
 
-## Shrouded Headers Placement
+## Step 4: Place the Shrouded Headers
 
 The main board can accept up to four shrouded headers for connecting sensors to the board. NOTE: In the “Particulate-only” board described here, the Alphasense Gas sensor shrouded headers P1 and P2 are not provided. The only used ones are: 
 
@@ -199,7 +199,7 @@ Now the main board should look like this:
 
 _Caption: Main board with the first set of components_
 
-## Pin Headers: General Information
+## Step 5: Place the Pin Headers
 
 The straight pin headers are long black components with pins or legs. They are provided in several types and lengths, several which need to be cut to the proper size (wirecutters work well for this). They are used for attaching the breakouts (the daughter boards) to the main board.
 
