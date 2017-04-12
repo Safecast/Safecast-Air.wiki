@@ -9,7 +9,7 @@
         1. [Before You Start](#before-you-start) 
         2. [Common Soldering Problems](#common-soldering-problems)
         3. [Solder Flux Residue Cleaning](#solder-flux-residue-cleaning)
-    2. [Safecast V0.1R4 Change Notes](#safecast-v0.1r4-change-notes)
+    2. [Safecast V0.1R4 Change Notes](#safecast-v0-1r4-change-notes)
     3. [Step 1: Sort and Check Parts](#step-1-sort-and-check-parts)
     4. [Main Printed Circuit Board Layout](#main-printed-circuit-board-layout)
     5. [Step 2: Place the Resistor Array and Joystick](#step-2-place-the-resistor-array-and-joystick)
