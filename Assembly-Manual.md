@@ -17,22 +17,22 @@
     7. [Step 4: Place the Shrouded Headers](#step-4-place-the-shrouded-headers)
     8. [Step 5: Place the Pin Headers](#step-5-place-the-pin-headers)
     9. [Step 6: Place the Male Headers](#step-6-place-the-male-headers)
-        1. [Step 6a: Place the Configuration Headers](#step-7-place-the-configuration-headers)
-        2. [Step 6b: Place the Breakout Connection Headers](#step-8-place-the-breakout-connection-headers)
-    10. [Step 7: Place the Female Headers](#step-9-place-the-female-headers-placement)
-        1. [Step 7a: Place the Teensy Sockets](#step-10-place-the-teensy-sockets)
-        2. [Step 7b: Place the GPS Module Socket](#step-11-place-the-gps-module-socket)
-        3. [Step 7c: Place the OLED Display Socket](#step-12-place-the-oled-display-socket)
-        4. [Step 7d: Place the Wi-Fi Module Sockets (Wee)](#step-13-place-the-wi-fi-module-sockets-wee)
-    11. [Step 8: Place the Daughter Boards](#step-14-place-the-daughter-boards)
-        1. [Step 8a: Place the OpenLog Memory Unit](#step-15-place-the-openlog-memory-unit)
-        2. [Step 8b: Place the Pololu 3.3 V Switching Regulator](#step-16-place-the-pololu-3.3-v-switching-regulator)
-        3. [Step 8c: Place the Temperature and Humidity Sensor](#step-17-place-the-temperature-and-humidity-sensor)
-        4. [Step 8d: Place the GPS Module](#step-18-place-the-gps-module)
-        5. [Step 8e: Place the Wi-Fi Module (Wee)](#step-19-place-the-wi-fi-module-wee)
-        6. [Step 8f: Place the Teensyduino Module (uP)](#step-20-place-the-teensyduino-module-up)
-        7. [Step 8g: Place the OLED Display Module](#step-21-place-the-oled-display-module)
-    12. [Step 9: Complete the Assembly of the Main Board](#step-22-complete-the-assembly-of-the-main-board)
+        1. [Step 6a: Place the Configuration Headers](#step-6a-place-the-configuration-headers)
+        2. [Step 6b: Place the Breakout Connection Headers](#step-6b-place-the-breakout-connection-headers)
+    10. [Step 7: Place the Female Headers](#step-7-place-the-female-headers-placement)
+        1. [Step 7a: Place the Teensy Sockets](#step-7a-place-the-teensy-sockets)
+        2. [Step 7b: Place the GPS Module Socket](#step-7b-place-the-gps-module-socket)
+        3. [Step 7c: Place the OLED Display Socket](#step-7c-place-the-oled-display-socket)
+        4. [Step 7d: Place the Wi-Fi Module Sockets (Wee)](#step-7d-place-the-wi-fi-module-sockets-wee)
+    11. [Step 8: Place the Daughter Boards](#step-8-place-the-daughter-boards)
+        1. [Step 8a: Place the OpenLog Memory Unit](#step-8a-place-the-openlog-memory-unit)
+        2. [Step 8b: Place the Pololu 3.3 V Switching Regulator](#step-8b-place-the-pololu-3.3-v-switching-regulator)
+        3. [Step 8c: Place the Temperature and Humidity Sensor](#step-8c-place-the-temperature-and-humidity-sensor)
+        4. [Step 8d: Place the GPS Module](#step-8d-place-the-gps-module)
+        5. [Step 8e: Place the Wi-Fi Module (Wee)](#step-8e-place-the-wi-fi-module-wee)
+        6. [Step 8f: Place the Teensyduino Module (uP)](#step-8f-place-the-teensyduino-module-up)
+        7. [Step 8g: Place the OLED Display Module](#step-8g-place-the-oled-display-module)
+    12. [Step 9: Complete the Assembly of the Main Board](#step-9-complete-the-assembly-of-the-main-board)
     13. [Wall Plug Adaptor Modification (optional)](#wall-plug-adaptor-modification-optional)
 4. [Part 2: Mounting Components and Drilling Instructions](#part-2-mounting-components-and-drilling-instructions)  
     1. [Step 1. Drill Holes for Air Exhaust](#step-1-drill-holes-for-air-exhaust)
@@ -234,9 +234,9 @@ The following figure is a placement guide showing where all the male and female 
 
 _Caption: Pin headers placement guide_
 
-## Male Headers Placement
+## Step 6: Place the Male Headers
 
-### Configuration Headers
+### Step 6a: Place the Configuration Headers
 
 These pins provide access to additional features on the Teensy microcontroller board and some additional configuration options for the device.
 
@@ -263,7 +263,7 @@ _Caption: Placement guide for Configuration Headers_
 
 _Caption: Configuration headers in place_
 
-### Breakouts Connection Headers
+### Step 6b: Place the Breakouts Connection Headers
 
 Take the same breakaway male header from the previous step, and break off a 4-pin, a 6-pin, a 2-pin and a 7-pin header.
 
@@ -289,9 +289,9 @@ This header can be used with a jumper to change the I2C address of the Adafruit 
 
 _Caption: Adafruit temperature/humidity sensor and I2C jumper headers_
 
-## Female Headers Placement
+## Step 7: Place the Female Headers
 
-### Teensy Sockets
+### Step 7a: Place the Teensy Sockets
 
 Use the pairs of 5, 7 and 13 positions female headers in the kit to build up a Teensy interconnecting header on the main board.
 
@@ -319,7 +319,7 @@ _Caption: Teensy sockets mounting steps_
 
 These female headers will be used to connect the Teensy later in the instructions.
 
-### GPS Module Socket
+### Step 7b: Place the GPS Module Socket
 
 Solder a 9-pos female header into U1:
 
@@ -327,7 +327,7 @@ Solder a 9-pos female header into U1:
 
 _Caption: GPS -9 pin socket mounting steps_
 
-### OLED Display Socket
+### Step 7c: Place the OLED Display Socket
 
 Solder an 8-pos female header into U3:
 
@@ -335,7 +335,7 @@ Solder an 8-pos female header into U3:
 
 _Caption: OLED Display -8 pin socket mounting steps_
 
-### Wi-Fi Module Sockets (Wee)
+### Step 7d: Place the Wi-Fi Module Sockets (Wee)
 
 Take the two 10-position XBEE/Wee headers. These are shorter than the ones used in the previous steps. Solder these into the board at position U2.
 
@@ -343,7 +343,7 @@ Take the two 10-position XBEE/Wee headers. These are shorter than the ones used 
 
 _Caption: Wi-Fi module (Wee) -10 pin sockets mounting steps_
 
-## Daughter Boards
+## Step 8: Place the Daughter Boards
 
 Breakouts sometimes are called “daughter boards” or “shields.” In the air kit they include:
 
@@ -361,7 +361,7 @@ They must be soldered to the main board, with the exception of the Teensyduino, 
 
 _Caption: Placement Guide for Breakout Modules_
 
-### OpenLog Memory Unit
+### Step 8a: Place the OpenLog Memory Unit
 
 This unit writes the data to a micro-SD card.
 
@@ -379,7 +379,7 @@ _Caption: OpenLog Unit soldered on main board_
 
 The MicroSD card is inserted into the MicroSD slot with the card's gold terminals facing up. Gently push the card in until it clicks into place.
 
-### Pololu 3.3 V Switching Regulator
+### Step 8b: Place the Pololu 3.3 V Switching Regulator
 
 This unit writes the data to a micro-SD card.
 
@@ -389,7 +389,7 @@ Place the Pololu 3V3 module onto the 4-pin header with the components side facin
 
 _Caption: 3.3 V Switching Regulator soldered in place_
 
-### Temperature and Humidity Sensor
+### Step 8c: Place the Temperature and Humidity Sensor
 
 Place the temperature/humidity sensor onto the 7-pin header, and solder in place as shown in the following image:
 
@@ -397,7 +397,7 @@ Place the temperature/humidity sensor onto the 7-pin header, and solder in place
 
 _Caption: Temperature/humidity sensor soldered in place_
 
-### GPS Module
+### Step 8d: Place the GPS Module
 
 ***GPS:*** Global Positioning System receiver. Makes it possible to precisely locate where the readings are taken.
 
@@ -407,7 +407,7 @@ _Caption: GPS Complete Kit_
 
 The battery clip isn't absolutely necessary, and can be ignored. Cut the male header to a 9-position length, and solder it to the GPS module as described further.
 
-**Pin header Assembling** 
+**Pin Header Assembling** 
 
 - Mount two female-female standoffs to the main board, fixing them with two screws from the backside. These standoffs will help keep the header properly positioned while soldering it.
 - Place the GPS board on its 9-pin male header, and fasten the board to the standoffs with a couple of screws.
@@ -448,7 +448,7 @@ Once placed on the main board by inserting it in the 9-pin female header, secure
 
 _Caption: GPS module mounted on main board_
 
-### Wi-Fi Module (Wee)
+### Step 8e: Place the Wi-Fi Module (Wee)
 
 Insert the Wi-Fi RF module into the sockets as shown in the following image:
 
@@ -456,7 +456,7 @@ Insert the Wi-Fi RF module into the sockets as shown in the following image:
 
 _Caption: Wi-Fi module in place_
 
-### Teensyduino Module (uP)
+### Step 8f: Place the Teensyduino Module (uP)
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/teensyduino-board.png]]
 
@@ -535,7 +535,7 @@ _Caption: Pin Removal_
 
 _Caption: Completed Teensy board_
 
-### OLED Display Module
+### Step 8g: Place the OLED Display Module
 
 a) Mount two metal standoffs (female-female) on the main board, close to the female header of the display module(screws on back side).
 b) The OLED Display comes with an 8 pos. male header:
@@ -552,7 +552,7 @@ e) Solder the display header pins.
 
 _Caption: Installed OLED Display_
 
-## Main Board Complete Assembly
+## Step 9: Complete the Assembly of the Main Board
 
 The main board should now look like this: 
 
@@ -572,7 +572,7 @@ To complete the first phase of the assembly procedures, attach by means of screw
 
 _Caption: Main board mounted on acrylic plate_
 
-## Wall Plug Adaptor Modification
+## Wall Plug Adaptor Modification (optional)
 
 This section describes how a SFE-5V2AU Wall Adaptor Power Supply with a NEMA 1-15 plug (US standard, with two parallel blades) can be provided with a European standard (CEE 7/16) Europlug.
 
@@ -659,7 +659,7 @@ m) Close the wall adapter and secure it by tightening the fixing screw.
 _Caption: Finished wall adapter with Europlug_
 
 
-## Mounting Components and Drilling Instructions
+## Part 2: Mounting Components and Drilling Instructions
 
 After assembling the electronic components, you will need to mount the Safecast Air parts into the Serpac case. These instructions guide you through the process. This is the first version of the instructions, so not everything is exact. As Beta testers, we look to you to offer ideas on how to improve the design and make this kit easier to build. Please provide all thoughts and feedback in the [Safecast Air forum](https://groups.google.com/forum/#!forum/safecast-air).
   
