@@ -3,7 +3,7 @@ pre-t
 # Table of Contents
 
 1. [Introduction](#introduction)  
-2. [Tools You'll Need](#tools-youll-need)  
+    1. [Tools You'll Need](#tools-youll-need)  
 3. [Parts List](#parts-list)  
 4. [Electronics Assembly](#electronics-assembly) 
     1. [General Recommendations](#general-recommendations)
@@ -69,7 +69,7 @@ If you have the Some Assembly Required, pre-soldered kit, you can skip the Elect
 * Nippers (for cutting component leads)
 
 
-## Electronics Assembly
+# Electronics Assembly
 
 The first step is to assemble the electronic components. 
 
