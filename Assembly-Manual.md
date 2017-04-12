@@ -23,7 +23,7 @@ pre-t
         1. [Teensy Sockets](#teensy-sockets)
         2. [GPS Module Socket](#gps-module-socket)
         3. [OLED Display Socket](#oled-display-socket)
-        4. [WiFi Module Sockets (Wee)](#wifi-module-sockets-wee)
+        4. [Wi-Fi Module Sockets (Wee)](#wi-fi-module-sockets-wee)
     11. [Daughter Boards](#daughter-boards)
         1. [OpenLog Memory Unit](#openlog-memory-unit)
         2. [Pololu 3.3 V Switching Regulator](#pololu-3.3-v-switching-regulator)
@@ -146,7 +146,7 @@ _Caption: Layout of Printed Circuit Board in Version 01.R4_
 
 The parts are packed in several smaller bags placed into the Serpac case. Identify, count and check the parts against the parts list included in the delivery. 
 
-**NOTE:** The Particulate SensorOPC-N2and the Wee replacement WiFi module (to be mounted instead of the one delivered with the kit, not suitable because of recent firmware changes) are shipped separately.
+**NOTE:** The Particulate SensorOPC-N2and the Wee replacement Wi-Fi module (to be mounted instead of the one delivered with the kit, not suitable because of recent firmware changes) are shipped separately.
 
 A list of parts is also available on [this wiki](https://github.com/Safecast/Safecast-Air/wiki/Parts-List).
 
@@ -154,7 +154,7 @@ If parts are missing or damaged, contact us at [info@safecast.org](mailto:info@s
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/shipped-sep.png]]
 
-_Caption: Sensor OPC-N2 (left) and replacement WiFi module (right)_
+_Caption: Sensor OPC-N2 (left) and replacement Wi-Fi module (right)_
 
 ## Main Printed Circuit Board Layout
 
@@ -241,7 +241,7 @@ _Caption: Pin headers placement guide_
 These pins provide access to additional features on the Teensy microcontroller board and some additional configuration options for the device.
 
 - AOUT (P8) - This header provides access to the onboard DAC (digital to analog converter) on theTeensy.
-- 3V3SEL (P4) - Selects between the 3.3V regulator on the Teensy or the higher current external 3.3V Pololu regulator. You might use the higher current Pololu regulator when using the XBEE or WiFlymodules. The Wee WiFi replacement module(?)
+- 3V3SEL (P4) - Selects between the 3.3V regulator on the Teensy or the higher current external 3.3V Pololu regulator. You might use the higher current Pololu regulator when using the XBEE or WiFlymodules. The Wee Wi-Fi replacement module(?)
 - PROG (P7) - Provides access to the Teensy program signal which reboots the microcontroller into Bootloader mode. (Development option).
 - VBUS (P5)-For connecting the external power to the Teensy. If you are using the external power you will want to put a jumper on these pins.
 - UEXT VOUT (P11) - Selects the power for the UEXT expansion header, whether it is 5V or 3.3V. For example, to select 5V, place a jumper on the right pins.
@@ -335,13 +335,13 @@ Solder an 8-pos female header into U3:
 
 _Caption: OLED Display -8 pin socket mounting steps_
 
-### WiFi Module Sockets (Wee)
+### Wi-Fi Module Sockets (Wee)
 
 Take the two 10-position XBEE/Wee headers. These are shorter than the ones used in the previous steps. Solder these into the board at position U2.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/wee-mounting.png]]
 
-_Caption: WiFi module (Wee) -10 pin sockets mounting steps_
+_Caption: Wi-Fi module (Wee) -10 pin sockets mounting steps_
 
 ## Daughter Boards
 
