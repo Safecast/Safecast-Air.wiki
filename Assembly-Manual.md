@@ -245,7 +245,7 @@ These pins provide access to additional features on the Teensy microcontroller b
 - AOUT (P8) - This header provides access to the onboard DAC (digital to analog converter) on theTeensy.
 - 3V3SEL (P4) - Selects between the 3.3V regulator on the Teensy or the higher current external 3.3V Pololu regulator. You might use the higher current Pololu regulator when using the XBEE or WiFlymodules. The Wee Wi-Fi replacement module(?)
 - PROG (P7) - Provides access to the Teensy program signal which reboots the microcontroller into Bootloader mode. (Development option).
-- VBUS (P5)-For connecting the external power to the Teensy. If you are using the external power you will want to put a jumper on these pins.
+- VBUS (P5) - For connecting the external power to the Teensy. If you are using the external power you will want to put a jumper on these pins.
 - UEXT VOUT (P11) - Selects the power for the UEXT expansion header, whether it is 5V or 3.3V. For example, to select 5V, place a jumper on the right pins.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/config-presetting-headers-pcb-pos.png]]
@@ -265,7 +265,7 @@ _Caption: Placement guide for Configuration Headers_
 
 _Caption: Configuration headers in place_
 
-### Step 6b: Place the Breakouts Connection Headers
+### Step 6b: Place the Breakout Connection Headers
 
 Take the same breakaway male header from the previous step, and break off a 4-pin, a 6-pin, a 2-pin and a 7-pin header.
 
