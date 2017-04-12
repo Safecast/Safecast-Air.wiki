@@ -56,7 +56,7 @@ We're happy to be able to deliver this high-performance air quality monitor with
 
 These instructions cover both versions of the kit. 
 
-The **Assembly Required version** involves three phases: setting up the build environment, electronics assembly, and mounting the hardware. This kit requires approximately two to four hours to complete.
+The **Assembly Required version** involves three phases: [setting up the build environment](https://github.com/Safecast/Safecast-Air/wiki/How-To-Update-the-Firmware), electronics assembly, and mounting the hardware. This kit requires approximately two to four hours to complete.
 
 The **Some Assembly Required version** comes with a pre-soldered printed circuit board (PCB) that powers on. Assembly involves setting up the build environment and mounting the electronics in the SE120 Serpac protective case. The estimated build time for this version of the kit is one hour.
 
@@ -70,24 +70,22 @@ If you have the Some Assembly Required, pre-soldered kit, you can skip the Elect
 * Solder 60/40 (for soldering, if applicable)
 * Tweezers (for soldering, if applicable)
 * Screwdriver (small Phillips-head/plus)
-* Needle-nosed pliers
+* Needle-nose pliers
 * Nippers (for cutting component leads)
 
 
 # Part 1: Electronics Assembly
 
-The first step is to assemble the electronic components. 
+The first step involves assembling the electronic components. 
 
 ## General Recommendations
 
 ### Before You Start
 
-- Solder iron temperature should be about 300÷360 degrees Celsius (570÷680 degrees Fahrenheit). The optimal temperature depends on the iron tip size and on the joint characteristics.
+- The temperature of the soldering iron should be about 300÷360 degrees Celsius (570÷680 degrees Fahrenheit). The optimal temperature depends on the iron tip size and the joint characteristics.
 
-- Because smoke from solder is dangerous for your health, you should work in a well-ventilated area.
-
-- Wear safety glasses when cutting off leads. They become needle-like projectiles that could blind you or your cat.
-
+- Because smoke from solder is dangerous to your health, we recommend that you work in a well-ventilated area.
+- Wear safety glasses when cutting off leads. 
 - Be gentle with the kit, as some of the components are fragile.
 
 ### Common Soldering Problems
@@ -100,17 +98,19 @@ _Caption: Solder Joint Examples (credit: Adafruit)_
 
 **NOTE:**
 
-- The quicker the joint temperature is brought up and the less time the soldering iron is on the joint and less heat is transferred to the component. This is why, in general, a higher tip temperature results in faster soldering and a lower probability of damaging the components being soldered.
+- The faster you bring up the joint temperature and the less time the soldering iron is on the joint, the less heat is transferred to the component. This is why, in general, a higher tip temperature results in faster soldering and a lower probability of damaging the components.
 
-- Keep clean the iron tip (wipe it on a wet sponge).
+- Keep the iron tip clean. To clean it, wipe it on a wet sponge.
 
 ### Solder Flux Residue Cleaning
 
-Generally, the solder flux residue can be removed using, for instance, isopropyl alcohol with a trimmed down paint brush (more firm for scrubbing), or an old toothbrush. More specific flux removers (possibly with zero reside) are also available.
+The solder flux residue can generally be removed by applying isopropyl alcohol with a trimmed-down paintbrush (the trimming increases firmness and makes the brush more effective for scrubbing), or an old toothbrush. 
 
-- Use latex gloves and protective goggles, and work in a ventilated area.
+The isopropyl alcohol leaves a thin residue when dry. To avoid this purely cosmetic issue, rinse the PCB with deionized (DI) water before the alcohol is evaporated. Then dry it completely with compressed air.
 
-- The isopropyl alcohol leaves a thin residue when dry. To avoid this purely cosmetic issue, rinse the PCB with deionized (DI) water before the alcohol is evaporated. Then dry it completely with compressed air.
+Flux removers are also available. Some of these leave zero residue.
+
+- Use latex gloves, wear protective goggles, and work in a ventilated area.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/pcb-cleaning-kits.png]]
 
@@ -118,13 +118,13 @@ _Caption: Printed circuit board (PCB) cleaning kits_
 
 **NOTE:**
 
-Soldering residues are a potential risk, especially in humid environments. They may cause corrosion and leakage currents. In turn, the leakage currents cause electrochemical migration of metal ions that in the long term may create low-resistance paths between adjacent pins of the PCB.
+Soldering residues are a potential risk, especially in humid environments. The residues may cause corrosion and leakage currents. In turn, the leakage currents cause electrochemical migration of metal ions that, over the long term, may create low-resistance paths between adjacent pins on the PCB.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/cleaned-pcb.png]]
 
 _Caption: Cleaned PCB solder joints_
 
-You can also choose to follow the Safecast Electronics Assembly Instructions. _Note that you should begin with the [Joystick Input](http://safecast.github.io/Safecast-Air/particulate_only/v4_pcb_2.html) section, as we’ve already completed the previous steps for you_.
+As an alternative to the electronics assembly instructions on this page, you may choose to follow Safecast's own Electronics Assembly Instructions. If you follow Safecast's instructions, note that you should begin with the [Joystick Input](http://safecast.github.io/Safecast-Air/particulate_only/v4_pcb_2.html) section, as the steps before that have already been completed for your kit. 
 
 [Safecast Electronics Assembly Instructions](http://safecast.github.io/Safecast-Air/particulate_only/)
 
@@ -133,7 +133,7 @@ You can also choose to follow the Safecast Electronics Assembly Instructions. _N
 **Safecast V0.1R4**
 
 1. Removed header for Amphenol/Shinyei particle sensor. Note that this type of sensor could still be connected to the UEXT header if someone wants to use this type of sensor - we just removed the dedicated header for this.
-2. Disconnected pin D33. This pin can be problematic if state can’t be guaranteed at Teensy start up. This pin was used for SPI CS line on UEXT and wifly/XBEE/Lora header. New version is now using pin D32 for the CS line.
+2. Disconnected pin D33. This pin can be problematic if the state can’t be guaranteed at Teensy start up. This pin was used for SPI CS line on UEXT and wifly/XBEE/Lora header. The new version is now using pin D32 for the CS line.
 3. Added on-board temperature and humidity sensor (I2C). This way the device will always have temperature and humidity regardless of sensor configuration (single sensor, multi-sensor, etc). In previous versions the only temperature sensors were on the gas sensor adaptor boards - so the device only had temperature measurements when the gas sensors were connected.
 4. Added mosfet switch for controlling power to wifly/XBEE using IO pin on the Teensy. This way the Teensy can toggle the power to the Wifly if it detects that there is an issue e.g. it is unresponsive.
 5. Replaced some of the existing through-hole components - resistors,
