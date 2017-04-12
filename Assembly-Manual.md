@@ -45,7 +45,7 @@
     8. [Step 8. Plug in the USB and Seal the Hole](#step-8-plug-in-the-usb-and-seal-the-hole) 
     9. [Step 9. Plug in the Cables](#step-9-plug-in-the-cables)
     10. [Step 10. Set Up the Air Kit Outside](#step-10-set-up-the-air-kit-outside)
-    11. [Battery Powered](#battery-powered)
+    11. [Battery Power](#battery-power)
 5. [Next Steps](#next-steps)  
 
 # Introduction
@@ -791,7 +791,7 @@ Find an appropriate location outside that has access to a power outlet, is easil
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/hardware-instructions/25.png]]
 
-### Battery Powered
+### Battery Power
 
 You will notice that there's empty space in the bottom of the Serpac case. The space is deliberate; it allows flexibility as the Beta team determines the best placement of the components. It also allows you to add more components, such as a battery.
 
