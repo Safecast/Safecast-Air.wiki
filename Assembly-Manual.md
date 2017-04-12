@@ -132,10 +132,10 @@ As an alternative to the electronics assembly instructions on this page, you may
 
 **Safecast V0.1R4**
 
-1. Removed header for Amphenol/Shinyei particle sensor. Note that this type of sensor could still be connected to the UEXT header if someone wants to use this type of sensor - we just removed the dedicated header for this.
-2. Disconnected pin D33. This pin can be problematic if the state can’t be guaranteed at Teensy start up. This pin was used for SPI CS line on UEXT and wifly/XBEE/Lora header. The new version is now using pin D32 for the CS line.
-3. Added on-board temperature and humidity sensor (I2C). This way the device will always have temperature and humidity regardless of sensor configuration (single sensor, multi-sensor, etc). In previous versions the only temperature sensors were on the gas sensor adaptor boards - so the device only had temperature measurements when the gas sensors were connected.
-4. Added mosfet switch for controlling power to wifly/XBEE using IO pin on the Teensy. This way the Teensy can toggle the power to the Wifly if it detects that there is an issue e.g. it is unresponsive.
+1. Removed the dedicated header for the Amphenol/Shinyei particle sensor. Note that you can still connect this type of sensor to the UEXT header if desired.
+2. Disconnected pin D33. This pin can be problematic if the state can’t be guaranteed at Teensy start up. The pin was used for the SPI CS line on the UEXT and WiFly/Xbee/Lora headers. The new version is now using pin D32 for the CS line.
+3. Added an on-board temperature and humidity sensor (I2C). This addition will enable continuous temperature and humidity measurements, regardless of sensor configuration (single sensor, multi-sensor, etc.). In previous versions of the kit, the only temperature sensors were located on the gas sensor adaptor boards. As a result, the device only collected temperature measurements when the gas sensors were connected.
+4. Added a MOSFET switch for controlling power to the WiFly/Xbee using the IO pin on the Teensy. This way the Teensy can toggle the power to the WiFly if it detects that there is an issue e.g. it is unresponsive.
 5. Replaced some of the existing through-hole components - resistors,
 capacitors - with surface mount components. This makes layout easier. Used the larger of the surface mount packages e.g. SM0805.
 6. Added the Safecast logo to the silkscreen (back).
@@ -243,7 +243,7 @@ _Caption: Pin headers placement guide_
 These pins provide access to additional features on the Teensy microcontroller board and some additional configuration options for the device.
 
 - AOUT (P8) - This header provides access to the onboard DAC (digital to analog converter) on theTeensy.
-- 3V3SEL (P4) - Selects between the 3.3V regulator on the Teensy or the higher current external 3.3V Pololu regulator. You might use the higher current Pololu regulator when using the XBEE or WiFlymodules. The Wee Wi-Fi replacement module(?)
+- 3V3SEL (P4) - Selects between the 3.3V regulator on the Teensy or the higher current external 3.3V Pololu regulator. You might use the higher current Pololu regulator when using the Xbee or WiFly modules. The Wee Wi-Fi replacement module(?)
 - PROG (P7) - Provides access to the Teensy program signal which reboots the microcontroller into Bootloader mode. (Development option).
 - VBUS (P5) - For connecting the external power to the Teensy. If you are using the external power you will want to put a jumper on these pins.
 - UEXT VOUT (P11) - Selects the power for the UEXT expansion header, whether it is 5V or 3.3V. For example, to select 5V, place a jumper on the right pins.
