@@ -353,7 +353,7 @@ Breakouts sometimes are called “daughter boards” or “shields.” In the ai
 - GPS module
  -Wi-Fi module
 - Teensyduino microprocessor module
-- OLEDdisplay
+- OLED display
 
 Each module comes in its own small bag or package. 
 
