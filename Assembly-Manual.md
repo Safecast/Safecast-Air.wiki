@@ -4,8 +4,8 @@ pre-t
 
 1. [Introduction](#introduction)  
     1. [Tools You'll Need](#tools-youll-need)  
-3. [Parts List](#parts-list)  
-4. [Electronics Assembly](#electronics-assembly) 
+    2. [Parts List](#parts-list)  
+2. [Electronics Assembly](#electronics-assembly) 
     1. [General Recommendations](#general-recommendations)
         1. [Before You Start](#before-you-start) 
         2. [Common Soldering Problems](#common-soldering-problems)
@@ -29,7 +29,7 @@ pre-t
         7. [OLED Display Module](#oled-display-module)
     12. [Main Board Complete Assembly](#main-board-complete-assembly)
     13. [Wall Plug Adaptor Modification](#wall-plug-adaptor-modification)
-5. [Mounting Components and Drilling Instructions](#mounting-components-and-drilling-instructions)  
+3. [Mounting Components and Drilling Instructions](#mounting-components-and-drilling-instructions)  
     1. [Step 1. Drill Holes for Air Exhaust](#step-1-drill-holes-for-air-exhaust)
     2. [Step 2. Drill Holes for Air Intake](#step-2-drill-holes-for-air-intake)
     3. [Step 3. Drill the Hole for the USB Cable](#step-3-drill-the-hole-for-the-usb-cable)
@@ -41,7 +41,7 @@ pre-t
     9. [Step 9. Plug in the Cables](#step-9-plug-in-the-cables)
     10. [Step 10. Set Up the Air Kit Outside](#step-10-set-up-the-air-kit-outside)
     11. [Battery Powered](#battery-powered)
-6. [Next Steps](#next-steps)  
+4. [Next Steps](#next-steps)  
 
 # Introduction
 
