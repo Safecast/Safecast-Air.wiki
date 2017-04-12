@@ -130,6 +130,8 @@ You can also choose to follow the Safecast Electronics Assembly Instructions. _N
 
 ## Change Notes
 
+**Safecast V0.1R4**
+
 1. Removed header for Amphenol/Shinyei particle sensor. Note that this type of sensor could still be connected to the UEXT header if someone wants to use this type of sensor - we just removed the dedicated header for this.
 2. Disconnected pin D33. This pin can be problematic if state can’t be guaranteed at Teensy start up. This pin was used for SPI CS line on UEXT and wifly/XBEE/Lora header. New version is now using pin D32 for the CS line.
 3. Added on-board temperature and humidity sensor (I2C). This way the device will always have temperature and humidity regardless of sensor configuration (single sensor, multi-sensor, etc). In previous versions the only temperature sensors were on the gas sensor adaptor boards - so the device only had temperature measurements when the gas sensors were connected.
