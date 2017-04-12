@@ -24,7 +24,7 @@ pre-t
         1. [Teensy Sockets](#teensy-sockets)
         2. [GPS Module Socket](#gps-module-socket)
         3. [OLED Display Socket](#oled-display-socket)
-        4. [WiFi Module Sockets](#wifi-module-sockets)
+        4. [WiFi Module Sockets (Wee)](#wifi-module-sockets-wee)
     11. [Daughter Boards](#daughter-boards)
         1. [OpenLog Memory Unit](#openlog-memory-unit)
         2. [Pololu 3.3 V Switching Regulator](#pololu-3.3-v-switching-regulator)
