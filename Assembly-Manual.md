@@ -167,7 +167,7 @@ _Caption: Main board with pre-soldered SMT components_
 
 ## Step 2: Place the Resistor Array and Joystick
 
-The device enables access to configuration menus through a five-position joystick toggle switch (S1). The switch is not yet enabled in firmware. A resistor array (U7) is also required. Solder the toggle switch and resistor array onto the board as shown in the image below. Note that you may orient the array in any direction.
+The device enables access to configuration menus through a five-position joystick toggle switch (S1). The switch is not yet enabled in firmware. A resistor array (U7) is also required. Solder the toggle switch and resistor array onto the board as shown in the image below. Note that you can orient the array in any direction.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/resistorarray-toggleswitch-soldering.png]]
 
@@ -175,7 +175,9 @@ _Caption: Resistor array and toggle switch soldering_
 
 ## Step 3: Place the External 5V Terminal Block and Slide Switch
 
-You can use an optional source of higher current rating as an alternative to powering the device from the USB connector on the Teensy (500 mA limit). The slide switch (S2) can be used as an on/off switch for the device when using the external 5V power. Solder the blue two-position terminal block and the slide switch onto the board as shown below. Make sure the terminal block is positioned with the connector side facing out. Also, the switch side lever must be facing out:
+As an alternative to powering the device from the USB connector on the Teensy (500 mA limit), you may opt to use a higher-current source. The slide switch (S2) can be used as an on/off switch for the device when using external 5V power. 
+
+Solder the blue two-position terminal block and the slide switch onto the board as shown below. Make sure to position the terminal block with the connector side facing out. Position the switch side with the lever facing out.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/5v.png]]
 
@@ -183,7 +185,7 @@ _Caption: Placement of 5V terminal block and slide switch_
 
 ## Step 4: Place the Shrouded Headers
 
-The main board can accept up to four shrouded headers for connecting sensors to the board. NOTE: In the “Particulate-only” board described here, the Alphasense Gas sensor shrouded headers P1 and P2 are not provided. The only used ones are: 
+The main board can accept up to four shrouded headers for connecting sensors to the board. NOTE: In the particulate-only board described here, the Alphasense gas sensor shrouded headers P1 and P2 are not provided. The only used ones are: 
 
 - P9 (a single row of 6 pins): Connects the Alphasense OPC-N2 particulate sensor.
 - P3(2rowsof 5pins): UEXT general purpose expansion header. Has I2C, SPI and UART interfaces. Can also be used as additional analog inputs, e.g. for connecting a methane sensor.
