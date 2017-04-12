@@ -336,7 +336,7 @@ Solder an 8-pos female header into U3:
 
 _Caption: OLED Display -8 pin socket mounting steps_
 
-#### WiFi Module Sockets
+#### WiFi Module Sockets (Wee)
 
 Take the two 10-position XBEE/Wee headers. These are shorter than the ones used in the previous steps. Solder these into the board at position U2.
 
