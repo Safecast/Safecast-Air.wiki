@@ -113,7 +113,7 @@ The isopropyl alcohol leaves a thin residue when dry. To avoid this purely cosme
 
 Flux removers are also available. Some of these are residue-free.
 
-- Use latex gloves, wear protective goggles, and work in a ventilated area.
+Use latex gloves, wear protective goggles, and work in a ventilated area.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/pcb-cleaning-kits.png]]
 
