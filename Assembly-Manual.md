@@ -279,6 +279,8 @@ _Caption: Configuration headers in place_
 
 1. Take the same breakaway male header from the previous step, and break off a four-pin, a six-pin, a two-pin, and a seven-pin header.
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/prepared-breakout-headers.png]]
+
 _Caption: Prepared breakout headers_
 
 a) Solder the six-pin and four-pin into positions U4 and U5, as shown in the image below. Solder with the shorter pin side facing up.
