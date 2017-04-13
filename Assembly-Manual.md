@@ -273,7 +273,7 @@ The kit includes a 36-position male breakaway header and two of the 2x2 pin head
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/Placement-guide-for-Configuration-Headers.png]]
 
-_Caption: Placement guide for Configuration Headers_
+_Caption: Placement guide for configuration headers_
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/configuration-headers-in-place.png]]
 
