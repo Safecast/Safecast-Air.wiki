@@ -439,11 +439,15 @@ _Caption: GPS board with headers (back side)_
 
 - Wet the battery clip contacts and their PCB pads with a thin layer of solder.
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/preparing-the-battery-clip-mount.png]]
+
 _Caption: Preparing the battery clip mount_
 
 - Secure the GPS board in a vise (or with a “third hand”), with the components facing down.
 - Using tweezers, keep the battery clip in place AND well-centered on the two pads of the PCB. 
 - Solder the battery clip.
+
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/battery-clip-soldering.png]]
 
 _Caption: Battery clip soldering_
 
