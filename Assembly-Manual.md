@@ -90,7 +90,10 @@ The first phase of putting the kit together involves assembling the electronic c
 
 ### Common Soldering Problems
 
-- You can find [basic resources on soldering](http://www.almit.com/dloads/Agents/Hand%20Solder%20Training.pdf) and [how to identify and avoid the most common soldering problems](https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems) on the Internet. 
+- You can find basic resources on soldering on the Internet. 
+
+    - [Hand Soldering Training Course](http://www.almit.com/dloads/Agents/Hand%20Solder%20Training.pdf)
+    - [Common Soldering Problems](https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems)
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/solder-joint-examples.png]]
 
