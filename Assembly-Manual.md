@@ -373,6 +373,8 @@ Each module comes in its own small bag or package.
 
 They must be soldered to the main board, with the exception of the Teensyduino, the GPSand the OLED Display. These last ones must be provided with pin headers, and then plugged into their female headers (see previous sections).
 
+[[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/Placement-Guide-for-Breakout-Modules.png]]
+
 _Caption: Placement Guide for Breakout Modules_
 
 ### Step 8a: Place the OpenLog Memory Unit
