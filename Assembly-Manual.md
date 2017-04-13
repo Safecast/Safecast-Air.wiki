@@ -293,13 +293,13 @@ _Caption: Prepared breakout headers_
 
 _Caption: OpenLog and 3.3V regulator headers_
 
-3. Solder the seven-pin header into position U9, as shown in the image below. Solder with the shorter pin side facing up. You'll use this header to connect the Adafruit temperature/humidity sensor later on.
+3. Solder the seven-pin header into position U9, as shown in the image below. Solder with the shorter pin side facing up. You'll use this header to connect the Adafruit temperature and humidity sensor later on.
 
-4. Solder the two-pin header into position P10. Solder with the longer pin side facing up. This header can be used with a jumper to change the I2C address of the Adafruit temperature/humidity sensor in the event of a conflict with an optional device on the UEXT header.
+4. Solder the two-pin header into position P10. Solder with the longer pin side facing up. This header can be used with a jumper to change the I2C address of the Adafruit temperature and humidity sensor in the event of a conflict with an optional device on the UEXT header.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/adafruit-temp-humidity.png]]
 
-_Caption: Adafruit temperature/humidity sensor and I2C jumper headers_
+_Caption: Adafruit temperature and humidity sensor and I2C jumper headers_
 
 ## Step 7: Place the Female Headers
 
@@ -401,7 +401,7 @@ You may want to use the higher current Pololu regulator when using the Xbee or W
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/switching-regulator-soldered.png]]
 
-_Caption: 3.3V Switching Regulator soldered in place_
+_Caption: 3.3V Switching regulator soldered in place_
 
 ### Step 8c: Place the Temperature and Humidity Sensor
 
