@@ -536,13 +536,14 @@ d) If necessary, reposition the header by reheating the soldered terminal.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/mod-5pos-fem-header-soldered.png]]
 
-**Modified five-position header mount**
+**Modified Five-Position Header Mount**
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/place-for-modified-5pin-header.png]]
 
 _Caption: Place for modified five-pin header_
 
-Take the last five-position terminal. Remove the second pin by simply pulling it out of the assembly. Solder the modified header to the Teensy board:
+Remove the second pin from the last five-position terminal by simply pulling it out of the assembly. 
+Solder the modified header to the Teensy board.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/pin-removal.png]]
 
@@ -554,20 +555,19 @@ _Caption: Completed Teensy board_
 
 ### Step 8g: Place the OLED Display Module
 
-a) Mount two metal standoffs (female-female) on the main board, close to the female header of the display module(screws on back side).
-b) The OLED Display comes with an eight-position male header:
+a) Mount two metal standoffs (female-female) on the main board, close to the female header of the display module (with the screws on the back side).
+b) Insert the long pins of the eight-position male header that comes with the OLED display into the main board eight-pin socket. 
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/oled-display-8pos-male.png]]
 
 _Caption: OLED display delivered with eight-position male header_
 
-c) Insert the long pins of this header into the main board eight-pin socket. 
-d) Fasten the OLED module to the metal standoffs with two screws. Proceed carefully, to avoid damaging the OLED screen.
-e) Solder the display header pins.
+c) Fasten the OLED module to the metal standoffs with two screws. Proceed carefully to avoid damaging the OLED screen.
+d) Solder the display header pins.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/Installed-OLED-Display.png]]
 
-_Caption: Installed OLED Display_
+_Caption: Installed OLED display_
 
 ## Step 9: Complete the Assembly of the Main Board
 
@@ -575,89 +575,91 @@ The main board should now look like this:
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/finished-board.png]]
 
-_Caption: Finished Board_
+_Caption: Finished board_
 
-Now attach by means of screws four standoffs on the back side of the main board, through the holes in the corners. See below:
+Attach four standoffs to the back side of the main board, through the holes in the corners. Fasten them with screws.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/main-board-with-standoffs.png]]
 
 _Caption: Main board with standoffs_
 
-To complete the first phase of the assembly procedures, attach by means of screws the acrylic supporting plate to the main board, as shown in the following image:
+Finally, attach the acrylic supporting plate to the main board, as shown in the image below.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/main-board-mounted-on-acrylic-plate.png]]
 
 _Caption: Main board mounted on acrylic plate_
 
+Congratulations! You've completed the first phase of the assembly procedures.
+
 ## Wall Plug Adaptor Modification (optional)
 
-This section describes how a SFE-5V2AU Wall Adaptor Power Supply with a NEMA 1-15 plug (US standard, with two parallel blades) can be provided with a European standard (CEE 7/16) Europlug.
+This section describes how a U.S. standard SFE-5V2AU wall adaptor power supply with a NEMA 1-15 plug (that has two parallel blades) can be fitted with a European standard (CEE 7/16) Europlug.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/wall-adaptor-and-europlug.png]]
 
 _Caption: SFE-5V2AU Wall Adapter (US Standard) and Europlug_
 
-You need the following items: 
+To convert the plug for use in Europe, you will need the following items: 
 
-- An AC cable terminated with a Europlug (standard 2-pin), live and neutral wires only. Here's an example you can find [on Amazon](https://www.amazon.com/SF-Cable-6ft-EN50075-European/dp/B01AQ6FCY6/ref=sr_1_21?s=aht&ie=UTF8&qid=1489928096&sr=1-21&keywords=2-pin+Standard+Power+Cord).
+- An AC cable that terminates with a Europlug (standard 2-pin), with live and neutral wires only. Such cables are available [on Amazon](https://www.amazon.com/SF-Cable-6ft-EN50075-European/dp/B01AQ6FCY6/ref=sr_1_21?s=aht&ie=UTF8&qid=1489928096&sr=1-21&keywords=2-pin+Standard+Power+Cord).
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/ac-power-cord-with-2-pin-Europlug.png]]
 
-_Caption: Ac Power Cord with 2-pin Europlug_
+_Caption: AC power cord with 2-pin Europlug_
 
 - A cable protection rubber grommet (possibly with a flexible extension sleeve) for 6 mm cables.
-Here's an example from [RS Components Ltd](http://uk.rs-online.com/web/p/cable-grommets-grommet-strips/0543282/?searchTerm=543-282&relevancy-data=636F3D3126696E3D4931384E525353746F636B4E756D6265724D504E266C753D656E266D6D3D6D61746368616C6C26706D3D5E283F69292852537C5253207C52532D293F5C647B337D285C73293F5B5C732D2F255C2E2C5D285C73293F5C647B332C347D2426706F3D313426736E3D592673743D52535F53544F434B5F4E554D4245522677633D4E4F4E45267573743D3534332D323832267374613D3035343332383226).
+These are available from [RS Components Ltd](http://uk.rs-online.com/web/p/cable-grommets-grommet-strips/0543282/?searchTerm=543-282&relevancy-data=636F3D3126696E3D4931384E525353746F636B4E756D6265724D504E266C753D656E266D6D3D6D61746368616C6C26706D3D5E283F69292852537C5253207C52532D293F5C647B337D285C73293F5B5C732D2F255C2E2C5D285C73293F5C647B332C347D2426706F3D313426736E3D592673743D52535F53544F434B5F4E554D4245522677633D4E4F4E45267573743D3534332D323832267374613D3035343332383226) and other sources.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/rubber-grommets-with-sleeve.png]]
 
 _Caption: Rubber grommets with sleeve_
 
-a) Open the wall adapter (rear cover) by releasing its securing screw:
+a) Open the wall adapter (rear cover) by releasing its securing screw.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/Opened-SFE-5V2AU-Wall-Adapter.png]]
 
-_Caption: Opened SFE-5V2AU Wall Adapter_
+_Caption: Opened SFE-5V2AU wall adapter_
 
-b) Unsolder the black AC wires from the printed circuit board (PCB) and from the two blades in the plastic back plate. Clean the PCB holes.
+b) Unsolder the black AC wires from the PCB and from the two blades in the plastic back plate. Clean the PCB holes.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/ac-wires-removed-from-PCB.png]]
 
 _Caption: AC wires removed from PCB_
 
-c) Place the back plate with blades in a vise. Heat carefully the blades with the iron tip to soften the plastic. Extract the blades from the molded case pulling them from the soldering side:
+c) Place the back plate with blades in a vise. Heat the blades carefully with the iron tip to soften the plastic. Extract the blades from the molded case, pulling them from the soldering side:
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/blades-removal-steps.png]]
 
-_Caption: Blades removal steps_
+_Caption: Blade removal steps_
 
-d) Drill a hole with sufficient diameter (9.5 mm) in the upper blade slot, and place the grommet by forcing it into the hole:
+d) Drill a hole that has a sufficient diameter (9.5 mm) in the upper blade slot, and place the grommet by forcing it into the hole.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/mounting-the-cable-protection-grommet.png]]
 
 _Caption: Mounting the cable protection grommet_ 
 
-e) Take the AC power cord, and cut away the female receptacle:
+e) Cut away the female receptacle from the AC power cord.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/cutting-away-the-socket.png]]
 
 _Caption: Cutting away the socket_
 
 f) Insert the free end of the AC cable into the grommet.
-g) Remove the outer sheath of the 2-core mains cable for a length of about 6 cm.
+g) Remove the outer sheath of the two-core main cable for a length of about 6 cm.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/Preparing-the-AC-cord.png]]
 
 _Caption: Preparing the AC cord_
 
-h) Take care not to damage the insulation of the inner wires. For instance: with a sharp blade, make an initial shallow cut around the jacket. Bend the cable at the cut and make small, gentle cuts until the jacket pulls away and exposes the inner wires.
-i) Strip bare the ends of the two inner wires (blue and brown) for about 4÷5 mm, and twist them so to avoid loose strand-ends that may cause short-circuits.
+h) Take care not to damage the insulation of the inner wires. With a sharp blade, make an initial shallow cut around the jacket. Bend the cable at the cut and make small, gentle cuts until the jacket pulls away and exposes the inner wires.
+i) Strip the ends of the two inner wires (blue and brown) bare for about 4÷5 mm, and twist them so as to avoid loose strand ends that may cause short-circuits.
 j) Insert the twisted strands into the PCB holes and solder them.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/Soldering-the-AC-wires-to-the-PCB.png]]
 
 _Caption: Soldering the AC wires to the PCB_
 
-k) Wrap a cable tie around the AC cable and tighten it as shown in the following image:
+k) Wrap a cable tie around the AC cable and tighten it as shown in the image below.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/ac%20wires-secured-with-a-cable-tie.png]]
 
