@@ -373,7 +373,7 @@ They must be soldered to the main board, with the exception of the Teensyduino, 
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/Placement-Guide-for-Breakout-Modules.png]]
 
-_Caption: Placement Guide for Breakout Modules_
+_Caption: Placement guide for breakout modules_
 
 ### Step 8a: Place the OpenLog Memory Unit
 
@@ -381,7 +381,7 @@ The OpenLog memory unit writes the data to a micro-SD card.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/openlog-unit.png]]
 
-_Caption: OpenLog Unit with MicroSD Card_
+_Caption: OpenLog unit with Micro-SD card_
 
 1. Place a six-pin length of male header into the six holes at the top of the "OPEN LOG" spot on the main board. The long pins should be facing up.
 2. Solder the six pins of the header to the OpenLog from above. 
