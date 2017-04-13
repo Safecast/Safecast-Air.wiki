@@ -97,7 +97,7 @@ The first phase of putting the kit together involves assembling the electronic c
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/electronics-assembly/solder-joint-examples.png]]
 
-_Caption: Solder Joint Examples (credit: Adafruit)_
+_Caption: Solder joint examples (credit: Adafruit)_
 
 **NOTE:**
 
