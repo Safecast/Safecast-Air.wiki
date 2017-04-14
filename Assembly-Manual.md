@@ -56,7 +56,7 @@ We're happy to be able to deliver this high-performance air quality monitor with
 
 These instructions cover both versions of the kit. 
 
-The **Assembly Required version** involves three phases: [setting up the build environment](https://github.com/Safecast/Safecast-Air/wiki/How-To-Update-the-Firmware), electronics assembly, and mounting the hardware. This kit requires approximately two to four hours to complete.
+The **Assembly Required version** involves two phases: assembling the electronics, and mounting the hardware. This kit requires approximately two to four hours to complete.
 
 The **Some Assembly Required version** comes with a pre-soldered printed circuit board (PCB) that powers on. Assembly involves setting up the build environment and mounting the electronics in the SE120 Serpac protective case. The estimated build time for this version of the kit is one hour.
 
