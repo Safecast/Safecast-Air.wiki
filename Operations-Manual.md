@@ -11,7 +11,7 @@
 5. [Overview of the Display Panel](#overview-of-the-display-panel)  
 6. [Verifying Data Submission](#verifying-data-submission)  
 7. [Verifying That the Device is Logging Data](#verifying-that-the-device-is-logging-data)  
-8. [Query Data] (#query-data)  
+8. [Query Data](#query-data)  
 9. [Troubleshooting](#troubleshooting)  
 
 # Introduction
@@ -136,9 +136,7 @@ Each individual file should look like the image below.
 
 # Query Data
 
-Here are a few ways to query your data.
-
-Formatted list of readings - http://dev.safecast.org/en-US/measurements?device_id=50001&order=captured_at+desc  
+Formatted list of data readings (replace device id with your id) - http://dev.safecast.org/en-US/measurements?device_id=50000&order=captured_at+desc  
   
 How to use Excel to create a graph of your data in 30 minutes or less (thanks to Hendrik):  
 This example uses Excel but should also work with Google spreadsheets or a similar spreadsheet program.  
