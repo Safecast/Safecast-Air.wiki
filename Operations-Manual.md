@@ -141,7 +141,8 @@ Formatted list of data readings (replace device id with your id) - http://dev.sa
 How to use Excel to create a graph of your data in 30 minutes or less (thanks to Hendrik):  
 This example uses Excel but should also work with Google spreadsheets or a similar spreadsheet program.  
 1. Use the Safecast API (replace with your device ID and the data range you want) to create a CSV file  
-http://dev.safecast.org/en-US/devices/50000/measurements?utf8=%E2%9C%93&latitude=&longitude=&distance=&captured_after=29%2F03%2F2017+12%3A18%3A04&captured_before=30%2F03%2F2017+12%3A18%3A04&since=&until=&commit=Filter&commit=Filter&format=csv&options=with-headings  
+http://dev.safecast.org/en-US/measurements?utf8=✓&device=50000&&since=28%2F03%2F2017+00%3A42%3A20&until=29%2F03%2F2017+00%3A42%3A20&commit=Filter&format=csv&options=with-headings  
+Note! Look at the ending for the csv option. Beware that if the query takes too long it will timeout. You can limit the query by dat, lon/lat.  
 2. Upload the CSV file into Excel, use Text to Column function to get multiple columns
 3. Make sure that Excel does not misunderstand the . as thousand separator (for some reason Excel was stubborn and I used the filter function to check for way-too-large-numbers and set the point/comma correctly by hand (about six times in over 1500 measurements)
 4. Remove all columns except date/time, values and units
