@@ -11,7 +11,8 @@
 5. [Overview of the Display Panel](#overview-of-the-display-panel)  
 6. [Verifying Data Submission](#verifying-data-submission)  
 7. [Verifying That the Device is Logging Data](#verifying-that-the-device-is-logging-data)  
-8. [Troubleshooting](#troubleshooting)  
+8. [Query Data] (#query-data)  
+9. [Troubleshooting](#troubleshooting)  
 
 # Introduction
 
@@ -133,6 +134,23 @@ Each individual file should look like the image below.
 
 [[https://github.com/Safecast/Safecast-Air/blob/master/images/log-file-detail.png]]
 
+# Query Data
+
+Here are a few ways to query your data.
+
+Formatted list of readings - http://dev.safecast.org/en-US/measurements?device_id=50001&order=captured_at+desc  
+  
+How to use Excel to create a graph of your data in 30 minutes or less (thanks to Hendrik):  
+This example uses Excel but should also work with Google spreadsheets or a similar spreadsheet program.  
+1. Use the Safecast API (replace with your device ID and the data range you want) to create a CSV file  
+http://dev.safecast.org/en-US/devices/50000/measurements?utf8=%E2%9C%93&latitude=&longitude=&distance=&captured_after=29%2F03%2F2017+12%3A18%3A04&captured_before=30%2F03%2F2017+12%3A18%3A04&since=&until=&commit=Filter&commit=Filter&format=csv&options=with-headings  
+2. Upload the CSV file into Excel, use Text to Column function to get multiple columns
+3. Make sure that Excel does not misunderstand the . as thousand separator (for some reason Excel was stubborn and I used the filter function to check for way-too-large-numbers and set the point/comma correctly by hand (about six times in over 1500 measurements)
+4. Remove all columns except date/time, values and units
+5. Use the pivot function on the three columns to get a table with five columns: date/time, TEMPC, HUMD%, PM1, PM2.5 with a value where there is one
+6. Select only the cells of the five columns without any sums at the end or at the right
+7. Create a line graph from that
+  
 # Troubleshooting
 
 This section addresses common issues that you may run into while setting up, assembling, and using the Safecast Air.
