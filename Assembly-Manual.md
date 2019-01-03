@@ -50,7 +50,7 @@
 
 # Introduction
 
-This manual provides instructions for assembling the [Safecast Air Quality Monitoring Station kit](https://shop.kithub.cc/products/safecast-air-quality-monitoring-kit-beta-version) for the "Particulate Only" application.
+This manual provides instructions for assembling the [Safecast Air Quality Monitoring Station kit] for the "Particulate Only" application.
 
 We're happy to be able to deliver this high-performance air quality monitor with GPS logging and memory, which is currently being field-tested by Safecast volunteers.
 
@@ -60,7 +60,6 @@ The **Assembly Required version** involves two phases: assembling the electronic
 
 The **Some Assembly Required version** comes with a pre-soldered printed circuit board (PCB) that powers on. Assembly involves setting up the build environment and mounting the electronics in the SE120 Serpac protective case. The estimated build time for this version of the kit is one hour.
 
-You can purchase a kit at [KitHub.cc](https://shop.kithub.cc/collections/environmental-monitoring-kits/products/safecast-air-quality-monitoring-kit-beta-version).
 
 If you have the Some Assembly Required, pre-soldered kit, you can skip the Electronics Assembly section of the instructions.
 
